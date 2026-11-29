@@ -4,7 +4,7 @@ November 28, 2026 | Grand Research Institute | Bounded extension of existing res
 
 ## Evidence and limitations
 
-CrowdStrike's 2026 Global Threat Report reports average eCrime breakout time of 29 minutes in 2025 and an 89% increase in observed attacks by AI-enabled adversaries. Vendor telemetry is not a population census or proof of AI causality. Privacy Rights Clearinghouse reports 1,969 distinct breach events in H1 2026, approximately 10% fewer than H1 2025. Its reported 343 million exposures include a 275 million unverified attacker claim concerning Canvas; approximately 18,400 are reported as supported by public filings, not a definitive total. Exposures are not necessarily unique individuals. These figures are attributed to the reports as summarized in the research intake; independent retrieval and reconciliation of the original tables remain pending. The secondary-source CISA count of 246 additions is excluded pending catalog reconciliation.
+CrowdStrike's 2026 Global Threat Report reports average eCrime breakout time of 29 minutes in 2025 and an 89% increase in observed attacks by AI-enabled adversaries. Vendor telemetry is not a population census or proof of AI causality. Privacy Rights Clearinghouse reports 1,969 distinct breach events in H1 2026, approximately 10% fewer than H1 2025. Its reported 343 million exposures include a 275 million unverified attacker claim concerning Canvas; approximately 18,400 are reported as supported by public filings, not a definitive total. Exposures are not necessarily unique individuals. These figures have been reconciled against the original publisher pages on November 28, 2026. PRC reports 2,184 events in H1 2025 and 343.1 million exposures in H1 2026, using an August 14 snapshot; its source coverage changed, and roughly one third of events lack a classified cause. CrowdStrike defines breakout as movement to another system after initial access; this is not detection or containment time. The secondary-source CISA count of 246 additions is excluded pending catalog reconciliation.
 
 ## Institutional proposition
 
@@ -24,8 +24,13 @@ Measure detection, authorization, containment and verified recovery latency with
 ## Source references for reconciliation
 
 - [CrowdStrike Global Threat Report](https://www.crowdstrike.com/en-us/global-threat-report/)
-- [Privacy Rights Clearinghouse](https://privacyrights.org/)
+- [Privacy Rights Clearinghouse, September 4, 2026](https://privacyrights.org/resources-tools/reports/2026-midyear-data-breach-report)
+- [CrowdStrike announcement, February 24, 2026](https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/)
 - [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) (methodological reference)
 
 Documentation only. No new research project, production change, modification of frozen assurance evidence, independent certification or operational test results. Independent GRI analysis does not imply university or external institutional endorsement.
+
+## Measurement specification
+
+For each synthetic scenario record t0 (initial compromise), td (detection), ta (authorization), tc (verified containment), tr (verified recovery), in UTC with monotonic elapsed timing where available. Detection = td minus t0; authorization = ta minus td; containment execution = tc minus ta; total response = tc minus t0; recovery = tr minus tc. Record asynchronous actions separately and do not sum overlapping intervals. Compare total response with scenario-specific adversary breakout time only where both are observed; positive margin = breakout time minus total response. Missing or censored observations remain explicitly flagged. Evaluate false containment, service interruption, rollback, and independent evidence completeness alongside speed. Use paired scenarios and identical baseline conditions; report distributions and uncertainty, not just averages. No experiment has yet been performed. No production thresholds are authorized.
