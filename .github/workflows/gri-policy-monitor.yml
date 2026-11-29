@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/gri-policy-monitor.yml'
+      - 'GRI-Research-Journey/Integrated-Research-Journey/**/*.md'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/curriculum_experiment_bridge.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/learning_ledger.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/robotics_snapshot.py'
