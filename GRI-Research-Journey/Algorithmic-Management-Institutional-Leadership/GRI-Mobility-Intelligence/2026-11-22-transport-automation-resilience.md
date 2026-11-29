@@ -34,3 +34,9 @@ Automation can increase throughput while shifting the burden of exceptional reco
 
 ## Assurance guardrails
 No unsupported cybersecurity attribution. No invented dollar costs. No names of passengers or bystanders. Preserve original user-supplied media outside public repository unless explicitly authorized. This note contains no original photo.
+
+## November 28 field observation extension (recorded November 29)
+
+Contributor reports photographs taken November 28, 2026 near Frost Science Museum and Biscayne Boulevard, downtown Miami, showing multiple Waymo vehicles and a Zoox vehicle in mixed traffic. Reported registration plates and fleet movement do not establish individual authorization, driving mode, paid service, fleet size, traffic violations or collision causation. Preserve original images outside the public repository pending explicit authorization. Link to November 22 reported immobilization as a separate observation, not a common failure mechanism.
+
+Extend existing incident protocol with operational design domain, vulnerable road user exposure, obstruction duration, responder person-hours, recovery party, enforcement disposition, reimbursement and evidence access. Unknown values remain null. Compare equivalent human-operated incidents by severity, location, traffic and exposure. Public cost sensitivity: incidents × response hours × personnel × loaded hourly cost; distinguish gross resource use from incremental expense and unrecovered cost. No Miami expenditure or enforcement failure is established.
