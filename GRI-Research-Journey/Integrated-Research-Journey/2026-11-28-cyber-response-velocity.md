@@ -51,3 +51,11 @@ Reference verified November 28: https://www.nist.gov/cyberframework. Map Govern 
 Compare manual and automated procedures using paired inputs. Report response margin, false containment, recovery and evidence completeness separately; do not collapse these into an unvalidated composite score. Financial evaluation should compare incremental control cost with scenario-dependent avoided losses, including interruption caused by defensive action. No empirical savings or performance established.
 
 Source access limitation: CISA catalog returned HTTP 403 on November 28; stop collection on that endpoint in accordance with GRI policy. The 246 figure remains excluded. No production changes or regression execution.
+
+## Comparative validation and falsification protocol
+
+Pre-register paired synthetic scenarios with identical initial conditions and independent ground truth. Compare manual authorization, bounded automation and automation with human escalation. Randomize execution order where feasible; preserve scenario identifiers, configuration versions and timing provenance. Primary outcomes: verified containment latency and unauthorized intervention frequency. Secondary outcomes: recovery latency, false containment, interruption cost and evidence completeness. Report paired differences and uncertainty; do not infer population effects from synthetic scenarios.
+
+Hard assurance gates: no intervention outside valid delegation; no verified containment claim without independent evidence; no successful recovery claim without restoration checks; missing telemetry must remain unknown. A speed improvement cannot compensate for a failed gate. A counterexample to the proposed advantage is automation that reduces latency but increases unauthorized interventions or total expected loss. Compare incremental control cost, avoided interruption and defensive disruption under explicitly stated assumptions. No thresholds are approved for production.
+
+Independent review should reproduce results from versioned scenario inputs, verify authorization and evidence separately, and document disagreements. This is a prospective protocol, not executed validation. Preserve frozen Tiger Legacy artifacts unchanged.
