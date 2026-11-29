@@ -185,3 +185,18 @@ On November 16, Report URI researcher Scott Helme reported malicious JavaScript 
 - Reuters, independent reporting and affected organization responses: https://www.reuters.com/legal/government/popular-websites-subverted-bid-steal-crypto-target-iphone-users-2026-11-17/
 - BleepingComputer, technical reporting: https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/
 - SecurityWeek, vendor remediation reporting: https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/
+
+
+### November 29, 2026 | United Fidelity Bank receivership: bounded institutional assurance comparison
+
+**Scope:** Existing institutional governance and assurance research; comparative regulatory event, not a new project or an AI causation finding.
+
+**Verified public record:** On November 27, 2026, the OCC appointed the FDIC receiver for United Fidelity Bank, F.S.B., Evansville, Indiana, citing unsafe or unsound conditions and likely inability to meet obligations or depositor demands in the ordinary course. As of September 30, assets were approximately $5.9 billion and deposits $5.4 billion. The FDIC estimated a $1.83 billion cost to the Deposit Insurance Fund (approximately 31% of reported assets; this is not a realized loss or depositor loss). First Citizens agreed to assume substantially all deposits and purchase substantially all assets. The FDIC announced continuity arrangements for checks, cards, loan payments and 22 branches; actual execution and recovery outcomes have not been independently validated by GRI.
+
+**Analytical crosswalk:** Distinguish detection, supervisory authority, corrective intervention, verified remediation, resolution and continuity. The case motivates examination of whether assurance mechanisms produce effective corrective action before institutional failure. The timing and effectiveness of prior supervisory actions, root causes, and counterfactual alternatives remain unresolved in this record. Resolution can preserve services even when prevention fails; assess those outcomes separately. Compare this distinction with existing GRI assurance continuity controls and third party dependency research without equating banking regulation with AI governance.
+
+**Evidence boundary:** No inference of AI involvement, cyberattack, widespread banking instability, regulatory negligence, or successful systems migration. No GRI forensic investigation, certification, or independent review is claimed. Future assessment should use authenticated enforcement orders, financial disclosures and resolution outcome reports, including counterevidence. No new collector, dashboard feature or experiment is authorized.
+
+**Primary public sources (published November 27, accessed November 29, 2026):**
+- OCC, release 2026-106: https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html
+- FDIC, resolution announcement: https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523
