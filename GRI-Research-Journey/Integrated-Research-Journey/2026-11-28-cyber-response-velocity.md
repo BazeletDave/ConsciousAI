@@ -34,3 +34,20 @@ Documentation only. No new research project, production change, modification of 
 ## Measurement specification
 
 For each synthetic scenario record t0 (initial compromise), td (detection), ta (authorization), tc (verified containment), tr (verified recovery), in UTC with monotonic elapsed timing where available. Detection = td minus t0; authorization = ta minus td; containment execution = tc minus ta; total response = tc minus t0; recovery = tr minus tc. Record asynchronous actions separately and do not sum overlapping intervals. Compare total response with scenario-specific adversary breakout time only where both are observed; positive margin = breakout time minus total response. Missing or censored observations remain explicitly flagged. Evaluate false containment, service interruption, rollback, and independent evidence completeness alongside speed. Use paired scenarios and identical baseline conditions; report distributions and uncertainty, not just averages. No experiment has yet been performed. No production thresholds are authorized.
+
+## NIST CSF 2.0 crosswalk and prospective validation
+
+Reference verified November 28: https://www.nist.gov/cyberframework. Map Govern to accountable owners and delegation limits; Identify to assets and correlated dependencies; Protect to isolation and access control; Detect to detection latency; Respond to authorization and verified containment; Recover to restoration and continuity. Conceptual mapping only, not conformity or certification.
+
+| Synthetic scenario | Expected assurance property |
+| --- | --- |
+| Confirmed compromise | Bounded containment, recorded authorization and independent verification |
+| False positive | Proportionate intervention, rollback and recorded disruption |
+| Missing telemetry | Unknown state explicitly reported, no unsupported assurance |
+| Expired delegation | Intervention rejected or escalated to authorized owner |
+| Shared provider outage | Fallback tested, recovery independently verified |
+| Altered audit evidence | Integrity failure reported, assurance withheld |
+
+Compare manual and automated procedures using paired inputs. Report response margin, false containment, recovery and evidence completeness separately; do not collapse these into an unvalidated composite score. Financial evaluation should compare incremental control cost with scenario-dependent avoided losses, including interruption caused by defensive action. No empirical savings or performance established.
+
+Source access limitation: CISA catalog returned HTTP 403 on November 28; stop collection on that endpoint in accordance with GRI policy. The 246 figure remains excluded. No production changes or regression execution.
