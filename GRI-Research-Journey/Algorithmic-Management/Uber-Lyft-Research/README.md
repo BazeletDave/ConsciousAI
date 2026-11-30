@@ -481,3 +481,8 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 ## November 29, 2026 | Quest incentives, geography and infrastructure risk
 
 [Bounded research extension](2026-11-29-quest-geographic-infrastructure-risk.md): conditional incentive economics, contractor capital consumption, Monroe County corridor disruptions, Miami comparison, historical labor governance and Michelangelo lifecycle crosswalk. Synthetic scenarios are not measured county averages; exact MLab reference and promotional exceptions remain unresolved.
+
+
+## November 30, 2026 | Destination mode and independent transfer economics
+
+[Reconciled field record](2026-11-30-destination-mode-field-record.md): two private transfers and two Lyft rides, $304.09 combined receipts, 394 odometer miles and 640 elapsed minutes. Platform evidence, researcher reports, unavailable costs and modeled residuals remain distinct. No causal or audited profitability claim.
