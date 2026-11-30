@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T21:06:33.861160+00:00",
+  "generated_at": "2026-11-30T00:13:11.304925+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -144,6 +144,18 @@
       "category": "international_regulatory",
       "title": "Statement by President von der Leyen with President Costa following the EU-Western Balkans Summit",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2591",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "79f40c47b027214e6079",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
+      "category": "international_regulatory",
+      "title": "Over 700,000 extra train seats every week on publicly owned services from December",
+      "source_url": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -372,18 +384,6 @@
       "category": "international_regulatory",
       "title": "Policy paper: Government response to the CMA\u2019s Civil Engineering Market Study",
       "source_url": "https://www.gov.uk/government/publications/government-response-to-the-cmas-civil-engineering-market-study",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "3f59133e86e788c8443a",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "Guidance: Bus and concessionary travel statistics: pre-release access",
-      "source_url": "https://www.gov.uk/government/publications/buses-statistics-pre-release-access-list",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
