@@ -47,3 +47,14 @@ Fuel included in mileage scenarios; do not deduct fuel purchases again. Actual t
 
 ## Institutional interpretation
 Companion to [longitudinal research](README.md), [mobility economics crosswalk](2026-11-29-agent-skill-governance-comparative-extension.md) and [geographic risk protocol](2026-11-29-quest-geographic-infrastructure-risk.md). Selective platform participation can support an independently determined destination; observed sequential dispatch is not proof of proprietary optimization rules. $44.09 is gross supplemental revenue, not incremental profit or causal savings; counterfactual route, time and cost are unknown. AUTH: researcher reports choosing destination and offline transition. INFO: visible estimates and realized durations differ. ECON: booked, online and full duty denominators must remain distinct. SAFE and RECOURSE: not evaluated in this session. Single shift, selected rides, no matched control; no generalization to platform-wide performance or claim of agentic deployment. No new project, engineering change or independent assurance.
+
+## Vehicle specific expense baseline | researcher supplied
+Monthly combined payment and insurance $1,000 ($12,000 annual cash commitment). Oil $50–$100 every 5,000 miles. Other quoted services: engine air filter $54, cabin filter $62, hybrid battery filter $43, transmission fluid $355, injection cleaning $144, brake fluid $168, rotation/alignment $144; total $970. Frequencies other than oil and annual vehicle mileage unknown. Illustrative allocation uses 45 MPG, $3.23/gal, $75 oil service and one $970 service basket per 30,000 miles (scenario only, not manufacturer schedule). For 394 miles: fuel $28.28, oil $5.91, other maintenance reserve $12.74. Fuel purchases are not deducted again.
+
+| Assumed annual total vehicle miles | Allocated payment/insurance | Partial modeled cost | Cash-cost residual | Residual per elapsed hour |
+|---:|---:|---:|---:|---:|
+| 30000 | $157.60 | $204.53 | $99.56 | $9.33 |
+| 50000 | $94.56 | $141.49 | $162.60 | $15.24 |
+| 70000 | $67.54 | $114.47 | $189.62 | $17.78 |
+
+This is a partial cash-cost allocation, not economic profit: loan principal is not depreciation, and payment and insurance are not separately quantified. Actual annual mileage, maintenance intervals, tires/replacement, depreciation, tolls and other costs remain unknown. Do not add the earlier inclusive mileage model to these allocations. No further field collection required for this closed session. The 50,000-mile scenario is illustrative, not observed utilization.
