@@ -403,3 +403,8 @@ The [existing AI Paradox financial sustainability extension](../Integrated-Resea
 ## Institutional economics and occupational accountability | November 27 consolidation
 
 The [integrated institutional milestone](../Integrated-Research-Journey/README.md#november-27-2026--institutional-milestone-economics-of-algorithmic-risk-transfer) connects Grand's longitudinal evidence with Booth's financial decision discipline, Nelson's institutional political economy, Guthrie's organizational learning and Signé's development perspective. The [field record](../Algorithmic-Management/Uber-Lyft-Research/README.md) distinguishes receipts, capital recovery, occupational exposure and decision rights. Compare platform, worker and societal outcomes using separate accounting boundaries and rival hypotheses; safety is an independent governance constraint. This is GRI's independent synthesis, not faculty endorsement or causal validation. No new project or engineering.
+
+
+## November 30, 2026 | Publishing and platform economics
+
+[Comparative publishing case foundation](./2026-11-30-publishing-platform-economics-case.md) extends the existing mobility and institutional authority research to publishing royalties, visibility, costs and mission value. Financial evidence and independent validation remain pending.
