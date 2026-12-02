@@ -48,3 +48,29 @@ Use existing GRI mobility observations with offer, receipt, mileage, time and co
 6. Scholarly foundations inherited from parent manuscript: North (1990), Institutions, Institutional Change and Economic Performance; Rosenblat & Stark (2016), Algorithmic Labor and Information Asymmetries, International Journal of Communication 10; Kellogg, Valentine & Christin (2020), Algorithms at Work, Academy of Management Annals 14(1), 366–410; Ostrom (2005), Understanding Institutional Diversity. Theoretical references inherited, not independently re-audited in this amendment.
 
 **Status:** prospective descriptive comparison; no validated causal finding, no claim of institutional endorsement.
+
+## Ecosystem extension: Metropolitan Park and strategic institutional leadership
+Added December 1, 2026. This is a non-AI comparator at ecosystem scale, not evidence of AI deployment or causal leadership effects. The June 25, 2025 applicant executive summary specifies $8.1 billion proposed investment ($6.35 billion resort and $1.75 billion community/infrastructure investment); project sponsors pledge over $1 billion in community benefits and 25 acres of open public space on a 50-acre redevelopment site. These categories overlap and must not be added together. The NY State Gaming Commission awarded a license dated December 19, 2025, for an initial twenty years beginning upon issuance of an operation certificate. QNS reported December 1, 2026 that the Public Design Commission approved integrated resort designs November 30 by 7–1, amid objections concerning scale and public land use. That report is secondary evidence, not independently checked against commission minutes. Neither license nor design approval demonstrates delivered benefits.
+
+### Multilevel mechanism
+Micro: ridehail offer allocation, individual refusal and net economic incidence. Meso: MLB player contracts, collective voice and rule changes. Macro: Metropolitan Park capital allocation, public land governance, licensing, community participation and infrastructure. Shared dimensions are rule-setting rights, credible commitments, risk distribution, information access, contestability, and verification of outcomes. Different legal and technological mechanisms preclude direct causal equivalence.
+
+Cohen's publicly documented activities suggest analytical leadership dimensions: long-horizon investment, capital allocation, timing under regulatory uncertainty, coalition building, stakeholder consultation and institutional navigation. These are GRI interpretations, not a claimed personal doctrine or attribution of motives. The sponsor describes community workshops and local engagement; independent assessment must include dissenting residents, gambling-related harms, displacement, public land opportunity costs and environmental exposure. No private client information is used.
+
+### Assurance matrix
+| Domain | Commitment or rule | Outcome evidence required |
+|---|---|---|
+| Mobility | Offer and platform terms | Net hourly and mileage return; appeal outcomes |
+| Baseball | Contracts and collective agreement | Actual cash flows, payroll rules and labor dispute outcomes |
+| Metropolitan Park | License and benefit commitments | Audited delivered spending, permanent versus construction jobs, wages, accessible park acreage, transit improvements, flood resilience, gambling harm and distributional impacts |
+| AI enterprise | Technical permission and assurance gates | Verified downstream outcomes, independent review, contestability and correction |
+
+Proposition: formal compliance is necessary in many institutional settings but insufficient to establish legitimate stakeholder outcomes. Rival explanations include implementation delays, macroeconomic shocks, preexisting inequalities and measurement error. Test commitments against delivered outcomes and credible alternatives; distinguish project forecasts from realized results. This extends the existing AI Compliance Paradox by analogy only, without equating legal approval with algorithmic validation. No new research stream is initiated.
+
+### Additional sources
+- NY State Gaming Commission, license award: https://gaming.ny.gov/hard-rock-metropolitan-park-commercial-casino-license
+- Gaming Facility Location Board, March 2026 findings: https://nycasinos.ny.gov/gaming-facility-location-board-final-report-and-findings-march-2026
+- Applicant executive summary, June 25, 2025: https://nycasinos.ny.gov/metropolitan-park-executive-summary
+- Sponsor community commitments: https://www.metropolitanpark.com/benefits
+- QNS, December 1, 2026, design approval and dissent: https://qns.com/2026/12/metropolitan-park-casino-and-hotels-okd-by-nyc-pdc/
+- Financial Times, independent reporting on license and opposition: https://www.ft.com/content/c79c3955-085f-451c-9b24-8ad24b824afa
