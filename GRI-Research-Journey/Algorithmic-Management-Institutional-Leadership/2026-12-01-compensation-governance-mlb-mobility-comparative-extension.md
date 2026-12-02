@@ -95,3 +95,25 @@ Sources (public, accessed December 1, 2026):
 - Point72, strategies and corporate chronology: https://point72.com/what-we-do/
 - Reuters, April 30, 2026, management restructuring: https://www.reuters.com/legal/transactional/hedge-fund-point72-sets-up-new-leadership-committee-shows-memo-2026-04-30/
 - Cohen interview, December 2024, transcript hosted by Bishop Rock Capital, approximately 03:23–07:40: https://www.bishoprockcap.com/assets/library/steve-cohen/December%202024%20Steve%20Cohen%20on%20How%20to%20Build%20Your%20Investing%20Career%20Part%20Two%20%28transcript%29
+
+## Operational consolidation: institutional decision rights and assurance
+December 1, 2026. Proposed GRI assessment instrument, not an audited rating or certification. No additional research stream.
+
+| Dimension | Observable evidence | Failure condition |
+|---|---|---|
+| Mandate | Authorized objective, policy version, named decision owner | Unassigned or ambiguous authority |
+| Capital and risk | Cost ledger, risk bearer, downside scenarios | Costs displaced outside measured boundary |
+| Participation | Negotiation, consultation, refusal and appeal records | Nominal choice without practical remedy |
+| Execution | Decision record, provenance, scope limits | Untraceable or unauthorized execution |
+| Outcomes | Realized benefits and harms, denominator and baseline | Forecasts substituted for performance |
+| Correction | Independent review, escalation, reversal or compensation | Unresolved harm without accountable owner |
+
+Apply to existing cases without assigning comparative scores: Point72 portfolio mandate and risk attribution; Mets contracts and collective bargaining; Metropolitan Park license and delivered community commitments; mobility offer and net return records; agentic enterprise authorization and downstream effects. Do not infer private practices from public descriptions. Evidence states: verified, reported, proposed, unavailable, disputed. Missing evidence is not proof of failure. Maintain dated sources, version history and separation of observations from interpretations. For prospective tests nominate the accountable owner, observation window, baseline, tolerance and remedy before evaluation. Do not aggregate ordinal measures into a numerical index without validation.
+
+### Standards crosswalk
+NIST AI RMF 1.0 (2023) Govern, Map, Measure, Manage functions support role definition, risk identification, evaluation and response in AI contexts. OECD G20 Principles of Corporate Governance (2023), chapter V, address strategic oversight, risk management, independent judgment and stakeholder interests. The GRI instrument is an independent comparative synthesis, not a formal mapping of all requirements, a certification, or an assertion that AI-specific guidance governs baseball or real estate. OECD principles are nonbinding and applicability depends on legal jurisdiction and entity type.
+
+Verified public references: https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ ; https://airc.nist.gov/airmf-resources/playbook/govern/ ; https://doi.org/10.1787/ed750b30-en ; https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html .
+
+### Stopping rule
+Freeze this conceptual extension at the present scope. Subsequent amendments should be triggered by verified material evidence, such as enacted collective agreement terms, realized development commitments, or additional existing mobility observations. No claims of superiority, causal effects, endorsement or compliance certification are supported. Preserve client confidentiality and entity separation.
