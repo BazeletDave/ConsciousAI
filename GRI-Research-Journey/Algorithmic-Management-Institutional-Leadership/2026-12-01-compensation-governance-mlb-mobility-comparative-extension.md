@@ -74,3 +74,24 @@ Proposition: formal compliance is necessary in many institutional settings but i
 - Sponsor community commitments: https://www.metropolitanpark.com/benefits
 - QNS, December 1, 2026, design approval and dissent: https://qns.com/2026/12/metropolitan-park-casino-and-hotels-okd-by-nyc-pdc/
 - Financial Times, independent reporting on license and opposition: https://www.ft.com/content/c79c3955-085f-451c-9b24-8ad24b824afa
+
+## Financial intelligence, delegation and human capital: Point72 comparator
+December 1, 2026. Point72's public strategy describes discretionary fundamental equities, systematic computer-driven strategies, global macro, venture capital and private credit. Its corporate history dates quantitative investment to 1994, Academy training to 2015, and an executive committee to May 2026; it reports surpassing $50 billion in assets under management in April 2026. AUM is neither owner wealth nor deployable capital for the Mets or Metropolitan Park. These entities must not be treated as a consolidated balance sheet. Reuters (April 30, 2026) reports delegation of daily management to a committee while Cohen retains senior leadership and approval authority. The firm's history also records a 2016 SEC administrative resolution; this note does not independently adjudicate historical conduct or assess compliance effectiveness.
+
+In a December 2024 interview transcript Cohen explicitly describes applying lessons from operating Point72 to the Mets and other ventures, and discusses employee development, portfolio construction and risk. This supplies direct evidence of stated cross-domain learning, not evidence that an investment algorithm determines baseball or infrastructure decisions. The transferable principles proposed by GRI are bounded discretion, research discipline, human capital investment, risk awareness and accountable delegation. They remain analytical interpretations rather than an endorsement or causal finding.
+
+| Decision architecture | Authority to allocate | Assurance question |
+|---|---|---|
+| Point72 | Portfolio teams and institutional oversight | Risk-adjusted returns, compliance, escalation and decision attribution |
+| MLB | Club management and collectively negotiated rules | Contract enforceability, talent development and labor voice |
+| Metropolitan Park | Developer coalition and public authorities | Delivered benefits, externalities and accountability |
+| Ridehail | Platform rules and driver acceptance | Net returns, information asymmetry and remedy |
+| Agentic enterprise | Human-defined mandates and delegated execution | Decision traceability, veto, reversibility and downstream harm |
+
+The GRI hypothesis is that decentralized execution can coexist with centralized rule setting; effective autonomy requires observable discretion, bounded risk and meaningful contestation. Test alternative explanations including organizational size, regulatory obligations, labor scarcity and resource endowment. Do not equate systematic trading with agentic AI or infer superior performance from AUM growth. No private client details, investment advice or new research stream are included.
+
+Sources (public, accessed December 1, 2026):
+- Point72, leadership biography: https://point72.com/leader/steven-a-cohen/
+- Point72, strategies and corporate chronology: https://point72.com/what-we-do/
+- Reuters, April 30, 2026, management restructuring: https://www.reuters.com/legal/transactional/hedge-fund-point72-sets-up-new-leadership-committee-shows-memo-2026-04-30/
+- Cohen interview, December 2024, transcript hosted by Bishop Rock Capital, approximately 03:23–07:40: https://www.bishoprockcap.com/assets/library/steve-cohen/December%202024%20Steve%20Cohen%20on%20How%20to%20Build%20Your%20Investing%20Career%20Part%20Two%20%28transcript%29
