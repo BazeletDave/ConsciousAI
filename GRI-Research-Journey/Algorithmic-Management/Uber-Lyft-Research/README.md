@@ -486,3 +486,7 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 ## November 30, 2026 | Destination mode and independent transfer economics
 
 [Reconciled field record](2026-11-30-destination-mode-field-record.md): two private transfers and two Lyft rides, $304.09 combined receipts, 394 odometer miles and 640 elapsed minutes. Platform evidence, researcher reports, unavailable costs and modeled residuals remain distinct. No causal or audited profitability claim.
+
+## December 1, 2026 | Closed field observation and cumulative economics
+
+[November 30 evening](2026-11-30-keys-ai-connect-evening-field-observation.md) · [December 1 closed observation](2026-12-01-comparative-mobility-field-observation.md) · [Cumulative three-session analysis](2026-12-01-cumulative-mobility-economics.md). Reported gross receipts $1,011.45 across 1,107 miles and 1,834 elapsed minutes; descriptive evidence, not audited profit or causal inference.
