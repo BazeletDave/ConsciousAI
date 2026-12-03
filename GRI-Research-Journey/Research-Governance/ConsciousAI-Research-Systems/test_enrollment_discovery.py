@@ -13,7 +13,8 @@ def payload(title='Student loan identity fraud controls',link='/government/news/
 
 class EnrollmentDiscoveryTests(unittest.TestCase):
     def test_australian_migrated_indexes_preserve_article_boundaries(self):
-        sources=json.loads((Path(__file__).parent/'enrollment_sources.json').read_text())['sources']
+        registry=json.loads((Path(__file__).parent/'enrollment_sources.json').read_text())
+        sources=registry['sources'] + registry.get('excluded_sources', [])
         asqa=next(s for s in sources if s['id']=='AU-ASQA')
         cfpc=next(s for s in sources if s['id']=='AU-COUNTERFRAUD')
         self.assertEqual(len(parse(b'<a href="/node/123">VET qualification integrity action</a><a href="/newsroom/latest-news/vet-fraud">VET provider fraud action</a><a href="/unrelated/vet-fraud">VET provider fraud action</a>',asqa)),2)

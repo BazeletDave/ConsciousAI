@@ -28,37 +28,6 @@
       "allowed_host": "home.treasury.gov",
       "path_prefix": "/news/press-releases/",
       "require_article_links": true
-    },
-    {
-      "id": "AU-COUNTERFRAUD",
-      "country": "AUS",
-      "publisher": "Commonwealth Fraud Prevention Centre",
-      "mode": "html",
-      "url": "https://www.counterfraud.gov.au/about-us/news",
-      "allowed_host": "www.counterfraud.gov.au",
-      "path_prefix": "/news/",
-      "previous_url": "https://www.counterfraud.gov.au/news",
-      "endpoint_verified_at": "2026-11-05",
-      "endpoint_reference": "https://www.counterfraud.gov.au/news",
-      "require_article_links": true
-    },
-    {
-      "id": "AU-ASQA",
-      "country": "AUS",
-      "publisher": "Australian Skills Quality Authority",
-      "mode": "html",
-      "url": "https://www.asqa.gov.au/newsroom/latest-news",
-      "allowed_host": "www.asqa.gov.au",
-      "path_prefix": "/newsroom/",
-      "previous_url": "https://www.asqa.gov.au/news-events/news",
-      "endpoint_verified_at": "2026-11-05",
-      "endpoint_reference": "https://www.asqa.gov.au/",
-      "path_prefixes": [
-        "/newsroom/",
-        "/node/"
-      ],
-      "coverage_note": "Current ASQA newsroom; publisher node links and newsroom article paths are accepted. Retained metadata does not establish current coverage.",
-      "require_article_links": true
     }
   ],
   "excluded_sources": [
@@ -83,6 +52,40 @@
       "path_prefix": "/usao-ndny/pr/",
       "coverage_note": "Excluded from automated collection following HTTP 403 access denial on 2026-11-18; historical references retained, current source coverage not claimed. Manual institutional review required.",
       "excluded_at": "2026-11-18"
+    },
+    {
+      "id": "AU-COUNTERFRAUD",
+      "country": "AUS",
+      "publisher": "Commonwealth Fraud Prevention Centre",
+      "mode": "html",
+      "url": "https://www.counterfraud.gov.au/about-us/news",
+      "allowed_host": "www.counterfraud.gov.au",
+      "path_prefix": "/news/",
+      "previous_url": "https://www.counterfraud.gov.au/news",
+      "endpoint_verified_at": "2026-11-05",
+      "endpoint_reference": "https://www.counterfraud.gov.au/news",
+      "require_article_links": true,
+      "coverage_note": "Manual review required. Automated collection repeatedly timed out, and a direct check on 2026-12-03 returned HTTP 403. Historical evidence and source health are retained. No current automated coverage is claimed.",
+      "excluded_at": "2026-12-03"
+    },
+    {
+      "id": "AU-ASQA",
+      "country": "AUS",
+      "publisher": "Australian Skills Quality Authority",
+      "mode": "html",
+      "url": "https://www.asqa.gov.au/newsroom/latest-news",
+      "allowed_host": "www.asqa.gov.au",
+      "path_prefix": "/newsroom/",
+      "previous_url": "https://www.asqa.gov.au/news-events/news",
+      "endpoint_verified_at": "2026-11-05",
+      "endpoint_reference": "https://www.asqa.gov.au/",
+      "path_prefixes": [
+        "/newsroom/",
+        "/node/"
+      ],
+      "coverage_note": "Manual review required. Automated collection repeatedly timed out, and a direct check on 2026-12-03 returned HTTP 403. Historical evidence and source health are retained. No current automated coverage is claimed.",
+      "require_article_links": true,
+      "excluded_at": "2026-12-03"
     }
   ]
 }
