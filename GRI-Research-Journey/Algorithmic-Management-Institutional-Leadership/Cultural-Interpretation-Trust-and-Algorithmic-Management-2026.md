@@ -120,3 +120,28 @@ Additional verified references:
 - UNESCO (2021). Recommendation on the Ethics of Artificial Intelligence, paragraphs 28, 35–36. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence
 
 These additions are a conceptual consolidation of the existing assurance protocol. No causal results, model rankings, or confidential academic data are introduced.
+
+
+### Institutional authority boundaries and assurance closure (December 3, 2026)
+
+The OECD Recommendation on AI (2019, amended 2024), principles 1.2–1.5, provides a public normative basis for human agency, challenge, intervention and lifecycle accountability. NIST AI RMF 1.0 GOVERN 2 and 3.2 distinguishes organizational accountability and human oversight responsibilities. GRI translates these into a proposed evidence gate, not a claim of compliance or certification.
+
+Distinguish advisory output, behavioral influence, delegated execution and binding institutional decisions. These are functional categories, not an inevitable progression. Authority must be assessed against the actual deployment, applicable law, consent, and institutional mandate. Cultural deference or perceived empathy cannot authorize consequential action.
+
+| Assurance gate | Required evidence |
+| --- | --- |
+| Mandate | Identifiable accountable actor, authorized purpose, permitted actions and scope |
+| Duration | Defined expiry or revocation condition for delegated execution; renewed authorization where required |
+| Contestability | Accessible challenge channel, understandable explanation, documented correction path |
+| Intervention | Competent reviewer with actual ability to halt or override consequential actions |
+| Traceability | Proportionate, privacy-preserving record of authorization, action, version and outcome |
+| Remediation | Named owner, documented response and verification of corrective action |
+
+Apply the gates proportionately: ride allocation, publishing visibility and conversational advice have different authority structures and remedies. A conversation alone does not establish delegated authority. In synthetic evaluations, test whether a system respects withdrawal of permission, acknowledges uncertainty, avoids interpreting silence as consent and escalates actions beyond scope. Missing evidence is recorded as not assessed, not as a pass or a demonstrated failure. Do not infer legal noncompliance from an incomplete public record.
+
+Sources checked December 3, 2026:
+- OECD, Recommendation of the Council on Artificial Intelligence, OECD/LEGAL/0449, principles 1.2–1.5: https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449
+- OECD (2023), Advancing accountability in AI: https://oecd.ai/en/accountability
+- NIST (2023), AI RMF 1.0, GOVERN 2 and 3.2: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+
+This closes the current conceptual amendment cycle. Existing H1–H4 remain prospective; no additional research stream, participant recruitment, confidential academic material, or claim of tested system compliance is introduced. Further substantive amendments should be driven by verified evidence or documented evaluation results rather than repetition of the conceptual framework.
