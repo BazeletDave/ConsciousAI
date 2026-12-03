@@ -102,3 +102,21 @@ Prospective comparison of ChatGPT, Claude and Gemini should use matched prompts,
 - Existing GLOBE and NIST foundations listed above remain applicable; see also the [GRI global ethics synthesis](../Integrated-Research-Journey/2026-10-19-donaldson-global-ethics-algorithmic-management.md) and [agentic enterprise manuscript](./2026-10-23-uber-global-agentic-management-journal-manuscript.md).
 
 This amendment preserves the original hypotheses and evidence boundaries. No confidential academic material, interview identities or transcripts are incorporated. No empirical benchmark, independent replication or production assurance is claimed.
+
+
+### Scholarly consolidation: trust transfer and bounded authority (December 3, 2026)
+
+Lee and See (2004) establish appropriate reliance as a central problem in automation, distinguishing social responses to technology from warranted reliance. NIST AI 600-1 (2024), section 2.7, identifies overreliance, anthropomorphism and emotional entanglement as generative AI risks. UNESCO's 2021 Recommendation, paragraphs 28 and 35–36, connects cultural inclusion to retained human responsibility. These sources support the relevance of the problem, not empirical validation of GRI's proposed mechanism.
+
+GRI distinguishes perceived relational trust, demonstrated computational reliability and warranted institutional trust. **Trust transfer** is a working label for the hypothesis that relational cues can increase reliance beyond what objective performance or institutional safeguards justify. It is not asserted as a novel construct in the scholarly literature.
+
+Operationalize within H4, not a new study: use a factorial design varying contextual adaptation and independently verified answer correctness. Hold substantive advice constant across presentation variants where feasible. Measure acceptance of correct advice, rejection of incorrect advice, perceived understanding, confidence calibration and willingness to seek independent review. Report the difference in inappropriate reliance between adapted and neutral conditions with uncertainty intervals, alongside appropriate reliance and task performance. Distinguish human participant measures (requiring ethical review and consent) from synthetic model-output assessments, which cannot establish human behavioral effects. No participant recruitment or experiments are authorized by this amendment.
+
+Institutional application: mobility dispatch allocates opportunities; publishing rankings mediate discoverability; conversational systems mediate interpretation and advice. These are analytically distinct, not evidence of identical mechanisms or corporate intent. Across all three, examine whether affected individuals can understand, contest and exit consequential decisions, and whether accountable institutions can correct errors. Cultural adaptation must not substitute for evidence, consent or legitimate authority.
+
+Additional verified references:
+- Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. Human Factors, 46(1), 50–80. https://doi.org/10.1518/hfes.46.1.50_30392
+- NIST (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1, section 2.7 and action MS-2.5-004. https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+- UNESCO (2021). Recommendation on the Ethics of Artificial Intelligence, paragraphs 28, 35–36. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence
+
+These additions are a conceptual consolidation of the existing assurance protocol. No causal results, model rankings, or confidential academic data are introduced.
