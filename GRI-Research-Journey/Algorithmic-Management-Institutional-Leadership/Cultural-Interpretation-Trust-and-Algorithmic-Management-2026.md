@@ -181,3 +181,10 @@ Primary record review confirms the June 11 expression of concern (https://pubmed
 The authors' correction and reproducibility archive is available at https://zenodo.org/records/22754984 (675.8 MB; includes correction ledger, code, data and checksums). The associated data-only archive is https://doi.org/10.5061/dryad.v6wwpzh4h . Archive metadata was inspected; files were not downloaded, checksums not independently verified, and analyses not rerun. The archive includes sensitive demographic attributes; avoid unnecessary ingestion or republication.
 
 Disposition: retain bibliographic record and both notices; continue withholding quantitative results from GRI synthesis until full correction review and reproducibility assessment. No inference of misconduct, retraction, or invalidation of all findings. This is a bounded evidence integrity update, not a new research project. No independent assurance certification is claimed.
+
+
+### Cognitive reliance and human judgment: independent evidence (December 3, 2026)
+
+Lee et al. (2025), ACM CHI, surveyed 319 knowledge workers and analyzed 936 reported workplace AI use examples. Greater confidence in AI was associated with less reported critical engagement; greater task self-confidence was associated with more. Participants described a redistribution of effort toward verification, integration and oversight. The survey measures perceived behavior and effort, not longitudinal cognitive decline or causal effects. https://doi.org/10.1145/3706598.3713778 (publisher text and Microsoft Research abstract consulted December 3, 2026).
+
+GRI implication: distinguish efficiency from retained independent competence. Within existing H4 and assurance gates, assess correction responsiveness, independent justification, ability to reject incorrect advice and verification burden separately from task completion speed. Human competence retention requires longitudinal evidence and appropriate ethical review; synthetic output tests cannot establish it. No new research stream or experiments authorized. The disputed Science study remains excluded quantitatively.
