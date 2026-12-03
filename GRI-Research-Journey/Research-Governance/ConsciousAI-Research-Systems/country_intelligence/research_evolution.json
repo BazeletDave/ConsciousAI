@@ -1,20 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T15:07:39.064776+00:00",
+  "generated_at": "2026-12-03T17:17:45.794540+00:00",
   "mode": "evolving_repository_retrieval_with_governed_learning_candidates",
-  "catalog_sha256": "f941f88f3dc159751385d0475478f21633d79170850bca789d679364dd45ea6a",
+  "catalog_sha256": "f50f1a634bc9f65cfae8ee6d3db906dcb7b60f0b740811c90b03695865502e3b",
   "document_count": 268,
   "truncated": false,
   "changes": {
-    "added": [
-      "GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/2026-12-01-compensation-governance-mlb-mobility-comparative-extension.md",
-      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-01-comparative-mobility-field-observation.md",
-      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-01-cumulative-mobility-economics.md",
-      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-02-destination-mode-algorithmic-opacity.md"
-    ],
+    "added": [],
     "removed": [],
     "revised": [
-      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/README.md"
+      "GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/Cultural-Interpretation-Trust-and-Algorithmic-Management-2026.md",
+      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-11-29-quest-geographic-infrastructure-risk.md",
+      "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-02-destination-mode-algorithmic-opacity.md"
     ]
   },
   "documents": [
@@ -196,7 +193,7 @@
     {
       "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-11-29-quest-geographic-infrastructure-risk.md",
       "title": "Conditional incentives, geographic market heterogeneity and infrastructure disruption",
-      "content_sha256": "9ec715f50d1a11649377ab756c5f321b2982db8c2b292694b1fa3e061be02279",
+      "content_sha256": "a618bb5f751fef463629d995f679aee27f7eddc93accf493eb3d5a7c23ab2ad0",
       "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-11-29-quest-geographic-infrastructure-risk.md",
       "status": "public_repository_document_not_independently_validated"
     },
@@ -231,7 +228,7 @@
     {
       "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-02-destination-mode-algorithmic-opacity.md",
       "title": "Destination Mode, Algorithmic Opacity and Operational Autonomy",
-      "content_sha256": "85d251dc2987729a751ba700b4816f20de24634e0acc616d2e36b9ed4fdd78a7",
+      "content_sha256": "18f649f289c7ae899bb300eadedcb1a348164b3e3b30b4f182cfdac62ebd3187",
       "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-02-destination-mode-algorithmic-opacity.md",
       "status": "public_repository_document_not_independently_validated"
     },
@@ -336,7 +333,7 @@
     {
       "path": "GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/Cultural-Interpretation-Trust-and-Algorithmic-Management-2026.md",
       "title": "Cultural Interpretation, Trust and Algorithmic Management: An AI Paradox Extension",
-      "content_sha256": "1e124bf0db5beaea80a902723ad8fb73905616bfe599d0f45fe194c9e4573730",
+      "content_sha256": "33f548a521e7dc00abfb9a9ded1b7d146a6880516fa2b57e76c49af4b6a14707",
       "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/Cultural-Interpretation-Trust-and-Algorithmic-Management-2026.md",
       "status": "public_repository_document_not_independently_validated"
     },
@@ -1898,7 +1895,7 @@
   "evidence_connections": [
     {
       "record_id": "fdbba33cc5d84ec987fcb052",
-      "content_sha256": "a974881650a8730bc7bc4f0ec61bf10fa877110ca59f0a8e3b1ab590192cdb12",
+      "content_sha256": "9eae4b90cd3dbaba035a441c0bd4c3db4e752b8ec60cdd4e549b92393eea1cef",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -1987,6 +1984,39 @@
       ]
     },
     {
+      "record_id": "faa219e398d02e4245fdb788",
+      "content_sha256": "5721856430ed32ea8910941c5b167ef3290ea1493ab9e58282157d9c6c1bc78f",
+      "research": [
+        {
+          "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-united-states-institutional-ai-governance.md",
+          "title": "United States: regulatory institutions, algorithmic management and the AI Paradox",
+          "content_sha256": "a2303dc1b60e8ae1977d166ecd257cf3c588d16e6426909fd937af9d5e95d379",
+          "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-united-states-institutional-ai-governance.md",
+          "status": "public_repository_document_not_independently_validated",
+          "similarity": 0.3309,
+          "relation": "suggested_research_connection_not_causation"
+        },
+        {
+          "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
+          "title": "Brazil, Israel and the United States: comparative institutional intelligence",
+          "content_sha256": "8a188472c4dcfb0521207eb2b15a10610d4cac7c367c06ecb6112d7f74b92b2b",
+          "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
+          "status": "public_repository_document_not_independently_validated",
+          "similarity": 0.2857,
+          "relation": "suggested_research_connection_not_causation"
+        },
+        {
+          "path": "GRI-Research-Journey/Research-Governance/Tiger-Legacy/iaf_experiments/GRI-CONDITIONAL-RESEARCH-APPROVAL.md",
+          "title": "GRI Institutional Research Review — Conditional Approval",
+          "content_sha256": "f82b823e89c5b192f9597c4e3b803d125c0597273120dd403c98ca94da5c78ce",
+          "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Research-Governance/Tiger-Legacy/iaf_experiments/GRI-CONDITIONAL-RESEARCH-APPROVAL.md",
+          "status": "public_repository_document_not_independently_validated",
+          "similarity": 0.2478,
+          "relation": "suggested_research_connection_not_causation"
+        }
+      ]
+    },
+    {
       "record_id": "fa65fa4c88936c52b4f74a7e",
       "content_sha256": "ba09a3f3cc4c3eeed279d2275c65972f91a32a6a0ae49631483dbc69bea1f0f9",
       "research": [
@@ -2021,7 +2051,7 @@
     },
     {
       "record_id": "f598ea472b275fa8fbd6cda5",
-      "content_sha256": "cca544fa1417d267ce83edfa2222f7c1be0fd0f9e1b47484b6cc646cba1fa739",
+      "content_sha256": "fbe7f8b45d3721138eba88f4e7bb63f36283f26120de3591089fb07e4acf1b56",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2054,7 +2084,7 @@
     },
     {
       "record_id": "f38e17d83ecfa6f3e31cb131",
-      "content_sha256": "0fc9504387d6c2943161f315c7dbc7438471876e895d981b93e66b6e86814f60",
+      "content_sha256": "285adcfff1e227fa27c854b39b711946a3528027b985869575a385f56b811579",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2135,7 +2165,7 @@
     },
     {
       "record_id": "de3d3a58405cef75e233e43e",
-      "content_sha256": "c33b661e9a7e15a23e8e030e2a3b69d3b0a5bdf84dd9e33c86f50d39a21b655d",
+      "content_sha256": "4167564a09be29bab8651a09a0e9d7015ce617fd0aca9008f539fe8789e118d0",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2216,7 +2246,7 @@
     },
     {
       "record_id": "d7423d81bf140cd18871743a",
-      "content_sha256": "034f875044623d4976c5a684098253ea719b6492eddde2a3bd55d286c15d1e0b",
+      "content_sha256": "9233915cfa3c25cefeb06a83de6fb8405c22fb500d93565e1080ad879f590f61",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2264,7 +2294,7 @@
     },
     {
       "record_id": "c5bd74e05aaae35ba9ec185e",
-      "content_sha256": "e6edd6342b5fa6834a5372db66cc907931790e1279f6b81bfd70f7fe860f4ddf",
+      "content_sha256": "6c67eba1d0c95cce751148b54efc2567d3a56d2c9d7adf6101cf3cad63faa04a",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2597,7 +2627,7 @@
     },
     {
       "record_id": "96a0676ed1df9b609562331e",
-      "content_sha256": "a98c9f7cf8988cb55f06feaaf510cdf0b8efe7a5bc2f4d5b7b669d425bc911d7",
+      "content_sha256": "dc3725d06dec5672f3b90b2e8d28445114d388ab765d7385523554450d45c2de",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2654,7 +2684,7 @@
     },
     {
       "record_id": "958e2bc1a020d8f707f85732",
-      "content_sha256": "46988a252cce58ce795cb9e28c16a4bcf64bf886c73192caa984b860cee1c98e",
+      "content_sha256": "45a62effaf4b55e749ce86b4a5575ad431723e56307e3a7b686fac7996c2f530",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2744,7 +2774,7 @@
     },
     {
       "record_id": "908681e7e9f6a31b6941736c",
-      "content_sha256": "01d030145ded56f5b159e7671dd5c6cab444a887f06cc4a0fb06a0382703195f",
+      "content_sha256": "67bb2c0226ed9f328833a70a1dfe9c88e395de5a3bd6e74edfe11e779dd32929",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2825,7 +2855,7 @@
     },
     {
       "record_id": "84540c675782194d7e551894",
-      "content_sha256": "e9388de074c07900ea276d64323d0517ea9ead51b757b92004a1be7e3159a16d",
+      "content_sha256": "c90fe7eab9c5cdcef295c2ef4145edbc36d46f431b84414983fe6e5d5958840f",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2882,7 +2912,7 @@
     },
     {
       "record_id": "797b213987307581ad9d9363",
-      "content_sha256": "27ca7b67aedcd1d6256ecdcbecf8c2b82b4fdbb233a7c54e621b2078d0dd31ec",
+      "content_sha256": "05b4a45b6cb032bd414050488cb60e1b1a7cf3ad6f687555a835af06882b5dca",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2948,7 +2978,7 @@
     },
     {
       "record_id": "7443d0f26c1b7de4eed05216",
-      "content_sha256": "737e029d41dd7eb5489f5c53aec26ae3e1fc75297ec9d9d7233eb65568084caf",
+      "content_sha256": "eb77104230f91c46e95855dc9406889ea89329fbc2547754b1dd210fc2e953a6",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3005,7 +3035,7 @@
     },
     {
       "record_id": "61cd45d72fb5c935b19cb0eb",
-      "content_sha256": "71382830f6089cb77fbf3ecd1b31c6ec568252fb7bbfcd3f0f1ebbd11b13dd28",
+      "content_sha256": "378742a3e81d8d96fe62eb3b148685208930a46ec44c8f648c5359fd2fa8009e",
       "research": [
         {
           "path": "GRI-Research-Journey/Research-Governance/Tiger-Legacy/ENGINEERING-RESEARCH-STANDARDS.md",
@@ -3038,7 +3068,7 @@
     },
     {
       "record_id": "6034022a3ee0e0c91beac6e9",
-      "content_sha256": "3b45c4c115df1bf7062fd47c6b5bd109783b4977f651918cb918c45ccfff2e25",
+      "content_sha256": "296c8b1fec40decadc1f368d88302baefb136e2c2954f7e7343de6768e4124b8",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3497,7 +3527,7 @@
     },
     {
       "record_id": "3503e1c78935241a601d7a05",
-      "content_sha256": "e0d147f63a9ac2c9bdfea609096d4481f8cad67269540cd06aa6e88cb201ff42",
+      "content_sha256": "3f0112541b0347e835aac74de71ea62165706f921b2cabb1883e87a1a4067153",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3620,7 +3650,7 @@
     },
     {
       "record_id": "16571344e9f080f773c000e7",
-      "content_sha256": "feee51eff1b5cbfb0e51966ec10c9358b1bdb9086f2ed2a617c39e81c6982488",
+      "content_sha256": "fd0035b2af0fbd0c2af00820c198998abe474251d6c9d80cf40942d8970264c5",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3683,7 +3713,7 @@
     },
     {
       "record_id": "10b965dff3bc3da58f7d9f9d",
-      "content_sha256": "bba889f9956d1cabe2d8d44c44ad9f6e0fd4e83845bf892134229b4f8fe0b911",
+      "content_sha256": "e3bb1b7f7af7a5054500674a5c9940eb4d8c2d732ea48dd62ea108f6782e685d",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3706,23 +3736,8 @@
       ]
     },
     {
-      "record_id": "0dfc3926cc76fe8ff0a601dd",
-      "content_sha256": "bb60634ae3612c547fe140db3915ef56630a3a607bd80eb12421afd6f57217f9",
-      "research": [
-        {
-          "path": "GRI-Research-Journey/Institutional-Governance/Global-AI-SI-Governance/README.md",
-          "title": "Global AI and SI Governance: Institutional Accountability for Autonomous Agents",
-          "content_sha256": "f703501aa46c284fefdda1c08ee0d8d140791fe6adba74b6f0d0e2339474fd64",
-          "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Institutional-Governance/Global-AI-SI-Governance/README.md",
-          "status": "public_repository_document_not_independently_validated",
-          "similarity": 0.3029,
-          "relation": "suggested_research_connection_not_causation"
-        }
-      ]
-    },
-    {
       "record_id": "035dcd25608b9e703b4aa6da",
-      "content_sha256": "027f11dd7050dded62ba7b6f5ba328588ae46c287a33ac7801fcae2c5cb45cd4",
+      "content_sha256": "909c89e1561ac5f84027dd025fec6771f60a2dd95a41687278c66bd3ff1f05be",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3773,6 +3788,21 @@
           "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-comparative-institutional-intelligence.md",
           "status": "public_repository_document_not_independently_validated",
           "similarity": 0.4545,
+          "relation": "suggested_research_connection_not_causation"
+        }
+      ]
+    },
+    {
+      "record_id": "0dfc3926cc76fe8ff0a601dd",
+      "content_sha256": "bb60634ae3612c547fe140db3915ef56630a3a607bd80eb12421afd6f57217f9",
+      "research": [
+        {
+          "path": "GRI-Research-Journey/Institutional-Governance/Global-AI-SI-Governance/README.md",
+          "title": "Global AI and SI Governance: Institutional Accountability for Autonomous Agents",
+          "content_sha256": "f703501aa46c284fefdda1c08ee0d8d140791fe6adba74b6f0d0e2339474fd64",
+          "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Institutional-Governance/Global-AI-SI-Governance/README.md",
+          "status": "public_repository_document_not_independently_validated",
+          "similarity": 0.3029,
           "relation": "suggested_research_connection_not_causation"
         }
       ]
@@ -4108,7 +4138,7 @@
       ]
     }
   ],
-  "connected_records": 79,
+  "connected_records": 80,
   "learning_candidate": {
     "status": "blocked",
     "accepted_records": 0,
