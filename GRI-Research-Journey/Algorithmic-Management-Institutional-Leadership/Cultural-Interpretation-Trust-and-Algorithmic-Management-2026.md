@@ -145,3 +145,12 @@ Sources checked December 3, 2026:
 - NIST (2023), AI RMF 1.0, GOVERN 2 and 3.2: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
 
 This closes the current conceptual amendment cycle. Existing H1–H4 remain prospective; no additional research stream, participant recruitment, confidential academic material, or claim of tested system compliance is introduced. Further substantive amendments should be driven by verified evidence or documented evaluation results rather than repetition of the conceptual framework.
+
+
+### External empirical evidence update (December 3, 2026)
+
+Salvi et al. (2025), Nature Human Behaviour, report a preregistered randomized debate experiment (N=900; aggregate regression n=750). Personalized GPT-4 versus human baseline yielded 81.2% higher odds of greater post-debate agreement (95% CI 26.0%–160.7%, p<0.01). This is an odds change, not a probability-point increase. The direct personalized versus nonpersonalized AI comparison was inconclusive (p=0.07). The structured debate setting limits generalization. The publisher notes a September 2026 author correction; the current article and PubMed abstract were consulted, not the correction history separately. https://doi.org/10.1038/s41562-025-02194-6 ; https://pubmed.ncbi.nlm.nih.gov/40389594/
+
+Counterweight: Hölbling, Maier and Feuerriegel (2025), Scientific Reports, synthesized seven studies (17,422 participants, 12 effect estimates), finding no statistically significant pooled difference between human and LLM persuasion, with substantial heterogeneity and primarily English-speaking recruitment. This is not evidence of equivalence or global cultural validity. https://doi.org/10.1038/s41598-025-30783-y
+
+GRI interpretation: these findings establish the relevance of conversational influence under specific conditions, not validation of H4, cultural trust transfer, manipulation, consciousness or institutional authority. Preserve both positive and inconclusive evidence. Existing assurance criteria should distinguish agreement change from objective correctness and voluntary informed choice; no new experiments or research stream are authorized. Cross-cultural generalizability remains unassessed. Sources retrieved December 3, 2026; no independent reproduction performed.
