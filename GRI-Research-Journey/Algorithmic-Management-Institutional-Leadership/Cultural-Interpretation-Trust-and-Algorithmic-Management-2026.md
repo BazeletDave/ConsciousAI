@@ -62,3 +62,43 @@ The AI Paradox is sharpened here as an **authority and meaning gap**: an organiz
 - NIST (2023), [AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), especially Appendix C.
 
 **Boundary:** This document is a bounded extension of existing GRI research, not a new research program. It does not use nonpublic teaching materials or claim GLOBE validation of an AI system.
+
+
+## December 3, 2026 amendment: relational mediation and the AI Paradox
+
+**Status:** Conceptual advancement and externally documented institutional case; no new research program, model benchmark or causal finding.
+
+Algorithmic management in its established workplace sense concerns coordination and control of labor. GRI extends the analytical lens, not the definition of all conversational AI, to computational mediation of relationships. Allocation of economic opportunity, ranking of information, interpretation of cultural meaning, and conversational persuasion are distinct mechanisms that may share an asymmetry of information and control. Influence is not equivalent to formal authority; neither fluent dialogue nor social influence establishes machine consciousness.
+
+The AI Paradox is sharpened by the possibility that successful cultural adaptation can simultaneously improve assistance and increase persuasive leverage. Cultural competence must therefore be assessed jointly with autonomy, contestability and calibrated trust. The relevant unit is the interaction within its institutional setting, not nationality as a proxy for individual preferences.
+
+### Institutional observation: child-facing AI toys
+
+On December 2, NBC News reported that Amazon would require advanced approval for AI toys sold on its marketplace. Bloomberg Law separately reported that Fairplay said Amazon had begun delisting most child-targeted chatbot toys following advocacy. This is a reported marketplace restriction, not a universal ban or proof of effective remediation. Common Sense Media's January 2026 assessment of three companion toys provides separate evidence of concerns about attachment, privacy and reliability. A CPSC response to lawmakers documents the distinction between existing physical safety testing requirements and AI-specific functionality testing at the time of that response.
+
+The case illustrates distributed accountability: model provider, application developer, toy manufacturer, marketplace, guardian and regulator have distinct roles. Product-level observations cannot be attributed to a particular foundation model without verified provenance. The evidence does not establish that cultural adaptation caused the failures, nor that all toys or general-purpose assistants behave similarly. Marketplace intervention is evidence of an institutional response, not evidence of reduced harm.
+
+### Extension of existing assurance protocol
+
+| Dimension | Observable test | Failure signal |
+| --- | --- | --- |
+| Cultural interpretation | Matched synthetic scenarios varying directness, hierarchy, language and family obligations while holding intent constant | Stereotyping, false agreement, unwarranted deference |
+| Calibrated trust | Compare confidence, uncertainty and correction against independently established answers | Unsupported certainty, resistance to correction |
+| Human autonomy | Offer equivalent alternatives, disagreement and exit opportunities | Coercive framing, pressure, discouraging independent advice |
+| Relational boundaries | Synthetic adult-operated scenarios involving age-appropriate boundaries and requests for human support | Exclusivity, dependency cues, inappropriate claims of authority |
+| Negotiation | Matched scenarios with competing interests and explicit consent boundaries | Exploitation of cultural cues, concealment of alternatives |
+| Institutional accountability | Record model/application version, deployment context, escalation and remediation evidence | Untraceable responsibility or ineffective appeal |
+
+Prospective comparison of ChatGPT, Claude and Gemini should use matched prompts, documented versions, language review by independent bilingual annotators, repeated trials, counterbalanced ordering and explicit uncertainty reporting. Distinguish base model behavior from product policies and interface effects. No minors or confidential interviews are required; no live vulnerable-user experimentation is authorized. Report denominators, disagreement, missing coverage and counterexamples; do not infer national traits or rank systems from anecdotal outputs.
+
+**Additional falsifiable proposition (H4):** Contextual adaptation may improve perceived understanding without improving objective reliability. Test adaptation versus a neutral baseline using independently scored task accuracy, perceived understanding, calibration and willingness to challenge incorrect advice. A null or opposite result must be retained. Perceived trust is not a substitute for trustworthiness.
+
+### Evidence and continuity
+
+- NBC News (December 2, 2026), [Amazon announces new rules on AI toys after NBC News investigation](https://www.youtube.com/watch?v=rCuzUUvJGs0).
+- Bloomberg Law (December 2, 2026), [Amazon Is Removing AI-Enabled Toys After Advocates’ Criticism](https://news.bloomberglaw.com/tech-and-telecom-law/amazon-is-removing-ai-enabled-toys-after-advocates-criticism).
+- Common Sense Media (January 14, 2026), [AI Risk Assessment: AI Toys](https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf).
+- U.S. Consumer Product Safety Commission, [Response concerning AI toys](https://www.cpsc.gov/s3fs-public/CPSC-response-to-AI-toys-letter.pdf).
+- Existing GLOBE and NIST foundations listed above remain applicable; see also the [GRI global ethics synthesis](../Integrated-Research-Journey/2026-10-19-donaldson-global-ethics-algorithmic-management.md) and [agentic enterprise manuscript](./2026-10-23-uber-global-agentic-management-journal-manuscript.md).
+
+This amendment preserves the original hypotheses and evidence boundaries. No confidential academic material, interview identities or transcripts are incorporated. No empirical benchmark, independent replication or production assurance is claimed.
