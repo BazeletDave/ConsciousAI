@@ -115,3 +115,13 @@ Proposed evaluation: track proxy performance alongside independently measured st
 Synthetic mobility scenario: compare a dispatch policy with improved completed trips per hour against driver net earnings, destination progress, passenger waiting time and safety constraints. These are hypothetical metrics, not actual platform objectives or results. A policy revision requires authorized review of tradeoffs, affected parties, alternatives and evidence. Rival explanations for divergent outcomes include demand changes, traffic, eligibility, measurement error and legitimate safety constraints. Counterevidence includes sustained improvement across predeclared outcomes with no material deterioration in protected constraints under comparable conditions.
 
 Connect to Sovereign Agentic Ledger through explicit delegation limits and revocation; Tiger Legacy through versioned evidence and independent review; Legitimacy Paradox through contextual verification and contestability. No new research project, live tests, production changes, confidential academic records or frozen assurance modifications. Proposed protocol only; no empirical validation or certification.
+
+## December 4, 2026 | GRI intellectual milestone: Intelligence and wisdom
+
+> Intelligence improves the ability to achieve objectives. Wisdom requires the ability to reconsider them.
+
+Recognized by the GRI founder on December 4, 2026, as a major intellectual milestone in the existing research program. The formulation emerged through AI-assisted research dialogue and was explicitly endorsed by the founder. It is a philosophical and normative synthesis, not a validated empirical law or claim of exclusive originality.
+
+The distinction connects From Code to Consciousness, the AI Paradox, institutional power amplification, effective decision authority, cultural intelligence, resource dependence, legitimacy, correction capacity and organizational learning. It motivates evaluating not only optimization performance but also the ability of legitimate decision makers to question objectives, consider stakeholder consequences, revise mandates and verify remedies. Wisdom is used here as a normative concept, not a measured model capability or claim about machine consciousness.
+
+Academic continuity: Argyris and Schön (1978), Organizational Learning; March (1991), Exploration and Exploitation in Organizational Learning; Simon (1955), A Behavioral Model of Rational Choice. The milestone is independent GRI interpretation, not faculty endorsement, peer review or empirical validation. No new research project or production changes.
