@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T15:47:02.658891+00:00",
+  "generated_at": "2026-12-04T20:49:23.994936+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -28,6 +28,30 @@
     }
   ],
   "queue": [
+    {
+      "id": "54448e0a1929190b3dc8",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "25928e092ca8e305f88f",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate \u201cFrom Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem\u201d",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "fc3353a78c3108e744a6",
       "source_id": "EU-COMMISSION-NEWS",
@@ -120,30 +144,6 @@
       "category": "international_regulatory",
       "title": "Commission proposes \u20ac800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "b8f3ff77c66959f69c56",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Factsheet - EU solidarity with Ukraine",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "5bd14233706d245ad37d",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "EU and Mercosur hold meetings to boost sustainability and trade cooperation",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -394,7 +394,7 @@
       "publisher": "Uber Engineering",
       "jurisdiction": "corporate",
       "category": "mobility_industry",
-      "title": "English, English",
+      "title": "Skip to main content",
       "source_url": "https://www.uber.com/us/en/blog/engineering/",
       "verification_status": "official_publisher_index_link_unreviewed",
       "discovery_method": "official_html_index",
