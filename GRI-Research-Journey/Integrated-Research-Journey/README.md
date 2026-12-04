@@ -16,6 +16,8 @@ This index preserves the chronological record of GRI's research. The [Master Res
 
 ## December 4, 2026 | Algorithmic pluralism and effective decision authority
 
+**GRI intellectual milestone:** Intelligence improves the ability to achieve objectives. Wisdom requires the ability to reconsider them. Founder recognition, December 4, 2026; philosophical synthesis, not empirical validation. See the linked research entry.
+
 [Comparative institutional AI philosophy, cultural authority and operational measurement protocol](2026-12-04-algorithmic-pluralism-cultural-authority.md) extends the existing AI Paradox, mobility field research, Sovereign Agentic Ledger and institutional assurance work. Working concepts and proposed measures only; no new project, causal finding or independent validation. Classroom interview material remains restricted absent research-use permission.
 
 ## November 27, 2026 | Sovereign Agentic Ledger working paper
