@@ -1,13 +1,26 @@
 {
   "schema_version": "1.0",
   "mode": "automated_official_metadata_triage",
-  "generated_at": "2026-12-03T17:17:41.976117+00:00",
-  "source_last_collection_at": "2026-12-03T17:17:41.916280+00:00",
-  "source_registry_sha256": "d24bda77f3d9de9ebf5a910df8b1d384e8b6d18c2d9c88012a97279ed8ab71c9",
-  "source_records": 201,
-  "matched_records": 20,
-  "human_review_required": 20,
+  "generated_at": "2026-12-04T09:40:20.978253+00:00",
+  "source_last_collection_at": "2026-12-04T09:40:20.933263+00:00",
+  "source_registry_sha256": "f29e6be4aa2cb6b665f6488cb78396f2d5778c768c7b33838dc153f9b6a30cc6",
+  "source_records": 208,
+  "matched_records": 21,
+  "human_review_required": 21,
   "queue": [
+    {
+      "id": "US-FR-2026-24604",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+      "publication_date": "2026-12-04",
+      "topics": [
+        "automated"
+      ],
+      "priority": "standard",
+      "verification_status": "official_api_metadata_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "US-FR-2026-24140",
       "source_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
