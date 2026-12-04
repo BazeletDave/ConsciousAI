@@ -13,6 +13,11 @@ This index preserves the chronological record of GRI's research. The [Master Res
 
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
+
+## December 4, 2026 | Algorithmic pluralism and effective decision authority
+
+[Comparative institutional AI philosophy, cultural authority and operational measurement protocol](2026-12-04-algorithmic-pluralism-cultural-authority.md) extends the existing AI Paradox, mobility field research, Sovereign Agentic Ledger and institutional assurance work. Working concepts and proposed measures only; no new project, causal finding or independent validation. Classroom interview material remains restricted absent research-use permission.
+
 ## November 27, 2026 | Sovereign Agentic Ledger working paper
 
 [Personal economic sovereignty, platform competition and institutional assurance](2026-11-27-sovereign-agentic-ledger-working-paper.md) consolidates the synthetic Maya and Devon cases with existing mobility research, financial evaluation, platform economics and Tiger Legacy governance. Conceptual synthesis only; product claims awaiting verification, no new project or engineering.
