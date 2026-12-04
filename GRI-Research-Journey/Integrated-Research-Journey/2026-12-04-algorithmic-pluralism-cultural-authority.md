@@ -24,3 +24,25 @@ Synthetic scenario: a personal agent seeks a mobility transaction while a platfo
 ## Existing research continuity
 [Institutional Power Amplification](2026-10-19-institutional-power-amplification-framework.md); [Sovereign Agentic Ledger](2026-11-27-sovereign-agentic-ledger-working-paper.md); [Mobility field research](../Algorithmic-Management/Uber-Lyft-Research/README.md); [Institutional leadership](../Algorithmic-Management-Institutional-Leadership/README.md); [Apple and China](../Global-Leadership/Apple-China-Institutional-Leadership/README.md); [Tiger Legacy](../Research-Governance/Tiger-Legacy/README.md).
 Independent GRI interpretation; no Thunderbird or faculty endorsement. No changes to production, collectors or frozen assurance records. No causal conclusion, independent replication or certification established.
+
+## Operational extension: formal versus effective decision authority
+December 4, 2026. Proposed measurement protocol within existing GRI work; no empirical validation.
+
+Unit of analysis: a bounded decision episode with a specified principal, institution, declared objective, feasible alternatives, authorization scope, observable outcome and observation window. Record jurisdiction, product version, account eligibility, missingness and evidence provenance. Separate the right to request an outcome from the ability to obtain it; neither implies entitlement to a scarce resource.
+
+| Dimension | Observable measure | Qualification |
+| --- | --- | --- |
+| Preference realization | Eligible episodes meeting predeclared preference / eligible observed episodes | Report eligibility uncertainty and demand constraints separately |
+| Refusal | Episodes with usable refusal and no documented penalty / tested eligible episodes | No observed penalty is not proof of absence |
+| Contestability | Resolved appeals / submitted eligible appeals; time to resolution | Distinguish reversal, explanation and rejection |
+| Delegation | Actions within verified scope and expiry / audited delegated actions | Unknown scope is not compliant |
+| Withdrawal | Verified terminated pathways / mapped in-scope pathways | Unmapped pathways and lawful retention separately disclosed |
+| Economic burden | Incremental time, distance and cost versus a documented comparator | Report gross and net separately; no causal attribution without design |
+
+Do not aggregate into a single sovereignty score before construct validation and justified weighting. Report denominators, uncertainty and missing data. Zero offers during verified active exposure is a count, not evidence of deliberate denial. Compare destination mode with ordinary mode under comparable conditions, without unsafe interaction while driving. Route progress should use remaining road distance to the declared destination, not straight-line distance; record detours and elapsed time separately.
+
+### Cultural intelligence and institutional comparison
+Use GLOBE and cross-cultural communication scholarship as sensitizing frameworks, not national stereotypes. Assess whether explanations, escalation and refusal are accessible in relevant languages and organizational contexts. Distinguish individual preferences from group averages. Classroom material remains restricted absent research-use authorization. Corporate leadership statements are declared objectives; product behavior and independently verified outcomes are separate evidence classes.
+
+### Falsifiability and assurance
+Hypothesis: formal decision rights may diverge from effective decision authority under competing optimization objectives. Rival explanations include scarcity, safety restrictions, legal duties, technical faults and user eligibility. Counterevidence includes comparable preference fulfillment, accessible appeal and verified withdrawal without disproportionate burden. Preserve adverse and null observations. Reference [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) for governance and measurement structure, not conformity. No live agent experiment, production change, or modification of frozen Tiger Legacy evidence.
