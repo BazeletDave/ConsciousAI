@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T20:49:23.994936+00:00",
+  "generated_at": "2026-12-05T02:54:30.389929+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -36,6 +36,18 @@
       "category": "international_regulatory",
       "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "2cc3588de1902655e7e3",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -132,18 +144,6 @@
       "category": "international_regulatory",
       "title": "Overwhelming majority of Europeans favour maintaining or increasing EU humanitarian aid",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2696",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "a0533d0d3b86fa6862f4",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commission proposes \u20ac800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
