@@ -1,13 +1,26 @@
 {
   "schema_version": "1.0",
   "mode": "automated_official_metadata_triage",
-  "generated_at": "2026-12-05T02:54:28.174867+00:00",
-  "source_last_collection_at": "2026-12-05T02:54:28.127241+00:00",
-  "source_registry_sha256": "7d2dde612acdc69034070ee175e1dbf34894690b8659e55775f1495b2d1d9d6e",
-  "source_records": 208,
-  "matched_records": 21,
-  "human_review_required": 21,
+  "generated_at": "2026-12-05T11:55:32.272990+00:00",
+  "source_last_collection_at": "2026-12-05T11:55:32.212045+00:00",
+  "source_registry_sha256": "0c56f77aa7b53cc4cbd19e0c18ef552aa90800258f07d8bc0034f76e48216a41",
+  "source_records": 213,
+  "matched_records": 22,
+  "human_review_required": 22,
   "queue": [
+    {
+      "id": "US-FR-2026-24702",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "publication_date": "2026-12-07",
+      "topics": [
+        "artificial intelligence"
+      ],
+      "priority": "standard",
+      "verification_status": "official_api_metadata_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "US-FR-2026-24604",
       "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
