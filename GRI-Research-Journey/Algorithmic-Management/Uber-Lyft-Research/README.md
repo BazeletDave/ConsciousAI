@@ -495,3 +495,8 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 ## December 4, 2026 | Destination mode field closeout
 
 [Corrected field record](2026-12-04-destination-mode-field-closeout.md): 429 odometer miles, two private transfers totaling $275, $25 fuel purchases, $250 cash residual before platform receipts and other costs. Previous overnight session excluded. Platform totals pending verification. Observed reverse pickup travel, cancellation exposure, filter exhaustion and congestion-related suspension inform directional alignment, allocation transparency and driver autonomy. These are researcher-reported observations, not evidence of proprietary algorithmic intent or causal effects. Existing longitudinal study only.
+
+
+## December 5, 2026 | Northbound field closeout
+
+[Closed field record](2026-12-05-northbound-field-closeout.md): $350.87 gross receipts, 329 odometer miles, 473 elapsed minutes, $20 fuel purchases. $190 direct, $112.26 Uber and $48.61 Lyft. Successful northbound allocation provides a descriptive counterexample to December 4 directional friction. Screenshot-supported platform earnings; private receipts researcher reported. No causal attribution, audited profit or new project.
