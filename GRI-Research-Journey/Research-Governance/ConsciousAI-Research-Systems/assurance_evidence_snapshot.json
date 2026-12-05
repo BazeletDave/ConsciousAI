@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "gri_deterministic_assurance_engine",
-  "generated_at": "2026-12-05T11:55:33.886200+00:00",
+  "generated_at": "2026-12-05T20:28:14.148067+00:00",
   "watchlist_updated_at": "2026-10-22",
   "evaluation_count": 4,
   "human_review_count": 4,
@@ -32,5 +32,5 @@
     }
   ],
   "scope": "Actual deterministic watchlist assurance evaluations; NOT production ML inference, model accuracy, or independent source verification.",
-  "content_sha256": "5964ede7cb3b233c8071d337960671ad70b0ba5655a7b6611ee70c1a107e349a"
+  "content_sha256": "83ace04cc2a591750c937a752dcb7518fef7059ca5dfdd62520fec2184af4f36"
 }
