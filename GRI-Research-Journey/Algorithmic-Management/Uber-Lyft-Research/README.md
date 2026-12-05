@@ -490,3 +490,8 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 ## December 1, 2026 | Closed field observation and cumulative economics
 
 [November 30 evening](2026-11-30-keys-ai-connect-evening-field-observation.md) · [December 1 closed observation](2026-12-01-comparative-mobility-field-observation.md) · [Cumulative three-session analysis](2026-12-01-cumulative-mobility-economics.md). Reported gross receipts $1,011.45 across 1,107 miles and 1,834 elapsed minutes; descriptive evidence, not audited profit or causal inference.
+
+
+## December 4, 2026 | Destination mode field closeout
+
+[Corrected field record](2026-12-04-destination-mode-field-closeout.md): 429 odometer miles, two private transfers totaling $275, $25 fuel purchases, $250 cash residual before platform receipts and other costs. Previous overnight session excluded. Platform totals pending verification. Observed reverse pickup travel, cancellation exposure, filter exhaustion and congestion-related suspension inform directional alignment, allocation transparency and driver autonomy. These are researcher-reported observations, not evidence of proprietary algorithmic intent or causal effects. Existing longitudinal study only.
