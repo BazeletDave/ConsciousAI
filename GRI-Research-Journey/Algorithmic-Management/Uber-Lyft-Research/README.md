@@ -500,3 +500,6 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 ## December 5, 2026 | Northbound field closeout
 
 [Closed field record](2026-12-05-northbound-field-closeout.md): $350.87 gross receipts, 329 odometer miles, 473 elapsed minutes, $20 fuel purchases. $190 direct, $112.26 Uber and $48.61 Lyft. Successful northbound allocation provides a descriptive counterexample to December 4 directional friction. Screenshot-supported platform earnings; private receipts researcher reported. No causal attribution, audited profit or new project.
+
+### December 4–5 financial reconciliation
+Researcher confirmed December 4 session totals with additional screenshots: $284.90 gross ($275 direct, $3.90 Uber cancellation, $6 Lyft). December 5 $350.87 gross. Combined $635.77 across 758 miles; $45 fuel purchases; $590.77 cash residual, not profit. Earlier pending coverage designation superseded for researcher-confirmed session totals; no independent audit. Overnight $180 excluded.
