@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 6, 2026 | Miami Art Week and physical and digital value amplification
+
+[Physical and digital value amplification](2026-12-06-miami-art-week-physical-digital-value.md) consolidates existing algorithmic management, autonomous mobility, advertising economics, telecommunications, coastal resilience, cybersecurity and institutional authority research. Founder David Grand reviewed and approved the entry on December 6, 2026. This is founder acceptance of a bounded conceptual synthesis, not independent empirical validation. Final campaign analytics, event-specific surge pricing, cellular utilization and postevent congestion remain unverified. No new research program or expenditure.
+
 ## December 4, 2026 | Algorithmic pluralism and effective decision authority
 
 **GRI intellectual milestone:** Intelligence improves the ability to achieve objectives. Wisdom requires the ability to reconsider them. Founder recognition, December 4, 2026; philosophical synthesis, not empirical validation. See the linked research entry.
