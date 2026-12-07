@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T02:32:31.523393+00:00",
+  "generated_at": "2026-12-07T13:21:35.592813+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -28,6 +28,66 @@
     }
   ],
   "queue": [
+    {
+      "id": "9462aafda213785680c6",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Daily News 07 / 12 / 2026",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2711",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "109eda60c79e89bb0031",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "d9d2e009d7f23368b904",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commission adopts new EU Merger Guidelines",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "c729772e14feeca14e1d",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Eiropas komis\u0101ra Valda Dombrovska runa Latvijas Atvese\u013co\u0161anas fonda p\u0113d\u0113j\u0101 maks\u0101juma sa\u0146em\u0161anas pas\u0101kum\u0101",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "abfaa8e8c14566432385",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "EU makes progress towards 2030 zero-pollution targets, including continued decline of air pollution",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "54448e0a1929190b3dc8",
       "source_id": "EU-COMMISSION-NEWS",
@@ -89,61 +149,25 @@
       "publication_authorized": false
     },
     {
-      "id": "7d18661f7a6d1d9fd47c",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
+      "id": "bb59bb0c7234aa48dfd0",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
       "category": "international_regulatory",
-      "title": "Speech by Commissioner Lahbib at the Access City Awards",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700",
+      "title": "\u00a3121 million to drive clean shipping and revitalise coastal communities",
+      "source_url": "https://www.gov.uk/government/news/121-million-to-drive-clean-shipping-and-revitalise-coastal-communities",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
     },
     {
-      "id": "09b19c73a24a07b6e775",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
+      "id": "317fb174b99a6e06b35e",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
       "category": "international_regulatory",
-      "title": "Commission disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "eb208151766dbb245209",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2698",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "1abb47c197408e532fbb",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "EU provides \u20ac94 million in humanitarian aid for South Sudan in 2026",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2697",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "ea65367269d77ea45271",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Overwhelming majority of Europeans favour maintaining or increasing EU humanitarian aid",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2696",
+      "title": "Transparency data: Clean maritime demonstration competition winners",
+      "source_url": "https://www.gov.uk/government/publications/clean-maritime-demonstration-competition-cmdc",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -360,30 +384,6 @@
       "category": "international_regulatory",
       "title": "Accredited official statistics: Vehicle licensing statistics: July to September 2027",
       "source_url": "https://www.gov.uk/government/statistics/announcements/vehicle-licensing-statistics-july-to-september-2027",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "53391ec339873cd63d62",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "Accredited official statistics: Road lengths in Great Britain: 2026",
-      "source_url": "https://www.gov.uk/government/statistics/announcements/road-lengths-in-great-britain-2026",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "f5ccea7348c4ea11aede",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "Vehicle Certification Agency business plan for 2026 to 2027",
-      "source_url": "https://www.gov.uk/government/speeches/vehicle-certification-agency-business-plan-for-2026-to-2027",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
