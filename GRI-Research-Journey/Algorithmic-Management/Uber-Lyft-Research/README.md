@@ -503,3 +503,8 @@ Bounded extension of the existing longitudinal research, institutional leadershi
 
 ### December 4–5 financial reconciliation
 Researcher confirmed December 4 session totals with additional screenshots: $284.90 gross ($275 direct, $3.90 Uber cancellation, $6 Lyft). December 5 $350.87 gross. Combined $635.77 across 758 miles; $45 fuel purchases; $590.77 cash residual, not profit. Earlier pending coverage designation superseded for researcher-confirmed session totals; no independent audit. Overnight $180 excluded.
+
+
+## December 6, 2026 | Art Basel field closeout
+
+[Closed field record](2026-12-06-art-basel-field-closeout.md): $421.61 gross, 243 miles, 450 minutes, $32 fuel purchases; $300 direct and $121.61 Lyft. Three-day gross $1,057.38 over 1,001 miles. Art Basel operating context, directional empty mileage and evidence limitations documented; no causal attribution or audited profit.

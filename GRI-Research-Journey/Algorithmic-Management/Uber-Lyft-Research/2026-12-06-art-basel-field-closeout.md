@@ -1,0 +1,7 @@
+# December 6, 2026 | Art Basel field closeout
+
+Existing GRI longitudinal algorithmic management research. Session 13:52–21:22 EST, 450 minutes; odometer 3194–3437, 243 miles; fuel range 553–275; $32 fuel at $3.449/gallon. Direct Keys AI Connect cash $300 (researcher reported); Lyft screenshot-supported receipts $53.31, $12.14, $56.16, totaling $121.61; gross $421.61, $56.21/hour, $1.74/mile; cash residual $389.61, not profit. Lyft engaged miles 56.15, 8.04, 28.30; cancellation $0. Final directional ride $56.16 over 28.30 engaged miles plus reported 27 empty miles and 36 minutes, assuming nonoverlap: $1.02/mile versus $1.98 engaged only. 
+
+December 4–6 comparison: gross $284.90/$350.87/$421.61; miles 429/329/243; fuel purchases $25/$20/$32. Combined $1,057.38 over 1,001 miles; $980.38 cash residual. Prior overnight $180 excluded. 
+
+Art Basel weekend is a contextual operating condition: examine demand displacement across South Florida, congestion, compensation responsiveness, directional allocation and independent scheduling. Event-specific causal effects remain unverified; no matched non-event baseline or independent traffic/demand data. Direct receipts represent 71.2% of December 6 gross. Distinguish whole journey economics from compensated transactions. Fuel purchases are not measured consumption; depreciation, taxes and full costs excluded. Screenshot evidence summarized, not uploaded; no independent audit or signed ledger. No new project.
