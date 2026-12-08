@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 8, 2026 | Governed AI facilitated management
+
+The founder expanded the existing organic visibility observation to examine AI facilitated operational coordination under human strategic authority. The [dated protocol extension](../Algorithmic-Management/Digital-Platform-Visibility/observational-study-001-organic-visibility.md#december-8-2026--bounded-ai-facilitated-management-extension) connects platform distribution, resource allocation, publishing economics, mobility and institutional assurance. Efficiency and dependency are evaluation questions, not established outcomes. Preserve evidence provenance, confidential boundaries and existing research architecture. No new research program or infrastructure.
+
 ## December 6, 2026 | Institutional convergence and reflexive algorithmic management
 
 Founder David Grand approved the institutional synthesis and 30 day organic growth observation on December 6. GRI connects ConsciousAI research continuity, AI Paradox decision authority, mobility field research, Tiger Legacy assurance, the Governance Intelligence Dashboard and public engagement through Sunday Funday. This is conceptual institutional alignment, not a claim of deployed integration or independent assurance.
