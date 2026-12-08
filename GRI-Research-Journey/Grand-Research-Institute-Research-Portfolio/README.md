@@ -19,6 +19,7 @@
 | Public policy and institutional governance | [Global AI and SI governance](../Institutional-Governance/Global-AI-SI-Governance/README.md) |
 | New AI information exposure and institutional adaptation | [Living AI Ecosystem](../Living-AI-Ecosystem/README.md) |
 | Leadership, strategy and institutional theory | [Algorithmic Management and Institutional Leadership](../Algorithmic-Management-Institutional-Leadership/README.md) |
+| AI facilitated management and organic visibility | [Observational Study 001](../Algorithmic-Management/Digital-Platform-Visibility/observational-study-001-organic-visibility.md) |
 | Applied platform management and field research | [Uber and Lyft research](../Algorithmic-Management/Uber-Lyft-Research/README.md) |
 | AI decision architecture and October 2026 academic context | [The AI Paradox research edition](../../Research-Journey/AI-Leadership/Algorithmic-Management/2026-10-15-anatomy-of-ai-decision/OCTOBER_2026_RESEARCH_EDITION.md) |
 | **Cambodian antiquities, Douglas Latchford, and the Legitimacy Paradox** | [**Explore the historical research and AI Paradox connection**](../Integrated-Research-Journey/Legitimacy-Paradox-Cambodian-Antiquities.md) |
