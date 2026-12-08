@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T13:21:35.592813+00:00",
+  "generated_at": "2026-12-08T04:22:29.854955+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -28,6 +28,42 @@
     }
   ],
   "queue": [
+    {
+      "id": "1c3ce811de3d5c67bbe2",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "89066ac6195f029beef2",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commission welcomes political agreement to strengthen the control of drug precursors in the EU",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "f90a29aed743d1e72f38",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Speech by President von der Leyen at the Euro-Chanukah 2026",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2714",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "9462aafda213785680c6",
       "source_id": "EU-COMMISSION-NEWS",
@@ -89,6 +125,18 @@
       "publication_authorized": false
     },
     {
+      "id": "646945e7819b5f3ac224",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commission clears \u20ac490 million Greek State aid for Hellenic Post's universal postal service obligation",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
       "id": "54448e0a1929190b3dc8",
       "source_id": "EU-COMMISSION-NEWS",
       "publisher": "European Commission Press Corner",
@@ -101,49 +149,13 @@
       "publication_authorized": false
     },
     {
-      "id": "2cc3588de1902655e7e3",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
+      "id": "641186dd18b050e2c2e0",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
       "category": "international_regulatory",
-      "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "25928e092ca8e305f88f",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate \u201cFrom Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem\u201d",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "fc3353a78c3108e744a6",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "c3ed8dfeca1c428839e8",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Daily News 04 / 12 / 2026",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
+      "title": "Guidance: Forthcoming changes and previous versions of TAG",
+      "source_url": "https://www.gov.uk/government/publications/forthcoming-changes-and-previous-versions-of-tag",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -377,24 +389,12 @@
       "publication_authorized": false
     },
     {
-      "id": "1e73e69fbad224c30485",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "Accredited official statistics: Vehicle licensing statistics: July to September 2027",
-      "source_url": "https://www.gov.uk/government/statistics/announcements/vehicle-licensing-statistics-july-to-september-2027",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
       "id": "bf5d5a49a20e4dd1eb72",
       "source_id": "UBER-ENGINEERING",
       "publisher": "Uber Engineering",
       "jurisdiction": "corporate",
       "category": "mobility_industry",
-      "title": "Skip to main content",
+      "title": "English, English",
       "source_url": "https://www.uber.com/us/en/blog/engineering/",
       "verification_status": "official_publisher_index_link_unreviewed",
       "discovery_method": "official_html_index",
