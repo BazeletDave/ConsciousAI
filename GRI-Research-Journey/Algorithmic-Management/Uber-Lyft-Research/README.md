@@ -508,3 +508,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 6, 2026 | Art Basel field closeout
 
 [Closed field record](2026-12-06-art-basel-field-closeout.md): $421.61 gross, 243 miles, 450 minutes, $32 fuel purchases; $300 direct and $121.61 Lyft. Three-day gross $1,057.38 over 1,001 miles. Art Basel operating context, directional empty mileage and evidence limitations documented; no causal attribution or audited profit.
+
+
+## December 7, 2026 | Split session field closeout
+
+[Closed field record](2026-12-07-split-session-field-closeout.md): $572.05 gross, $550 direct and $22.05 Uber; conditional 658 miles and 1002 session minutes; $36.35 fuel purchases. December 4–7 cumulative $1,629.43 gross across conditional 1,659 miles. Morning baseline and duration require confirmation; no causal or audited profitability claim.
