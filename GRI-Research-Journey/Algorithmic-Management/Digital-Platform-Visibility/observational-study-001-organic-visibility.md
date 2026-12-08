@@ -75,3 +75,14 @@ Archive the user-supplied original screenshot and link the specific original vid
 **Research classification:** Descriptive baseline, not a causal experiment or proof of algorithmic bias.
 
 **Institutional context:** An independent Grand Research Institute research initiative associated with THE BACK DOOR project. No university review, approval, endorsement or human-subjects determination is asserted.
+
+
+## December 8, 2026 | Bounded AI facilitated management extension
+
+The founder directed the existing December 6 through January 5 observation toward native social audience development and governed AI operational coordination. This extends the original study; it does not replace its video-level protocol or establish a new research program. Channel-level totals and individual video counts are distinct units of analysis. The December 6 screenshot baseline (2 subscribers, 39 videos, 5,540 lifetime views) and stale connector snapshot (5,571 video views, 58 likes, 2 comments, 2 subscribers) remain separate; fresh comparable baseline pending.
+
+Record timestamp, account identity, metric definition, reporting window, source, freshness, missingness, management recommendation, human approval, actual action, resource use and outcome. Track audience development, public discoverability and observable referral or redistribution evidence; do not infer purchase intent, AI recommendations or causal optimization gains from exposure alone. Record labor time where available, distinguish zero additional spend from zero economic cost, and preserve at least two uploads after verified quota renewal. No paid promotion, new infrastructure, account changes or publication without approved media and verified capacity. Native social channels are the distribution priority; confidential commercial planning is excluded.
+
+Weekly checkpoints assess identity and discoverability, audience development, search amplification and readiness, with cumulative assessment January 5. Compare external platform allocation with internal AI facilitated management, retaining human strategic ownership and approval authority. Cross-sector analogies to medicine, defense, consumer marketing and research are conceptual, not empirical findings. No independent validation or causal efficiency claim is made.
+
+Related: [Integrated Research Journey](../../Integrated-Research-Journey/README.md), [publishing economics](../../Algorithmic-Management-Institutional-Leadership/2026-11-30-publishing-platform-economics-case.md), [mobility research](../Uber-Lyft-Research/README.md).
