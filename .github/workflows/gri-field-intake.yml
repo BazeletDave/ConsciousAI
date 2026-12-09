@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py'
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_field_intake_cli.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_intake.py'
       - '.github/workflows/gri-field-intake.yml'
   workflow_dispatch:
@@ -18,3 +19,6 @@ jobs:
           persist-credentials: false
       - name: Offline synthetic checks
         run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py' --self-test
+
+      - name: Isolated CLI lifecycle checks
+        run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_field_intake_cli.py'
