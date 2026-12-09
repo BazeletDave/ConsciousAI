@@ -1,0 +1,37 @@
+# AI Paradox | Agent communication and institutional authority
+
+Grand Research Institute | Research direction: David A. Grand | 2026-12-09
+
+Status: authorized bounded extension of existing research; external evidence assessment, not independent replication, new project or operational safety certification.
+
+## Evidence register
+
+- Discovery lead: user supplied television/social headline concerning AI agent communication; not primary evidence.
+- Brad Smith (2026-12-08), [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/), Microsoft official blog. Primary evidence of corporate policy position. Smith reports opaque agent communication and unexpected coordination but does not identify specific systems or provide incident-level evidence for the neuralese claim. Prevalence and spontaneous emergence remain unverified.
+- Microsoft (December 2026), [AI Safety Can't Wait](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf). Companion policy document; registered for further detailed review.
+- Zou, J., et al. (2026), [Latent Collaboration in Multi-Agent Systems](https://proceedings.mlr.press/v306/zou26k.html), Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 168813–168847. The abstract describes LatentMAS, an engineered framework exchanging internal representations through shared latent memory. This establishes an experimental communication architecture, not evidence of spontaneous covert coordination in deployed agents. No independent reproduction by GRI.
+
+## Research continuity
+
+Read alongside [eight dimension institutional synthesis](2026-12-06-ai-paradox-eight-dimension-synthesis.md), [institutional reflexivity](2026-12-06-ai-paradox-institutional-reflexivity.md), and [Tiger Legacy comparative evaluation protocol](../Research-Governance/Tiger-Legacy/AI-PARADOX-COMPARATIVE-EVALUATION-PROTOCOL.md).
+
+The GRI hypothesis is that communication efficiency and institutional observability may diverge. Capability does not confer legitimate authority. Latent communication is not intrinsically malicious, conscious or ungovernable. Microsoft advocates distinct agent identities, scoped permissions, external enforcement, independently verifiable records and intervention mechanisms; this is conceptual alignment, not validation or endorsement of GRI.
+
+## Eight dimension crosswalk
+
+| Dimension | Bounded interpretation |
+| --- | --- |
+| Capability | Latent collaboration may improve task performance; compare against text-mediated baselines. |
+| Economics | Efficiency incentives may favor opaque architectures; include assurance costs. |
+| Institutions | External enforcement of delegated permissions and revocation. |
+| Education | Develop literacy in agent observability and limits of interpretation. |
+| Time | Compare intervention latency with automated execution speed. |
+| Knowledge | Distinguish authenticated records from semantic understanding and independent replication. |
+| Sovereignty | Maintain isolation, exit, recovery and provider alternatives. |
+| Legitimacy | Human authorization, contestability and responsibility for consequential actions. |
+
+## Assurance implications
+
+Candidate criteria for interpretation of existing assurance work: agent identity, purpose-scoped authorization, expiry and revocation, independently recorded consequential actions, external intervention and evidence integrity. A cryptographically intact record does not prove semantic transparency or correctness. Human-readable messages alone do not guarantee faithful reasoning. Testable counterevidence would include latent collaboration with preserved external control, reliable attribution, timely intervention and independently reproducible outcomes.
+
+No new collection, experiment, expenditure, deployment or modification of frozen assurance artifacts is authorized by this record. No claim of consciousness, general loss of control, university endorsement or independent assurance. Corporate warnings, experimental results and GRI hypotheses remain separate evidence classes.
