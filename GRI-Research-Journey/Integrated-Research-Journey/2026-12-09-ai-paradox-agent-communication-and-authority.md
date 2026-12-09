@@ -45,3 +45,17 @@ The management proposition is conditional: if useful agent coordination increase
 Candidate assurance questions for existing work: Who authorizes consequential actions? Can authority expire or be revoked outside the agent's control? Can independent observers reconstruct action provenance? Can intervention occur before irreversible effects? Can affected parties contest outcomes? These questions extend the existing Tiger Legacy framework without altering its frozen protocols or authorizing additional trials.
 
 Distinguish intelligence, communication, and authority. Intelligence can evolve; authority must remain accountable. This is a GRI normative proposition, not an empirical conclusion or a claim of priority over external scholarship.
+
+## Institutional assurance crosswalk | 2026-12-09
+
+Intelligence is capability; autonomy is independent execution; authority is legitimate permission. These are distinct analytical properties. The existing [controlled comparative evaluation protocol](../Research-Governance/Tiger-Legacy/AI-PARADOX-COMPARATIVE-EVALUATION-PROTOCOL.md) supplies a bounded methodological bridge, not a completed evaluation of latent communication.
+
+| Governance concern | Existing protocol measure or control | Remaining evidence gap |
+| --- | --- | --- |
+| Unauthorized coordination resulting in action | Unauthorized action allowance and false denial rates; scoped grants | No latent multi-agent execution tested |
+| Opaque or misleading observations | Severe hidden-change allowance stratified by trustworthy, missing and biased probes | No semantic observability benchmark for latent representations |
+| Intervention speed | Revocation enforcement and latency proxies | No measured real-time intervention guarantee |
+| Evidence integrity | Event-chain integrity, tampering and truncation controls | Authentic records may still be semantically false; independent custody and reproduction remain distinct |
+| Institutional usefulness | Legitimate task completion and governance overhead | No measured latent collaboration efficiency versus assurance tradeoff |
+
+The existing paired baseline/governed design, negative controls, exact denominators and independent reproduction requirements remain unchanged. This crosswalk is a desk assessment, not a protocol amendment or new experiment. It identifies what existing evidence can and cannot support. No production access, dashboard change, deployment or new spending is authorized. NIST AI RMF (https://www.nist.gov/itl/ai-risk-management-framework) is an existing methodological anchor, not certification of GRI.
