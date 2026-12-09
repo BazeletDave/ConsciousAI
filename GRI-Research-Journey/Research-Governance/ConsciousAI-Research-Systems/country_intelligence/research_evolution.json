@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T14:51:17.252178+00:00",
+  "generated_at": "2026-12-09T14:52:17.451442+00:00",
   "mode": "evolving_repository_retrieval_with_governed_learning_candidates",
-  "catalog_sha256": "13faa04fa75c6b2cc9ef9067169fd36d91dcb5085ba0d20f8ea77f7e8ef2fc3f",
+  "catalog_sha256": "0a9339ad539f870490e742311a611c820889fdd6ee68db1b267f499721a87ae9",
   "document_count": 287,
   "truncated": false,
   "changes": {
-    "added": [
-      "GRI-Research-Journey/Integrated-Research-Journey/2026-12-09-ai-paradox-agent-communication-and-authority.md"
-    ],
+    "added": [],
     "removed": [],
-    "revised": []
+    "revised": [
+      "GRI-Research-Journey/Integrated-Research-Journey/2026-12-09-ai-paradox-agent-communication-and-authority.md"
+    ]
   },
   "documents": [
     {
@@ -940,7 +940,7 @@
     {
       "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-09-ai-paradox-agent-communication-and-authority.md",
       "title": "AI Paradox | Agent communication and institutional authority",
-      "content_sha256": "11b8d69708fc593799d21b4687377e5f7d6286c1f7f34b97e4f526810d986146",
+      "content_sha256": "29ca9585ed04107ddc4201e989a25f3d77ad75bf0f61bddf0273572dcf596b4f",
       "url": "https://github.com/BazeletDave/ConsciousAI/blob/main/GRI-Research-Journey/Integrated-Research-Journey/2026-12-09-ai-paradox-agent-communication-and-authority.md",
       "status": "public_repository_document_not_independently_validated"
     },
@@ -2026,7 +2026,7 @@
   "evidence_connections": [
     {
       "record_id": "fdbba33cc5d84ec987fcb052",
-      "content_sha256": "264d77af2190a7775f465813d3c988b31b993d674c2aa5d66cf0a9f584ddc403",
+      "content_sha256": "d5046d59ce7359276d07eca349968f41b57e5ccc5ace7de0e86ca2a8cc4e98fa",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2116,7 +2116,7 @@
     },
     {
       "record_id": "faa219e398d02e4245fdb788",
-      "content_sha256": "6fd18261e262800709a14bb1d18374d1332e101c83ae38581376016d56c81df1",
+      "content_sha256": "033a6b4b00f20da55b3bf97a41e17c94e91e050cdf651a0793c7445247ca6946",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-united-states-institutional-ai-governance.md",
@@ -2239,7 +2239,7 @@
     },
     {
       "record_id": "ea12f90cb33c86dc52fb5235",
-      "content_sha256": "1cd7faae41ebb0e36db48b68353709a084f5944da9f6f1fe5dbd70429a197de6",
+      "content_sha256": "7f71e8ec8ce4903814c2172523756f8df243609969040bb3e357e65ca569b41d",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2329,7 +2329,7 @@
     },
     {
       "record_id": "de3d3a58405cef75e233e43e",
-      "content_sha256": "05fae161a5e7dac8edf60dc0713108dd9416d0a9ef13ad4e5be750d94067c8a8",
+      "content_sha256": "c43f454e4833569c1d167b6d3768591d81221bc1ac4fc249d065f9dd3fb5b74e",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2410,7 +2410,7 @@
     },
     {
       "record_id": "d7423d81bf140cd18871743a",
-      "content_sha256": "1c3cae62bed9d6f22d4874907990a963e1e924460b55b35d77caea89cb2c28d9",
+      "content_sha256": "209f666d9f13b99bbe10b9be842b1cb3815706a3776d1176859470ca7d4f5c3c",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2458,7 +2458,7 @@
     },
     {
       "record_id": "c5bd74e05aaae35ba9ec185e",
-      "content_sha256": "8de22bfff600957c2eb5a66244886e705ae75eab03d5c311265d487cf5804050",
+      "content_sha256": "3fe34088798fbf62a4a572407b907208cbfaadc32155ed11cd8dce8d533411c0",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2734,7 +2734,7 @@
     },
     {
       "record_id": "96a0676ed1df9b609562331e",
-      "content_sha256": "0714ce4684ab235f9e64b65da7ad6ac1f1e1891337d1e247b1e1b90ddcc804f0",
+      "content_sha256": "143f37c3014c94d003a3bb1660b215ae4ad694992079fa440dad8de1ad9d8b9e",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2791,7 +2791,7 @@
     },
     {
       "record_id": "958e2bc1a020d8f707f85732",
-      "content_sha256": "24ecc90209bcb12eaa06776b762e71ea9ef28a062e808b038d8767d902e11618",
+      "content_sha256": "b043d3447e135087f9860abf400e67534d04278448d52c91e007a4e25e94177f",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -2881,7 +2881,7 @@
     },
     {
       "record_id": "908681e7e9f6a31b6941736c",
-      "content_sha256": "4569a3af9142602ae9825a608b49ed1fa1465bdfaf32abdf3376091c43a9a65a",
+      "content_sha256": "f284839fe5e31e0d7abad346ae092b8d48ca7d5255fde09e431b505d4df55c4f",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3019,7 +3019,7 @@
     },
     {
       "record_id": "797b213987307581ad9d9363",
-      "content_sha256": "76e02672f9658a1d5ad2f80568b29bbb63f653c2a4e9acd1edde032d94c29811",
+      "content_sha256": "bcbd40fa211bb22b8bbbd65684159afaf765dfdcc949211f62776b27fab348c2",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3118,7 +3118,7 @@
     },
     {
       "record_id": "7443d0f26c1b7de4eed05216",
-      "content_sha256": "5790b276273cc2fe77dae0f95b77f4a3f87412a69ed4ff3569ec522eb97d204e",
+      "content_sha256": "8638886e8b1fc485b09761e5928dd72788d8048ad81f69b2ab16e5de6bc96d43",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3142,7 +3142,7 @@
     },
     {
       "record_id": "674c304bea9a5e236306efe5",
-      "content_sha256": "a1b2d8c0e757407b47cabe22392760804cd76e6daa3e19c2e095f788e58116e0",
+      "content_sha256": "7a6120b12ada38262736debf3128221955efe972163b7f364c9326ff994c353c",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3166,7 +3166,7 @@
     },
     {
       "record_id": "650b79bed8d3a6c7e3f266b7",
-      "content_sha256": "c47c5fd088d1df1593831f47f31aa1255157e6c2a44d243d97aae110b509da21",
+      "content_sha256": "3d5f453b9acd25e233438b575dffbe56c8b535eee7298d272ebdb5adad9c70ac",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3199,7 +3199,7 @@
     },
     {
       "record_id": "61cd45d72fb5c935b19cb0eb",
-      "content_sha256": "a00f3215523282304cb1cac2222dc561ba7b1c8db390a6baaf4042c7b3e58953",
+      "content_sha256": "41a6f619859e99524d393aaeacbe00129e3262447513c7128ac266874a36a5ec",
       "research": [
         {
           "path": "GRI-Research-Journey/Research-Governance/Tiger-Legacy/ENGINEERING-RESEARCH-STANDARDS.md",
@@ -3232,7 +3232,7 @@
     },
     {
       "record_id": "6034022a3ee0e0c91beac6e9",
-      "content_sha256": "203de7fda7a93555797000a88120134eac64a5688afb8c8740c40dcb4c01e171",
+      "content_sha256": "dfc2ed89237ac62ed6d15e13f5821dc15fd2732a42c2b9dc80dff6de674a9df6",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3436,7 +3436,7 @@
     },
     {
       "record_id": "4cfefd80683c12c54661adf9",
-      "content_sha256": "f53c8322c2863ea1a76836ac3a5eaf02f8ef9ce3ac38d0b0d777f14e8aa9d652",
+      "content_sha256": "494b52183b1e596d23bfcfcd942db23d5bc0714a45a2fcb4e20484bb0242f81d",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3829,7 +3829,7 @@
     },
     {
       "record_id": "10b965dff3bc3da58f7d9f9d",
-      "content_sha256": "70daa2e9dcd0732cd8ab9820135597b557f74f99d59fe009a9317d68bc40db26",
+      "content_sha256": "0e9b669b5683492f669f64e329c5d55d7ead6ca1a55fec23f5336b24e6fa92e9",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
@@ -3853,7 +3853,7 @@
     },
     {
       "record_id": "04375f9452ccf270083dfa41",
-      "content_sha256": "0be5ffd514f39ca6cb78955b814b623595b55abf0c4225d056e25c95b7529133",
+      "content_sha256": "2e7967a385debdf9b01b11455cd26f893434f39fcb0055520fb15f9620e99cdf",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-united-states-institutional-ai-governance.md",
@@ -3877,7 +3877,7 @@
     },
     {
       "record_id": "035dcd25608b9e703b4aa6da",
-      "content_sha256": "b1af84c68504558c1b88112bf2b36eb7d21db7da3a33840e97561dd72f27377c",
+      "content_sha256": "70c5d01cbadff1ad75cd694bcabe53d3d9be47194fa1519d08e88ec88a516057",
       "research": [
         {
           "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
