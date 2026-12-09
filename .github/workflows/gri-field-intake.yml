@@ -22,3 +22,6 @@ jobs:
 
       - name: Isolated CLI lifecycle checks
         run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_field_intake_cli.py'
+
+      - name: Authenticated intake checks
+        run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_authenticated_intake.py'
