@@ -42,3 +42,15 @@ No compliance finding, peer review, independent certification or AI attribution 
 
 ## Founder review record | December 8, 2026
 David Grand confirmed completion of founder review and authorized recording that confirmation in ConsciousAI. Acceptance applies to the bounded conceptual extension of the AI Paradox concerning institutional dependency, operational resilience and human agency. This is founder review, not independent academic or forensic validation, authenticated independent adjudication, or release approval. Research candidate status remains unchanged. Independent review, cryptographic ledger admission and dashboard integration remain pending under existing governance procedures. No new research program is authorized by this record.
+
+## Assurance preparation | December 8, 2026
+Baseline Git commit: db71bd85d86f4ef412be0a66bb6e4b4bb4f3d30d; baseline blob: 040a98a680eb7f1edfa122a4f646f657346eca54. Assistant source recheck on December 8 successfully retrieved E1, E2 and E3 at the URLs above. E1 publication time 15:40 EST; E2 13:36 as displayed; E3 date only. All support reported service disruption and attributed corporate response. E4 is supported by E2 but not separately verified. E1 attributes scale figures to the annual report; primary filing not directly checked in this review. Do not equate headline breach language with verified intrusion mechanism. Shared company attribution limits independence. No source snapshots or signatures obtained.
+
+### Independent reviewer acceptance criteria
+1. Reproduce source retrieval and confirm publication metadata, scope and attribution; check primary corporate and regulatory records independently.
+2. Separate protective shutdown from malicious service interruption; evaluate alternative explanations and counterexamples to the dependency hypothesis.
+3. Verify denominators and operational definitions before assigning numerical measures; preserve unknowns.
+4. Document rights, conflicts, reviewer identity and adjudication through authorized private channels. Freeze the reviewed digest only after adjudication.
+5. Require explicit release approval and existing ledger schema validation before signing or dashboard ingestion.
+
+Disposition: research candidate; ready for reviewer assignment, not independently reviewed. This is an assistant-assisted source check, not independent human assurance. No production changes or ledger admission.
