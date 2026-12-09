@@ -35,3 +35,13 @@ The GRI hypothesis is that communication efficiency and institutional observabil
 Candidate criteria for interpretation of existing assurance work: agent identity, purpose-scoped authorization, expiry and revocation, independently recorded consequential actions, external intervention and evidence integrity. A cryptographically intact record does not prove semantic transparency or correctness. Human-readable messages alone do not guarantee faithful reasoning. Testable counterevidence would include latent collaboration with preserved external control, reliable attribution, timely intervention and independently reproducible outcomes.
 
 No new collection, experiment, expenditure, deployment or modification of frozen assurance artifacts is authorized by this record. No claim of consciousness, general loss of control, university endorsement or independent assurance. Corporate warnings, experimental results and GRI hypotheses remain separate evidence classes.
+
+## Founder interpretation and conceptual extension | 2026-12-09
+
+Research direction identifies this development as a manifestation of the AI Paradox, not a separate research stream. Three interacting asymmetries are proposed within the existing eight dimensions: cognitive (processing capacity), communicative (semantic observability), and temporal (execution versus intervention latency). These are conceptual lenses, not validated measures or additional dimensions.
+
+The management proposition is conditional: if useful agent coordination increases while independent observability and timely intervention deteriorate, institutional dependency may increase without a corresponding increase in accountable control. The countercase is equally important: externally enforced decision rights and reliable action-level evidence may preserve legitimate control despite limited access to internal representations.
+
+Candidate assurance questions for existing work: Who authorizes consequential actions? Can authority expire or be revoked outside the agent's control? Can independent observers reconstruct action provenance? Can intervention occur before irreversible effects? Can affected parties contest outcomes? These questions extend the existing Tiger Legacy framework without altering its frozen protocols or authorizing additional trials.
+
+Distinguish intelligence, communication, and authority. Intelligence can evolve; authority must remain accountable. This is a GRI normative proposition, not an empirical conclusion or a claim of priority over external scholarship.
