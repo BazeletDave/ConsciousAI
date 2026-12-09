@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:44:21.993961+00:00",
+  "generated_at": "2026-12-09T05:42:49.090762+00:00",
   "records": [
     {
       "id": "ZOOX-SAFETY",
@@ -34,6 +34,23 @@
       "verification_status": "publisher_page_observation_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
+    },
+    {
+      "id": "BRA-ANAC-AAM",
+      "source_id": "BRA-ANAC-AAM",
+      "publisher": "ANAC",
+      "title": "Anac abre consultas setoriais sobre critérios de aeronavegabilidade e ruído para o eVTOL EVE-100 Portal Gov.br",
+      "source_url": "https://www.gov.br/anac/pt-br/noticias/2026/anac-abre-consultas-setoriais-sobre-criterios-de-aeronavegabilidade-e-ruido-para-o-evtol-eve-100",
+      "country_codes": [
+        "BRA"
+      ],
+      "content_sha256": "193580b2ed3ede73273dd42faf148e705b59294624b8380e105e04220291cb38",
+      "published_at": null,
+      "source_kind": "dated_regulator_consultation_announcement",
+      "configured_track": "air_mobility",
+      "verification_status": "publisher_page_observation_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
     }
   ],
   "sources": [
@@ -59,8 +76,8 @@
     },
     {
       "source_id": "BRA-ANAC-AAM",
-      "status": "failed",
-      "error_type": "URLError"
+      "status": "fetched",
+      "bytes": 336834
     },
     {
       "source_id": "ISR-TRAFFIC-AUTHORITY",
