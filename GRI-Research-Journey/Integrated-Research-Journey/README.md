@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 8, 2026 | Institutional dependency and operational resilience
+
+[Principal Financial evidence register](2026-12-08-principal-operational-resilience-evidence.md) extends existing AI Paradox and institutional assurance research. Founder endorsed the conceptual connection on December 8. The proposed mechanism distinguishes legal entitlement, effective access and operational authority. AI causation, financial losses and independent forensic assurance remain unestablished. Compare continuity of essential functions, alternative access and recovery against documented governance controls; do not equate financial and mobility failure mechanisms. Research candidate only; independent review and ledger admission remain pending under the continuous intake protocol. No new research program.
+
 ## December 8, 2026 | Governed AI facilitated management
 
 The founder expanded the existing organic visibility observation to examine AI facilitated operational coordination under human strategic authority. The [dated protocol extension](../Algorithmic-Management/Digital-Platform-Visibility/observational-study-001-organic-visibility.md#december-8-2026--bounded-ai-facilitated-management-extension) connects platform distribution, resource allocation, publishing economics, mobility and institutional assurance. Efficiency and dependency are evaluation questions, not established outcomes. Preserve evidence provenance, confidential boundaries and existing research architecture. No new research program or infrastructure.
