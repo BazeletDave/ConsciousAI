@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py'
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/authenticated_intake.py'
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_authenticated_intake.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_field_intake_cli.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_intake.py'
       - '.github/workflows/gri-field-intake.yml'
