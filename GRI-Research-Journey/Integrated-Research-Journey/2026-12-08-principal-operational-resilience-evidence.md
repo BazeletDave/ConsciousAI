@@ -80,3 +80,16 @@ Mobility evidence provenance: founder contemporaneous field reports, not indepen
 
 ### Evaluation gate
 For future observations capture eligible action, attempted action, outcome, available alternatives, actual choice, appeal attempt and outcome, interruption and restoration timestamps, exposure window, and source identifier. Record not applicable separately from unknown. Compare within case families before cross-sector synthesis. Include successful automation and protective shutdown counterexamples. Assess interrater agreement using independently coded records; establish construct validity and sampling adequacy before any weighting or composite score. Preserve confidential review artifacts outside public repository. No promotion beyond research candidate; no new project, spending, ledger signing or production changes.
+
+## Prospective HARI validation protocol | December 8, 2026
+Founder authorized continuation. Use existing field sessions only; no additional spending or research stream. Before each observation window record intended objective, platform/filter state, start/end time and eligible action definition. Log all observed offers, including successful offers, rejections and cancellations; record pickup and destination alignment separately, actual incremental miles only when measured, and reasons as attributed rather than inferred. Record alternative channels, appeal attempts, restoration and evidence identifiers; omit personal identifiers. Use unknown and not applicable separately. Unit: action opportunity nested within session; do not treat repeated offers as independent participants. Compare within platform and comparable geography/time strata; selection, demand and traffic confounding remain. No causal or population inference from single-driver observations.
+
+### Validation gates
+- Feasibility: report completeness by field and reconcile duplicate or conflicting records before analysis.
+- Reliability: two authorized independent coders apply the same codebook to a frozen sample; report agreement and disagreements, with uncertainty; no invented reviewer results.
+- Construct validity: examine whether observed access, autonomy, contestability, redundancy and recovery are distinct and correspond to their definitions; seek counterexamples and alternative explanations.
+- Quantitative readiness: determine sample requirements from observed variability and intended estimand; no arbitrary weights or composite score. Report denominators, missingness and uncertainty.
+- Release: independent adjudication and authenticated approval specific to this extension, under existing intake controls.
+
+### Blank observation record
+Fields: observation_id; session_id; source_ref; window_start; window_end; platform; intended_action; eligibility_rule; offered_action; attempted_action; outcome; pickup_alignment; destination_alignment; actual_incremental_miles; alternatives_available; alternative_used; appeal_attempt; appeal_outcome; interruption_start; restoration_time; missingness_reason; confounders; coder_id_private. No fabricated observations. This is a protocol, not a completed validation study.
