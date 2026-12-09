@@ -54,3 +54,6 @@ Baseline Git commit: db71bd85d86f4ef412be0a66bb6e4b4bb4f3d30d; baseline blob: 04
 5. Require explicit release approval and existing ledger schema validation before signing or dashboard ingestion.
 
 Disposition: research candidate; ready for reviewer assignment, not independently reviewed. This is an assistant-assisted source check, not independent human assurance. No production changes or ledger admission.
+
+## Concorde Trial Review Team determination | December 8, 2026
+Founder David Grand reports that the Concorde Trial Review Team completed its review and approved release. This records the founder's explicit attestation of the team's determination; the underlying reviewer report, authenticated identities, reviewed digest, signatures, findings and adjudication record were not supplied to the assistant. Independent authentication and reconciliation against the existing intake protocol remain pending. This entry does not itself authorize promotion in the assurance ledger or production dashboard, or establish forensic verification or AI causation. Preserve the reported approval and request the authorized private review artifacts before formal release admission.
