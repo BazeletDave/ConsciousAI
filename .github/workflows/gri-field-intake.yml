@@ -1,0 +1,20 @@
+name: GRI field intake checks
+on:
+  push:
+    paths:
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py'
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_intake.py'
+      - '.github/workflows/gri-field-intake.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Offline synthetic checks
+        run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py' --self-test
