@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/field_intake.py'
+      - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/historical_intake_pilot.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/authenticated_intake.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_authenticated_intake.py'
       - 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_field_intake_cli.py'
@@ -27,3 +28,6 @@ jobs:
 
       - name: Authenticated intake checks
         run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/test_authenticated_intake.py'
+
+      - name: Historical field evidence pilot
+        run: python3 'GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/historical_intake_pilot.py'
