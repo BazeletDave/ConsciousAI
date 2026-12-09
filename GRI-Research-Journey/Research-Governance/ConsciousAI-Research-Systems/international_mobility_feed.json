@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T14:57:49.450159+00:00",
+  "generated_at": "2026-12-09T20:55:20.015446+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -28,6 +28,54 @@
     }
   ],
   "queue": [
+    {
+      "id": "10f70954c23c5363bb04",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "b44b7fb880e11e40f537",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commissioner Roswall's speech at the event, \u2018Meet the Leader Engagement with Young Water Envoys'",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "c667eb3dafb2c2944b2c",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Remarks by Commissioner V\u00e1rhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "4fe9c992e74489464fd0",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "451d68806b89efae0760",
       "source_id": "EU-COMMISSION-NEWS",
@@ -96,54 +144,6 @@
       "category": "international_regulatory",
       "title": "Commissioner Roswall's statement in the Panel on ID-F \u2018Investments for Water' at the UN Water Conference 2026",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "9cb9f8762c9ec38d677f",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commissioner Roswall's speech at the event \u2018Beyond Conventional Supply: Alternative Water Sources as a Climate Resilience Strategy'",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2778",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "51b2bea288dc1ba00d65",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Factsheet: Animal Welfare",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2777",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "f49563e866b150d4cbf5",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Questions and answers on the Communication following up on the European Citizens' Initiative \u2018Fur Free Europe'",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2776",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "d1023d4ee34566a9772c",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commission calls on Member States to support voluntary phase out of fur farming across the EU in response to European Citizens' Initiative",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2775",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
