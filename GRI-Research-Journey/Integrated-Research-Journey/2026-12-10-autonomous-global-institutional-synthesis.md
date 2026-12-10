@@ -90,3 +90,44 @@ Apply Nelson's institutional bargaining framework to investment, enforceable loc
 ### Integrated hypothesis and assurance gate
 
 Technological advancement may increase productivity while changing the distribution of economic participation, institutional authority and effective sovereignty. Competing outcomes include improved access, new employment, local innovation, competition and stronger public capacity. Compare domestic value added, labor income, affordability, fiscal exposure, supplier substitutability, continuity and independent assurance. No causal estimate, national ranking, validated incident attribution or dashboard promotion is authorized. Preserve existing frozen review artifacts and confidentiality. Dated source reconciliation and independent review remain pending.
+
+
+## December 10, 2026 | Institutional delegation, dependency and resilience
+
+Founder-directed extension of merged PR #223. No new research program or engineering.
+
+### Institutional Delegation Paradox
+
+A principal may retain legal authority while becoming operationally dependent on its agent or the agent's infrastructure provider. Distinguish the human or institutional principal, software agent, vendor, operator and regulator; do not attribute legal agency or consciousness to software. Test whether principals can inspect, contest, suspend, replace and restore delegated functions in practice. Delegation may also improve human capability and reduce transaction costs. The direction of the effect is an empirical question.
+
+The [Sovereign Agentic Ledger working paper](2026-11-27-sovereign-agentic-ledger-working-paper.md) supplies existing theoretical continuity: Coase (1937), Akerlof (1970), Jensen and Meckling (1976), Williamson (1985), North (1990), Rochet and Tirole (2003), and Nissenbaum (2010). Their theories motivate transaction costs, information asymmetry, agency incentives, institutions, platform economics and contextual integrity respectively; none establishes the proposed AI effects. Extend the existing authorization, revocation, remedy and independent assurance requirements from personal to organizational contexts without assuming identical legal regimes.
+
+### Institutional balance sheet
+
+This is a qualitative inventory, not a financial statement or accounting standard. Pair owned intellectual property with external licensing obligations; domestic expertise with external support; independent compute with cloud dependencies; retained decision rights with delegated permissions; capital ownership with financing obligations; independent assurance with vendor-controlled evidence; and operational alternatives with supplier concentration. Record jurisdiction, owner, contract, critical function, evidence date and accountable reviewer. Do not net qualitative assets against liabilities or monetize rights without a defensible method.
+
+### Institutional Dependency Assessment
+
+Define the unit as a specified institution, critical function, jurisdiction, system version and observation period. Establish a risk-tiered inventory before measurement. Report coverage, missingness, evidence quality and uncertainty separately. No composite score or country ranking is authorized.
+
+| Dimension | Candidate operational measure | Validation constraint |
+|---|---|---|
+| Authority | Critical decision classes with successfully tested human override / eligible critical decision classes | Report actual tests and response latency; documented permissions alone insufficient |
+| Dependency | Supplier shares of critical service expenditure or workload; HHI as sum of squared shares on a stated scale | Separate expenditure from workload; identify shared upstream dependencies |
+| Substitutability | Tested elapsed time and incremental cost to migrate a defined critical function | Distinguish estimates from exercises; include data portability and licensing |
+| Resilience | Observed recovery time and data loss in a defined exercise or incident | Distinguish recovery objectives from actual recovery; verify integrity |
+| Contagion | Verified dependent functions exposed / inventoried dependent functions | Exposure is not realized failure; disclose inventory coverage |
+| Accountability | Consequential decision classes with tested accessible remedy / eligible classes | Measure resolution time and outcomes separately |
+| Adaptation | Days from documented failure recognition to independently verified corrective change | Unresolved cases are right-censored; distinguish detection, authorization and implementation |
+
+These are GRI extensions of the existing [Nelson methodological boundaries](nelson-model-methodological-boundaries.md), not Roy Nelson's original currency-crisis indicators. Compare equivalent functions and risk tiers; avoid causal claims from cross-sectional comparisons. Unknown values remain unknown, not zero.
+
+### Efficiency versus resilience and financial evaluation
+
+Compare incremental discounted cash flows of centralized and diversified architectures, including migration, redundancy, oversight, interruption and recovery costs. Use explicit discount rates, scenario probabilities where defensible, and sensitivity analysis; distinguish private returns from fiscal and household effects. Avoid double counting correlated losses. Safety, dignity, legal rights and minimum continuity requirements are constraints, not automatically monetizable. Concentration may improve reliability through standardization or increase correlated failure exposure through common dependencies; test both mechanisms. No empirical efficiency-resilience curve is asserted.
+
+Illustrative labor income exposure = affected workers × baseline annual earnings × assumed proportional earnings reduction. This is gross exposure, not net welfare or a forecast; separately evaluate replacement employment, prices, productivity, taxes and distribution. For local value capture, use consistent national accounting boundaries and distinguish domestic value added from gross receipts, ownership and repatriated income.
+
+### Integrated application and review
+
+Apply the existing framework to mobility, food production, financial access, aviation and national AI infrastructure using sector-specific evidence. Connect [Digital Bretton Woods](Digital-Bretton-Woods/README.md) for cross-border continuity, Kiongozi for development and local value retention, and the existing Tiger Legacy assurance methodology for independent verification. Do not infer common incident causation, national rankings, or actual vendor control from conceptual diagrams. The five constructs (autonomy inversion, institutional autonomy, legitimacy, velocity and delegation) are related hypotheses, not independently validated scales. Preserve frozen artifacts, confidential identifiers and existing governance gates. Primary source reconciliation, measurement pilots and independent reproduction remain pending; no ledger or dashboard promotion.
