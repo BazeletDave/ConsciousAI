@@ -73,3 +73,19 @@ The paradox is that technologies enabling intellectual continuity may simultaneo
 Institutional continuity, transferable authority, technological independence and governed research autonomy are crosscutting design requirements, not replacement dimensions. Reflexivity requires the institution to examine its own dependencies and authority. Future milestones should demonstrate portable evidence and restoration, documented succession and revocation, bounded research execution with promotion gates, and independent review of attribution and corrections. These are proposed acceptance criteria, not completed tests. Counterevidence includes durable continuity under accountable interdependence and evidence that digital representation does not preserve meaningful intellectual agency.
 
 Preserve original records and dated amendments; distinguish founder statements from later interpretations; respect contributor rights, privacy and consent. No posthumous impersonation, assumed consent, self granted authority, production deployment, new expenditure or autonomous monitoring is authorized by this amendment. No claim of institutional endorsement, independent validation or digital immortality. See the [canonical portfolio](../Grand-Research-Institute-Research-Portfolio/README.md) and [institutional reflexivity](2026-12-06-ai-paradox-institutional-reflexivity.md).
+
+
+### Generational institutional learning | candidate assurance milestones
+
+Continuity is not fidelity to every historical conclusion. The institution should retain the capacity to challenge founder and machine interpretations while preserving attribution, evidence, public purpose and legitimate authority. This extends the existing reflexivity record's single and double loop learning distinction: correct an action, reconsider its underlying assumptions, and separately review whether the authorized governance process remains adequate. Changes to governing purpose or authority require legitimate approval, not agent self authorization.
+
+| Candidate milestone | Evidence required before claiming achievement |
+|---|---|
+| Knowledge transfer | A successor reconstructs a research question, method, source lineage and unresolved uncertainty from an authorized portable record without relying on the original conversation. |
+| Critical continuity | A successor identifies a material counterargument, records the original claim and proposes a traceable correction; an independent reviewer assesses evidence and attribution. |
+| Authority continuity | A controlled handover demonstrates scoped delegation, expiration, revocation and refusal of unauthorized actions. |
+| Infrastructure continuity | An isolated recovery exercise demonstrates usable records and critical workflows on an alternative supported environment, with limitations recorded. |
+| Collective learning | Contributor roles, permissions, dissent and correction histories remain legible across revisions; confidential records remain protected. |
+| Research evolution | An authorized research intake identifies a bounded extension to existing work, records alternatives and uncertainty, and routes consequential changes through review before promotion. |
+
+These criteria are proposed, not executed tests. Existing Tiger Legacy, continuous research intake and deployment status records are the appropriate implementation and evidence locations; no parallel program is established. A failed recovery, lost attribution, unauthorized action or inability to reproduce a conclusion is evidence against a maturity claim, not a reason to suppress the result. Independence means tested alternatives and accountable interdependence, not absolute isolation. No new deployment, monitoring, expenditure or experiment is authorized by this documentation change.
