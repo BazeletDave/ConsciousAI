@@ -121,3 +121,18 @@ Compare cases using consistent definitions and observation windows. Test competi
 Financial services, public benefits, immigration and aviation incidents are candidate comparative evidence. Keep incidents separate and require dated official or independently corroborated sources. Distinguish potential exposure from confirmed exfiltration, record counts from unique people, availability from asset integrity, and attribution from speculation. Passport replacement scenarios require jurisdiction-specific fees and explicit assumptions; ordinary renewal is not incident loss. No coordinated campaign or AI causation is asserted.
 
 Retain the November 18 evidence protocol, source access restrictions, privacy and rights gates, and assurance requirements. No confidential academic materials, participant identities, personal financial or travel records, or exploit details may be published. No runtime controls are changed. Independent review and incident-level reconciliation remain open.
+
+## December 10, 2026 | G20 municipal governance observation: Palm Beach
+
+**Research leadership:** David Grand, Founder, Grand Research Institute. Bounded extension of existing institutional resilience and mobility research; no new project.
+
+Independent reporting dated December 9 and 10 corroborates the Town of Palm Beach council's unanimous authorization of temporary federal air defense use of municipal property in connection with summit and presidential security. This is a municipal decision, not an established county commission authorization. Reporting describes public safety deliberations, property restoration responsibilities and further agreement negotiations. The executed agreement and final official minutes have not been independently inspected.
+
+Research variables: jurisdictional authority, duration and review of extraordinary permissions, public property stewardship, documented financial costs and liability, civilian service continuity, and public accountability. Compare documented transportation restrictions with aggregate field outcomes, including travel time, distance, operating expenses and opportunity costs. Do not infer causal effects from temporal coincidence. No specific threat, AI involvement, or cybersecurity incident is established by this authorization.
+
+Sources:
+- December 9, 2026, WPBF: https://www.wpbf.com/article/florida-palm-beach-missile-systems-g20-trump/74656619
+- December 10, 2026, WFLX/WPTV: https://www.wflx.com/2026/12/10/palm-beach-approves-up-2-missile-defense-systems-town-property-through-jan-3/
+- December 9, 2026, Palm Beach Daily News: https://www.aol.ca/articles/feds-want-place-missile-launchers-121023000.html
+
+**Release boundary:** No operational defense details, images, participant identities or protected source material reproduced. User-supplied imagery is not independently authenticated and is excluded from the public record. Financial effects, final agreement terms and independent academic assurance remain open. No runtime changes or certification.
