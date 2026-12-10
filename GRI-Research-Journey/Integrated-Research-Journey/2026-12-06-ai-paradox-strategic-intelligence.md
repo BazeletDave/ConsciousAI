@@ -28,3 +28,15 @@ Compare December 6 Art Basel observations, December 7–9 transition, December 1
 
 ## Assurance boundary
 No independent replication, cryptographic ledger attestation, or institutional endorsement claimed. Outstanding source verification remains open. This record preserves evidence limitations and does not modify existing empirical datasets.
+
+## Dated amendment | 2026-12-10 | Creator enterprise and algorithmic influence
+
+Research direction: David A. Grand. Authorized comparative observation within the existing AI Paradox framework; no new project or data collection authorized.
+
+Discovery lead: [Jew It Yourself DIY public Instagram profile](https://www.instagram.com/jewityourselfdiy/), identified by the founder. The profile is a candidate illustration of independent digital enterprise operating through platform controlled distribution. Identity, professional credentials, audience metrics, monetization and individual platform dependency have not been independently verified for this record. No inference about personal beliefs is required or made.
+
+Governance: distinguish ownership of creative output from authority over ranking, access, moderation and remedies. Finance: distinguish value creation, intangible assets, distribution risk and realized value capture. Algorithmic influence: examine whether visibility metrics and recommendation mechanisms condition publishing decisions, without presuming that this occurs in this particular enterprise or that every ranking mechanism uses AI.
+
+The comparative mechanism is allocation of opportunity through intermediary infrastructure, not equivalence between creator activity and rideshare employment. Alternative explanations include audience preferences, content quality, seasonality and voluntary managerial choices. No causal conclusion or financial estimate is warranted.
+
+Continuity: [eight dimension synthesis](2026-12-06-ai-paradox-eight-dimension-synthesis.md), [institutional reflexivity](2026-12-06-ai-paradox-institutional-reflexivity.md), [Ontela segmentation analysis](2026-10-19-ontela-picdeck-segmentation-ai-paradox.md), and [faculty scholarship crosswalk](faculty-public-scholarship-ai-paradox-crosswalk.md). Economics, institutions and legitimacy remain existing dimensions; algorithmic influence is a crosscutting mechanism, not an additional dimension. GRI's own dependence on digital distribution is a reflexive comparator, not independent corroboration. No contact, monitoring, expenditure or empirical dataset modification is authorized.
