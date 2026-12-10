@@ -211,3 +211,32 @@ Connect the [Sovereign Agentic Ledger](2026-11-27-sovereign-agentic-ledger-worki
 ### Consolidation and evidence gate
 
 The seven related constructs are autonomy inversion, institutional autonomy, legitimacy, velocity, delegation, recovery, and productivity versus prosperity. They are overlapping proposed hypotheses, not validated scales or seven independent discoveries. Computational contagion remains a candidate transmission mechanism. Preregister sector-specific units, baselines, comparison groups, time windows and competing explanations; use dated issuer disclosures, official labor and national accounts data, and authorized field records. Report null and contrary findings, uncertainty and missingness. No causal inference from simple correlations or coincident incidents. No new expenditure, project, engineering, dashboard promotion or assurance ledger admission. Primary source reconciliation and independent empirical review remain pending.
+
+
+## December 10, 2026 | Methodological consolidation and first verification pass
+
+Reviewed main-branch blob 0d9e869ae2e2dff37cae680bed77f814351a3a6d following PR #226. All 14 distinct relative Markdown link targets resolved via repository fetch; this verifies accessibility, not substantive accuracy. No frozen artifacts modified.
+
+### Dated primary-source reconciliation
+
+Uber issuer release, March 19, 2026, inspected December 10: https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Rivian-Partner-to-Deploy-up-to-50000-Fully-Autonomous-Robotaxis-2026-TViR4R05gi/default.aspx . Confirms announced conditional investment ceiling USD 1.25 billion through 2031, expected purchase by Uber or fleet partners of 10,000 autonomous R2 robotaxis, option for up to 40,000 additional in 2030, initial Miami and San Francisco deployments planned in 2028 and 25 cities through 2031. These are issuer plans, not realized outcomes. The March release identifies R2; the relationship to December D2 announcement and exact CNBC wording remains unresolved. Do not treat March source as verification of December configuration or current disbursements.
+
+NIST AI RMF 1.0 core, inspected December 10: https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ . Govern, Map, Measure and Manage support lifecycle risk management and independent review as methodological comparators. No NIST conformity, certification or endorsement is claimed. Other corporate, regulatory and academic references remain subject to document-level reconciliation.
+
+### Consolidated hypothesis register
+
+| Construct | Testable question | Evidence that could weaken the proposition |
+|---|---|---|
+| Autonomy inversion | Does machine autonomy coincide with lower net worker economic independence in comparable cohorts? | Sustained improved earnings and viable alternatives |
+| Institutional autonomy | Does external dependency reduce tested national or organizational exit capacity? | Successful substitution and retained local capability |
+| Legitimacy | Does formal acceptance precede or diverge from independent assurance? | Consistent verified provenance and continuing oversight |
+| Velocity | Does deployment precede effective governance adaptation? | Timely tested controls and enforcement |
+| Delegation | Do formal decision rights diverge from practical intervention? | Successful timely override and revocation |
+| Recovery | Does restored availability precede verified integrity? | Integrity established before or alongside restoration |
+| Productivity and prosperity | Do productivity gains diverge from real household outcomes? | Broad real income gains and improved access |
+
+Use these as related candidate mechanisms, not independent scales. Computational contagion is a possible transmission mechanism. Preregister operational definitions, comparison units, observation windows and rejection criteria before outcome analysis; account for selection, confounding, missingness and uncertainty.
+
+### Evidence status and review gate
+
+Record source identity, publication and access dates, exact claim, unit, scope, evidence type and limitations. Separate issuer announcements, founder observations, synthetic calculations, independent findings and unresolved claims. The illustrative capital, revenue exposure, energy and household arithmetic is internally consistent under stated assumptions; no real-world parameter validation is implied. Prioritize existing authorized mobility field records for reconciliation of total mileage, working time, receipts and nonduplicated costs. No new data collection mandate, expenditure, project or ledger promotion. Independent reviewer must reproduce source extraction and calculations before stronger claims; no empirical validation completed in this pass.
