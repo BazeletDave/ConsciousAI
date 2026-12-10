@@ -89,3 +89,21 @@ Continuity is not fidelity to every historical conclusion. The institution shoul
 | Research evolution | An authorized research intake identifies a bounded extension to existing work, records alternatives and uncertainty, and routes consequential changes through review before promotion. |
 
 These criteria are proposed, not executed tests. Existing Tiger Legacy, continuous research intake and deployment status records are the appropriate implementation and evidence locations; no parallel program is established. A failed recovery, lost attribution, unauthorized action or inability to reproduce a conclusion is evidence against a maturity claim, not a reason to suppress the result. Independence means tested alternatives and accountable interdependence, not absolute isolation. No new deployment, monitoring, expenditure or experiment is authorized by this documentation change.
+
+
+### Human agency and the legitimacy of algorithmic authority | December 10
+
+Founder authorized conceptual extension across the existing eight dimensions. Human freedom involves not only choosing among presented alternatives but also meaningful opportunities to question, reject and reshape the conditions of choice. Formal decision rights and practical informational power may diverge. This is a research proposition, not a demonstrated universal effect.
+
+| Analytical lens | Candidate evidence and counterevidence |
+|---|---|
+| Informational sovereignty | Source diversity, visibility of selection criteria, access to independent information; counterevidence includes improved access without narrowing meaningful alternatives. |
+| Decision sovereignty | Ability to decline recommendations, choose alternatives and contest automated decisions; counterevidence includes improved outcomes with preserved voluntary choice. |
+| Institutional sovereignty | Scoped authorization, revocation, appeal, recovery and independent review; counterevidence includes accountable delegation without loss of legitimate control. |
+| Human agency | Meaningful refusal, participation, remedy and protection from coercion; assess actual costs of refusal rather than interface availability alone. |
+
+These overlapping lenses map to capability, economics, institutions, education, time, knowledge, sovereignty and legitimacy; they are not additional dimensions. Existing platform labor observations can inform questions about assignment, pricing and refusal costs; Tiger Legacy can inform controlled authority and revocation assessments; the governance dashboard can support public source institutional analysis. No causal inference or new collection is authorized.
+
+The Back Door provides a fictional thought experiment about informational asymmetry at an international summit: a hypothetical machine with pervasive visibility might shape the decision environment without holding formal political authority. This is fiction, not evidence of surveillance, access, coordination or algorithmic control at any actual summit. No access to private systems is proposed or authorized. From Code to Consciousness supplies philosophical context, not empirical validation.
+
+For subsequent scholarly review, UNESCO's Recommendation on the Ethics of Artificial Intelligence (2021), https://www.unesco.org/en/artificial-intelligence/recommendation-ethics, provides a relevant normative reference on human dignity, oversight and responsibility; specific provisions and interpretations require source review before formal publication. Preserve the distinction between influence, coercion, legal authority and technical capability. Human agency is a normative objective, not a claim that machines possess authority to grant human rights. No new project, expenditure, deployment or monitoring follows from this amendment.
