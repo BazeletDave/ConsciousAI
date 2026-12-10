@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T20:55:20.015446+00:00",
+  "generated_at": "2026-12-10T09:34:27.608221+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -28,6 +28,54 @@
     }
   ],
   "queue": [
+    {
+      "id": "9053deefc57b163a175b",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commission welcomes political agreement laying foundation for a digital euro while safeguarding the use of cash",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "441ff45ec4bdbc714fad",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Questions and answers on the European Product Act",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "3f1c5caa70bce285a0d3",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Factsheet - European Product Act",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2786",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "141732ba3562e3a89c35",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
     {
       "id": "10f70954c23c5363bb04",
       "source_id": "EU-COMMISSION-NEWS",
@@ -96,54 +144,6 @@
       "category": "international_regulatory",
       "title": "Speech by Commissioner Kubilius at ASD Brussels Conference 2026",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "b99778c8951c72fec920",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Remarks by Executive Vice-President S\u00e9journ\u00e9 and Commissioner \u0160ef\u010dovi\u010d on the DiversifyEU package",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "372bc05d24dcce3f06d8",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Factsheet on DiversifyEU",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "0c37f9f8a7ae9d2a692d",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commissioner Roswall's speech at the event \u2018100 Parties Initiative - Celebrating New Parties to the UN 1992 Water Convention'",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "173af00651f4bffe2f84",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commissioner Roswall's statement in the Panel on ID-F \u2018Investments for Water' at the UN Water Conference 2026",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false

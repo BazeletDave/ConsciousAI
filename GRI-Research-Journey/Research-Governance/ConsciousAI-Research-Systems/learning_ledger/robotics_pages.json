@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:55:21.821537+00:00",
+  "generated_at": "2026-12-10T09:34:30.132705+00:00",
   "records": [
     {
       "id": "ZOOX-SAFETY",
@@ -27,7 +27,7 @@
       "country_codes": [
         "USA"
       ],
-      "content_sha256": "537c9be07ec1ff28bc20c20edb34da558256a802c72d179811947e3ed7507f0e",
+      "content_sha256": "552e91cc29296613959c5a36af23551038ef85841003b4d1a5d8ae364c384a91",
       "published_at": null,
       "source_kind": "regulator_information",
       "configured_track": "air_mobility",
@@ -44,7 +44,7 @@
       "country_codes": [
         "BRA"
       ],
-      "content_sha256": "0320c1fafb99677f23773acae236a67b8da79ae52585ae1397995e4d9710a2d0",
+      "content_sha256": "3b90648dd8fb4972fc657178cf4b340c359d02221de1b352dbd1039fd4daaf5b",
       "published_at": null,
       "source_kind": "dated_regulator_consultation_announcement",
       "configured_track": "air_mobility",
@@ -77,7 +77,7 @@
     {
       "source_id": "BRA-ANAC-AAM",
       "status": "fetched",
-      "bytes": 327894
+      "bytes": 327962
     },
     {
       "source_id": "ISR-TRAFFIC-AUTHORITY",
