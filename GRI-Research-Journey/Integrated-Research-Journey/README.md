@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 10, 2026 | Changi Airport institutional resilience comparator
+
+[Changi cybersecurity evidence](2026-12-10-changi-institutional-resilience-comparator.md) extends the Principal Financial research within existing institutional assurance and HARI methodology. Reuters, AP, CNA and Bloomberg reporting reviewed December 10 corroborates operator disclosures; direct advisory retrieval remains unavailable. Confidentiality loss and operational availability are distinct; AI involvement and independent forensic assurance remain unestablished. Research candidate only; no ledger or dashboard promotion.
+
 ## December 8, 2026 | Institutional dependency and operational resilience
 
 [Principal Financial evidence register](2026-12-08-principal-operational-resilience-evidence.md) extends existing AI Paradox and institutional assurance research. Founder endorsed the conceptual connection on December 8. The proposed mechanism distinguishes legal entitlement, effective access and operational authority. AI causation, financial losses and independent forensic assurance remain unestablished. Compare continuity of essential functions, alternative access and recovery against documented governance controls; do not equate financial and mobility failure mechanisms. Research candidate only; independent review and ledger admission remain pending under the continuous intake protocol. No new research program.
