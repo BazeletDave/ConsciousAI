@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T15:47:25.495946+00:00",
+  "generated_at": "2026-12-10T19:30:12.135303+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -29,6 +29,18 @@
   ],
   "queue": [
     {
+      "id": "2480ac92ca1151b3df34",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
       "id": "1e8d1f4245239bbb1144",
       "source_id": "EU-COMMISSION-NEWS",
       "publisher": "European Commission Press Corner",
@@ -36,6 +48,18 @@
       "category": "international_regulatory",
       "title": "Daily News 10 / 12 / 2026",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "e1bbd54d67bf45f2eb34",
+      "source_id": "EU-COMMISSION-NEWS",
+      "publisher": "European Commission Press Corner",
+      "jurisdiction": "EU",
+      "category": "international_regulatory",
+      "title": "Remarks by Commissioner Dombrovskis at the Eurogroup press conference",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2798",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -125,25 +149,13 @@
       "publication_authorized": false
     },
     {
-      "id": "10f70954c23c5363bb04",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
+      "id": "2f3b3bd498d0dfe34f22",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
       "category": "international_regulatory",
-      "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "b44b7fb880e11e40f537",
-      "source_id": "EU-COMMISSION-NEWS",
-      "publisher": "European Commission Press Corner",
-      "jurisdiction": "EU",
-      "category": "international_regulatory",
-      "title": "Commissioner Roswall's speech at the event, \u2018Meet the Leader Engagement with Young Water Envoys'",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793",
+      "title": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
+      "source_url": "https://www.gov.uk/government/statistics/port-freight-quarterly-statistics-july-to-september-2026",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -377,18 +389,6 @@
       "publication_authorized": false
     },
     {
-      "id": "bb59bb0c7234aa48dfd0",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "\u00a3121 million to drive clean shipping and revitalise coastal communities",
-      "source_url": "https://www.gov.uk/government/news/121-million-to-drive-clean-shipping-and-revitalise-coastal-communities",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
       "id": "bf5d5a49a20e4dd1eb72",
       "source_id": "UBER-ENGINEERING",
       "publisher": "Uber Engineering",
@@ -543,6 +543,20 @@
       "publication_authorized": false
     },
     {
+      "id": "43bc09aa0cbfd8e36276",
+      "source_id": "UBER-ENGINEERING",
+      "publisher": "Uber Engineering",
+      "jurisdiction": "corporate",
+      "category": "mobility_industry",
+      "title": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
+      "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+      "verification_status": "official_publisher_index_link_unreviewed",
+      "discovery_method": "official_html_index",
+      "source_index_url": "https://www.uber.com/us/en/blog/engineering/",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
       "id": "7c3ceb6678c8428a6833",
       "source_id": "UBER-ENGINEERING",
       "publisher": "Uber Engineering",
@@ -690,20 +704,6 @@
       "category": "mobility_industry",
       "title": "Translations at Scale: Memory Optimization Techniques That Kept Uber's P99 Under 1ms",
       "source_url": "https://www.uber.com/us/en/blog/translations-at-scale/",
-      "verification_status": "official_publisher_index_link_unreviewed",
-      "discovery_method": "official_html_index",
-      "source_index_url": "https://www.uber.com/us/en/blog/engineering/",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "81484d844ee0ffd9444b",
-      "source_id": "UBER-ENGINEERING",
-      "publisher": "Uber Engineering",
-      "jurisdiction": "corporate",
-      "category": "mobility_industry",
-      "title": "Ensuring Similar Computational Resources to Stateful Workloads Running on a Diverse Server Fleet",
-      "source_url": "https://www.uber.com/us/en/blog/diverse-server-fleet/",
       "verification_status": "official_publisher_index_link_unreviewed",
       "discovery_method": "official_html_index",
       "source_index_url": "https://www.uber.com/us/en/blog/engineering/",
