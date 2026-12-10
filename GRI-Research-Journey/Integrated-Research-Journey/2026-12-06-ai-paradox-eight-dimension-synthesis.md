@@ -106,3 +106,17 @@ These overlapping lenses map to capability, economics, institutions, education, 
 The Back Door provides a fictional thought experiment about informational asymmetry at an international summit: a hypothetical machine with pervasive visibility might shape the decision environment without holding formal political authority. This is fiction, not evidence of surveillance, access, coordination or algorithmic control at any actual summit. No access to private systems is proposed or authorized. From Code to Consciousness supplies philosophical context, not empirical validation.
 
 For subsequent scholarly review, UNESCO's Recommendation on the Ethics of Artificial Intelligence (2021), https://www.unesco.org/en/artificial-intelligence/recommendation-ethics, provides a relevant normative reference on human dignity, oversight and responsibility; specific provisions and interpretations require source review before formal publication. Preserve the distinction between influence, coercion, legal authority and technical capability. Human agency is a normative objective, not a claim that machines possess authority to grant human rights. No new project, expenditure, deployment or monitoring follows from this amendment.
+
+
+### Practical power and legitimate authority | December 10
+
+Formal authority, delegated execution, informational influence and practical control are analytically distinct. An algorithm may materially shape outcomes without possessing legal authority or intentional agency. Conversely, effective computational coordination may remain legitimately delegated and contestable. Neither influence nor technical capability establishes legitimacy by itself.
+
+Candidate assurance questions across existing research:
+* Visibility: can affected parties identify material decision criteria and uncertainty?
+* Choice: are alternatives practically available, and what are the costs of refusal?
+* Contestability: can affected parties obtain review, correction and remedy?
+* Accountability: can consequential decisions be traced to identifiable authorized actors?
+* Reversibility: can delegation be revoked and critical operations recovered without disproportionate harm?
+
+Apply these questions within existing platform labor observations, Tiger Legacy authority assessments and institutional governance analysis. Platform outcomes require controls for demand, geography, time, incentives and selection effects before attributing causality. Public summit governance analysis must distinguish documented decisions from conjecture about private deliberations. The Back Door remains a fictional exploration, not evidence. Counterevidence includes measurable efficiency improvements with maintained alternatives, effective appeal and demonstrable revocation. These are candidate assessment criteria, not validated metrics or new dimensions. No new project, deployment, expenditure, surveillance or monitoring is authorized.
