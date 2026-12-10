@@ -106,3 +106,49 @@ These overlapping lenses map to capability, economics, institutions, education, 
 The Back Door provides a fictional thought experiment about informational asymmetry at an international summit: a hypothetical machine with pervasive visibility might shape the decision environment without holding formal political authority. This is fiction, not evidence of surveillance, access, coordination or algorithmic control at any actual summit. No access to private systems is proposed or authorized. From Code to Consciousness supplies philosophical context, not empirical validation.
 
 For subsequent scholarly review, UNESCO's Recommendation on the Ethics of Artificial Intelligence (2021), https://www.unesco.org/en/artificial-intelligence/recommendation-ethics, provides a relevant normative reference on human dignity, oversight and responsibility; specific provisions and interpretations require source review before formal publication. Preserve the distinction between influence, coercion, legal authority and technical capability. Human agency is a normative objective, not a claim that machines possess authority to grant human rights. No new project, expenditure, deployment or monitoring follows from this amendment.
+
+
+### Practical power and legitimate authority | December 10
+
+Formal authority, delegated execution, informational influence and practical control are analytically distinct. An algorithm may materially shape outcomes without possessing legal authority or intentional agency. Conversely, effective computational coordination may remain legitimately delegated and contestable. Neither influence nor technical capability establishes legitimacy by itself.
+
+Candidate assurance questions across existing research:
+* Visibility: can affected parties identify material decision criteria and uncertainty?
+* Choice: are alternatives practically available, and what are the costs of refusal?
+* Contestability: can affected parties obtain review, correction and remedy?
+* Accountability: can consequential decisions be traced to identifiable authorized actors?
+* Reversibility: can delegation be revoked and critical operations recovered without disproportionate harm?
+
+Apply these questions within existing platform labor observations, Tiger Legacy authority assessments and institutional governance analysis. Platform outcomes require controls for demand, geography, time, incentives and selection effects before attributing causality. Public summit governance analysis must distinguish documented decisions from conjecture about private deliberations. The Back Door remains a fictional exploration, not evidence. Counterevidence includes measurable efficiency improvements with maintained alternatives, effective appeal and demonstrable revocation. These are candidate assessment criteria, not validated metrics or new dimensions. No new project, deployment, expenditure, surveillance or monitoring is authorized.
+
+
+### Embodied intelligence and irreversible consequences | December 10
+
+Founder supplied two images as comparative discussion inputs: apparent military equipment on a floating platform and a TeslaInsider graphic reporting a prospective autonomous airport transfer capability. Image provenance, date, equipment identity, operational status and autonomy claims are not independently verified. Neither establishes compromise, autonomous weapons operation or imminent threat. Do not publish sensitive operational imagery or location details as part of this amendment.
+
+The cross domain governance proposition is that computational decisions with physical consequences require assurance proportionate to potential harm, irreversibility and escalation. Distinguish authorized autonomy, malfunction, unauthorized action and malicious intrusion; similar observable outcomes may have different causes. Technical capability does not establish legitimate authority. Human accountability, meaningful intervention, independent safety assurance, authenticated authorization, bounded operation and safe recovery are candidate requirements. For military contexts, applicable legal obligations and legitimate command responsibility remain essential; no operational or targeting analysis is undertaken.
+
+Existing mobility, cybersecurity, Tiger Legacy and institutional governance research can examine the common assurance questions of visibility, choice, contestability, accountability and reversibility. Compare consequences and governance requirements, not equivalence between civilian vehicles and military systems. Counterevidence includes independently demonstrated safety and effective human control under foreseeable failure conditions. This is a conceptual extension, not an incident report, verified finding, new project, experiment or authorization to access any system. No new expenditure, deployment or monitoring is authorized.
+
+
+### Temporal authority and meaningful intervention | December 10
+
+Formal human oversight does not establish effective control when detection, comprehension, authorization and intervention cannot occur within the relevant safety window. This is a conceptual extension of the existing time, capability, institutions and legitimacy lenses, not a new dimension. In existing Tiger Legacy and civilian mobility assurance contexts, candidate evidence includes documented responsibility, independent validation of safe operating boundaries, effective intervention and recovery under representative failure conditions. Where meaningful intervention cannot be demonstrated, prior constraints and safe failure behavior require evaluation rather than reliance on nominal human approval. Distinguish accidental failure, unauthorized behavior and malicious compromise; do not infer cause from outcome alone. Evaluate proportionality, uncertainty, and the possibility that validated automation reduces harm relative to manual operation. No operational military timing, vulnerabilities, system access or testing is proposed. No new experiment, expenditure, deployment or monitoring is authorized. The supplied images remain unverified discussion inputs, not evidence of an incident.
+
+
+### Systemic interdependence and collective accountability | December 10
+
+Individually authorized computational systems may interact in ways that produce collectively unanticipated consequences. Component compliance is necessary where applicable but does not establish system level safety or legitimacy. This extends the existing AI Paradox proposition across all eight dimensions, rather than introducing a new dimension.
+
+Candidate assurance criteria include documented institutional dependencies, clear responsibility across organizational boundaries, independent assessment of aggregate outcomes, continuity of essential services, accessible remedy and accountable recovery. Distinguish observed disruption from hypothetical propagation and causal attribution. Existing civilian mobility, financial governance, cybersecurity and Tiger Legacy records provide appropriate contexts for evaluating these questions within their authorized scope. Counterevidence includes independently demonstrated resilience, effective coordination and reduced aggregate harm despite interdependence.
+
+Financial analysis should distinguish direct operating costs, indirect economic losses, distributional effects and contingent liabilities; do not assume all costs are additive or attributable to automation. Public governance analysis must distinguish documented decisions from conjecture. No sensitive infrastructure mapping, operational military analysis, system access, new experiment, expenditure, deployment or monitoring is authorized. These are proposed institutional assurance criteria, not validated findings.
+
+
+### Distribution of value, authority and responsibility | December 10
+
+The institutional political economy extension distinguishes ownership, financing, operational control, regulatory jurisdiction, economic benefit, exposure to harm and responsibility for remedy. These attributes may be distributed across different stakeholders. Neither private returns nor component compliance alone establishes collective welfare or legitimate authority. This proposition connects existing economics, institutions, sovereignty and legitimacy lenses without creating a new dimension.
+
+Within existing mobility and algorithmic management research, distinguish gross receipts, operating costs, unpaid time, capital costs and contingent liabilities; avoid attributing observed differences to algorithms without adequate comparison. Within existing institutional governance and cybersecurity research, distinguish contractual allocation of responsibility from practical capacity to provide remedy and continuity. Candidate assurance evidence includes documented decision rights, distributional accounting, accessible contestation and independently reviewed recovery obligations. Counterevidence includes demonstrably shared benefits, proportionate risk allocation and effective remedy under accountable delegation.
+
+The existing GRI portfolio and reflexivity framework govern attribution, uncertainty and independent review. Apply the same questions to GRI's own provider dependencies and institutional stewardship. Public summit analysis remains grounded in documented public decisions; fictional scenarios remain distinct. No new project, experiment, deployment, expenditure or monitoring is authorized. These are conceptual propositions and candidate criteria, not empirical findings or legal determinations.
