@@ -84,3 +84,40 @@ A legitimate maintenance change, security remediation, configuration error, depe
 **Institutional conclusion:** The governance question is whether institutions retain the authority, evidence, and operational ability to inspect, constrain, and reverse consequential technological interventions. Evaluation should prioritize falsifiable causal claims, observable recovery performance, allocation of externalized costs, and independent reproducibility.
 
 **Follow-up status:** Source-by-source incident reconciliation, any proposed test changes, and CI/deployment verification remain open. This documentation-only extension does not change runtime controls.
+
+## December 10, 2026 | Academic foundations and institutional resilience methodology
+
+**Research leadership:** David Grand, Founder, Grand Research Institute. **Classification:** Bounded extension of existing Conscious AI, AI Paradox, Black Box Paradox, Tiger Legacy assurance, algorithmic management and mobility research. **Status:** Proposed methodology; empirical validation and independent academic review outstanding. No new project or deployment.
+
+### Scholarly foundations
+
+- House, Hanges, Javidan, Dorfman and Gupta (eds., 2004). *Culture, Leadership, and Organizations: The GLOBE Study of 62 Societies*. SAGE.
+- Javidan, Dorfman, de Luque and House (2006). In the eye of the beholder: Cross cultural lessons in leadership from Project GLOBE. *Academy of Management Perspectives*, 20(1), 67–90. https://doi.org/10.5465/amp.2006.19873410
+- Nelson, R. C. (2009). *Harnessing Globalization: The Promotion of Nontraditional Foreign Direct Investment in Latin America*. Penn State University Press. Political economy context, not a cybersecurity causal model.
+- Anderson, R., & Moore, T. (2006). The economics of information security. *Science*, 314(5799), 610–613. https://doi.org/10.1126/science.1130992
+- NIST (2024). Cybersecurity Framework 2.0. https://doi.org/10.6028/NIST.CSWP.29
+- OECD (2022). Recommendation on Digital Security Risk Management. https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0479
+
+Selected bibliography, not a systematic literature review. Published scholarship supplies theoretical grounding, not faculty or university endorsement.
+
+### Original GRI proposition and measurement
+
+Technological interconnectedness may produce efficiency gains while increasing vulnerability and transferring costs to individuals when institutional governance capacity fails to keep pace. This is a falsifiable research proposition, not an established universal causal finding.
+
+| Construct | Proposed observation |
+| --- | --- |
+| Governance capacity | Documented oversight, authorization, escalation and recovery controls |
+| Cultural context | Validated constructs at the appropriate unit of analysis |
+| Financial accountability | Direct costs, opportunity costs, compensation and distribution of losses |
+| Cybersecurity | Confidentiality, integrity and availability assessed independently |
+| AI involvement | Evidence of specific function and causal role; unknown when unsupported |
+| Human consequences | Documented effects on identity, mobility, autonomy and service access |
+| Resilience | Recovery milestones, residual risks and independent verification |
+
+Compare cases using consistent definitions and observation windows. Test competing explanations and include negative cases. Do not infer individual behavior from national cultural averages. Cryptographic integrity is not proof of factual accuracy or independent assurance.
+
+### Case boundaries and release controls
+
+Financial services, public benefits, immigration and aviation incidents are candidate comparative evidence. Keep incidents separate and require dated official or independently corroborated sources. Distinguish potential exposure from confirmed exfiltration, record counts from unique people, availability from asset integrity, and attribution from speculation. Passport replacement scenarios require jurisdiction-specific fees and explicit assumptions; ordinary renewal is not incident loss. No coordinated campaign or AI causation is asserted.
+
+Retain the November 18 evidence protocol, source access restrictions, privacy and rights gates, and assurance requirements. No confidential academic materials, participant identities, personal financial or travel records, or exploit details may be published. No runtime controls are changed. Independent review and incident-level reconciliation remain open.
