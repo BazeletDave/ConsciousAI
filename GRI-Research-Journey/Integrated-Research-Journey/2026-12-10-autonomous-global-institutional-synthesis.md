@@ -55,3 +55,38 @@ Artificial intelligence exercises delegated authority through institutions that 
 ## Review gates
 
 Reconcile dated corporate disclosures and regulatory instruments at article or document level; preserve source provenance and distinctions between announced and realized outcomes. Test alternative explanations using existing field protocols and independent review. Do not promote to the assurance ledger or dashboard or modify frozen review artifacts. This document is a conceptual synthesis for founder review, not a new project or validated finding.
+
+
+## December 10, 2026 | Cross-sector institutional velocity and effective sovereignty
+
+Founder-directed extension following PR #222. No new program. The founder identified Nestlé and Israel as contemporary comparators for the existing autonomous mobility, Kiongozi, Digital Bretton Woods and institutional resilience research.
+
+### Evidence intake and limits
+
+A December 10 reported Nestlé unauthorized data access incident is a research candidate; the exact corporate statement, affected populations, incident scope and operational status require archived primary-source reconciliation. AI involvement, operational shutdown, food supply interruption and attribution are not established. Do not describe the company as taken down by AI. Separately reconcile Nestlé's reported restructuring, digital manufacturing, technology centers and regional investment announcements against dated disclosures at https://www.nestle.com/media/pressreleases. Announced job reductions cannot be attributed solely to AI. Do not infer a causal relationship between modernization and the incident.
+
+Israel's reported national AI program is a comparative policy candidate. Verify the official decision, implementation plan, budget authority, compute targets, workforce targets and realized capacity separately through https://www.gov.il/en and https://innovationisrael.org.il/en/. Announced targets are not installed infrastructure or actual expenditure. No ranking of national AI leadership is established. Compare civilian and defense research lineage at the institutional level without assuming direct funding relationships or common incident causation.
+
+### Institutional Autonomy Paradox
+
+Distinguish machine autonomy (operational capability), corporate autonomy (organizational dependence on labor and suppliers), national autonomy (effective control and continuity of essential services) and human autonomy (economic participation, agency and remedy). These can advance together or diverge. Formal legal sovereignty is distinct from operational sovereignty: assess rights to inspect, modify, substitute, suspend and restore systems, including under supplier withdrawal or cross-border disruption.
+
+### Institutional Velocity Gap
+
+Proposed GRI construct: the measurable difference between the pace of technological deployment and the pace of effective institutional adaptation. Avoid assuming exponential technology growth or universally slower governance. For each jurisdiction and sector, record dated capability demonstration, commercial authorization, actual deployment, applicable rule adoption, enforcement readiness, workforce transition and independently verified assurance. Measure elapsed intervals in days with explicit start/end definitions; unresolved milestones are censored or unknown, not zero. Compare like operating domains and control for preexisting regulatory capacity, sector risk, deployment scale and reporting differences. Faster adaptation is not automatically better: test quality, inclusion, safety and remedy as well as speed.
+
+| Comparator | Distinct institutional question | Evidence boundary |
+|---|---|---|
+| Nestlé | Food supply continuity, manufacturing concentration, workforce and local value capture | Reported data incident does not establish AI causation or production disruption |
+| Israel | National compute, skills, energy, research and sovereign continuity | Policy ambition does not establish realized capacity |
+| Uber/Rivian, Waymo, Zoox | Mobility access, fleet ownership, labor transition and safety | Announcements are not approvals or measured outcomes |
+| Principal Financial and Changi | Confidentiality, effective access, restoration and accountability | Different incidents; no common perpetrator or mechanism inferred |
+| Meta visibility observation | Distribution authority and human-generated economic value | Observational exposure does not establish ranking causality |
+
+### Existing scholarly and methodological continuity
+
+Apply Nelson's institutional bargaining framework to investment, enforceable local commitments and exit rights; Signé's development scholarship to adoption, adaptation and domestic value capture; Ear's institutional dependency lens to external infrastructure reliance; Booth's finance discipline to contingent capital, opportunity costs and risk allocation; Javidan's leadership scholarship to local legitimacy and trust. These are GRI interpretations, not faculty endorsements. See [faculty crosswalk](faculty-public-scholarship-ai-paradox-crosswalk.md), [Kiongozi empirical protocol](../Research-Governance/Institutional-Source-Registry/KIONGOZI_WORLD_BANK_AFRICA_EMPIRICAL_PROTOCOL.md), [Digital Bretton Woods](Digital-Bretton-Woods/README.md), [Changi comparator](2026-12-10-changi-institutional-resilience-comparator.md) and [Principal evidence register](2026-12-08-principal-operational-resilience-evidence.md).
+
+### Integrated hypothesis and assurance gate
+
+Technological advancement may increase productivity while changing the distribution of economic participation, institutional authority and effective sovereignty. Competing outcomes include improved access, new employment, local innovation, competition and stronger public capacity. Compare domestic value added, labor income, affordability, fiscal exposure, supplier substitutability, continuity and independent assurance. No causal estimate, national ranking, validated incident attribution or dashboard promotion is authorized. Preserve existing frozen review artifacts and confidentiality. Dated source reconciliation and independent review remain pending.
