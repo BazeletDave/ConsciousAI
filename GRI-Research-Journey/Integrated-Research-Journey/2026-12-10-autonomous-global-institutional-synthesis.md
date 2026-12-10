@@ -131,3 +131,46 @@ Illustrative labor income exposure = affected workers × baseline annual earning
 ### Integrated application and review
 
 Apply the existing framework to mobility, food production, financial access, aviation and national AI infrastructure using sector-specific evidence. Connect [Digital Bretton Woods](Digital-Bretton-Woods/README.md) for cross-border continuity, Kiongozi for development and local value retention, and the existing Tiger Legacy assurance methodology for independent verification. Do not infer common incident causation, national rankings, or actual vendor control from conceptual diagrams. The five constructs (autonomy inversion, institutional autonomy, legitimacy, velocity and delegation) are related hypotheses, not independently validated scales. Preserve frozen artifacts, confidential identifiers and existing governance gates. Primary source reconciliation, measurement pilots and independent reproduction remain pending; no ledger or dashboard promotion.
+
+
+## December 10, 2026 | Systemic contagion, distributed accountability and institutional sustainability
+
+Founder-directed consolidation following merged PR #224. Extends existing research, not a new program.
+
+### Computational contagion and correlated exposure
+
+The [Digital Bretton Woods working paper](Digital-Bretton-Woods/2026-10-22-digital-bretton-woods-institutional-recovery.md) already distinguishes restoration of availability from verified integrity and proposes downstream dependency analysis. Extend that mechanism to shared cloud, identity, energy, semiconductor, software and AI services. Financial contagion in the Nelson framework is an analogy, not an interchangeable indicator. Distinguish common-cause failure from sequential propagation and coincident independent incidents. Construct a versioned dependency inventory of critical functions, direct and upstream providers, jurisdictions, fallback arrangements and verified evidence. Record unknown edges explicitly. Measure joint outage exposure, actual interruption duration, service degradation, recovery integrity and tested substitutability. Do not infer shared providers or causal links between Nestlé, Changi, Principal Financial or mobility incidents.
+
+Financial diversification by industry need not imply technological diversification. For a hypothetical portfolio of 20 equally sized companies with 60% sharing a critical dependency and USD 10 million daily revenue each, 12 companies and USD 120 million daily revenue are associated with exposed entities. This is not revenue at risk or loss. Estimate actual losses only using defensible interruption, substitution, deferred revenue, recovery cost and probability assumptions; distinguish firm losses from societal costs and avoid double counting.
+
+### Distributed accountability
+
+Distinguish ownership, legal authority, practical control and accountability. For each critical function record the asset owner, authorizing institution, software provider, operator, financier, oversight body, affected parties, applicable jurisdiction, contractual duties, intervention rights and remedy. Test actual ability to suspend, override, revoke, migrate and restore. Do not infer legal liability from technical capability, ownership or a conceptual role allocation; obtain jurisdiction-specific legal review where necessary. Autonomous mobility provides a candidate comparison across manufacturers, platforms, fleet operators, regulators and passengers. The Cambodian antiquities comparator concerns provenance and revisable institutional acceptance, not equivalence between lawful AI deployment and trafficking.
+
+### Recovery and continuing assurance
+
+Consolidate the existing October recovery paradox: availability does not establish integrity. Separate urgent containment, effective runtime remediation, identity review, data integrity, agent permission review, independent verification and staged restoration. Do not delay urgent protective action pending full assurance. Apply risk-tiered evidence and rollback criteria; preserve frozen Tiger Legacy artifacts. Record the responsible decision maker and independent reviewer. No production assurance or new deployment is claimed.
+
+### Physical resources and development
+
+The [Sovereign Agentic Ledger](2026-11-27-sovereign-agentic-ledger-working-paper.md) already integrates energy, capital, compute, delegated authority, distribution and assurance, including a November energy rebound example. Reuse that baseline rather than claim novelty. If baseline consumption is E, fractional reduction in energy per comparable task is e and fractional activity growth is g, modeled consumption is E × (1 − e) × (1 + g). At 100 MWh, e = 0.40 and g = 1.00, consumption becomes 120 MWh. Break-even growth is e/(1−e) for 0 ≤ e < 1. This is arithmetic, not measured elasticity or proof of rebound. Compare quality-adjusted workloads, system boundaries, energy source, time and geography; account for potential AI-enabled energy savings. For mobility include empty mileage, occupancy and charging losses.
+
+Nepal hydropower, Shenzhen industrial capacity and Kiongozi development research provide comparative contexts for electricity exports, domestic compute, skills, local intellectual property and retained value. Assess firm seasonal energy availability, grid reliability, domestic access, water and land constraints, capital costs, opportunity costs, domestic value added and repatriated returns. No assertion that data centers are necessarily preferable to electricity exports or that confidential internship material establishes outcomes.
+
+### Institutional sustainability matrix
+
+| Dimension | Candidate observable |
+|---|---|
+| Physical | Delivered energy cost, firm capacity, resource use per comparable output |
+| Financial | Incremental cash flow, NPV, financing and correlated interruption exposure |
+| Economic | Net worker income, domestic value added, consumer affordability |
+| Technological | Tested reliability, interoperability and substitution time |
+| Institutional | Effective intervention rights, accountability and enforceable remedy |
+| Societal | Accessibility, participation, safety and distributional outcomes |
+| Assurance | Evidence coverage, independent reproduction and verified recovery |
+
+These dimensions consolidate existing methods, not a validated composite index. Map relevant UN Sustainable Development Goals 7, 8, 9, 10, 11, 12, 16 and 17 as policy lenses, not evidence of SDG compliance or UN endorsement. Evaluate tradeoffs and complementary outcomes; do not optimize a single metric at the expense of legal rights or minimum safety and continuity constraints. Official goal definitions: https://sdgs.un.org/goals (reference entry point, not newly audited).
+
+### Research integrity and next gate
+
+Consolidate autonomy inversion, institutional autonomy, legitimacy, velocity, delegation and the previously documented recovery paradox as related hypotheses. Computational contagion is a candidate transmission mechanism, not a seventh validated scale. Preserve the founder's longitudinal practitioner context and Thunderbird scholarly attribution without implying endorsement. Use existing case-specific units, preregistered comparisons, source provenance, missingness and contrary findings. Primary-source reconciliation, dependency mapping, empirical measurement and independent review remain pending. No new project, expenditure, ledger admission, dashboard promotion or engineering.
