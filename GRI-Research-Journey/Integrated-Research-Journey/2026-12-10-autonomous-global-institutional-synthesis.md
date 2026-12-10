@@ -174,3 +174,40 @@ These dimensions consolidate existing methods, not a validated composite index. 
 ### Research integrity and next gate
 
 Consolidate autonomy inversion, institutional autonomy, legitimacy, velocity, delegation and the previously documented recovery paradox as related hypotheses. Computational contagion is a candidate transmission mechanism, not a seventh validated scale. Preserve the founder's longitudinal practitioner context and Thunderbird scholarly attribution without implying endorsement. Use existing case-specific units, preregistered comparisons, source provenance, missingness and contrary findings. Primary-source reconciliation, dependency mapping, empirical measurement and independent review remain pending. No new project, expenditure, ledger admission, dashboard promotion or engineering.
+
+
+## December 10, 2026 | Productivity and Prosperity Paradox
+
+Founder-directed consolidation following merged PR #225. This extends the existing economic distribution and institutional sustainability methodology, not a new research program.
+
+### Proposition and competing mechanisms
+
+Productivity growth and broadly distributed prosperity are distinct outcomes. AI investment may increase quality-adjusted output per unit of labor or combined inputs while changing the allocation of income, ownership, economic participation and public revenue. Labor substitution, complementary employment, lower prices, increased demand, domestic innovation and capital concentration may coexist. Do not infer aggregate unemployment, declining purchasing power or fiscal deterioration from firm-level automation. Institutional legitimacy is a separate outcome requiring evidence, not a presumed consequence of income changes.
+
+### Financial and distributional evaluation
+
+Compare incremental corporate cash flows against a defined counterfactual using discounted cash flow, NPV, capital cost, implementation and oversight costs, residual value and risk sensitivity. Separately measure household income, consumer access and prices, domestic value added, fiscal incidence and externalities. Corporate savings and displaced wages can describe the same transfer; do not add them as independent social gains or losses. Distinguish real resource savings from transfers, gross from net income, domestic production from national income, and private returns from social welfare.
+
+Illustrative scenario: USD 100 million initial capital, USD 25 million annual net corporate cash savings, USD 15 million displaced annual household earnings and USD 10 million replacement earnings. Simple annual cash savings / initial capital = 25%; undiscounted payback = four years assuming constant savings and no other cash flows; household earnings change = negative USD 5 million annually. These are synthetic assumptions, not observed returns, accounting ROIC, NPV or a welfare estimate. Consumer benefits, taxes, transition costs and externalities are omitted. Do not aggregate the three outputs.
+
+### Candidate empirical measures
+
+| Domain | Measure | Boundary |
+|---|---|---|
+| Productivity | Real quality-adjusted output per labor hour; multifactor productivity where defensible | Distinguish labor productivity from total factor productivity and input substitution |
+| Household prosperity | Real disposable income, median and distributional quantiles, net earnings per total working hour | Include replacement employment and unpaid time; distinguish household and worker units |
+| Labor transition | Employment, hours, occupational transitions, earnings recovery and job quality | Separate gross displacement from net employment; track comparable cohorts |
+| Domestic value | Domestic value added and resident income retention | Separate gross bookings, imports, ownership and repatriated returns |
+| Consumer outcomes | Quality-adjusted prices, access, safety and service reliability | Include excluded users and changes in demand |
+| Fiscal incidence | Incremental tax receipts, subsidies, transition spending and contingent obligations | Use consistent jurisdiction, period and counterfactual |
+| Institutional legitimacy | Documented trust measures, accessible remedy and verified accountability | Do not infer trust from adoption or revenue |
+
+### Comparative application and academic continuity
+
+Use the existing Uber/Lyft and private transfer observations for worker-shift economics; distinguish platform bookings, driver gross receipts and full-cost net earnings. Nestlé is a candidate manufacturing comparator, not evidence of AI-caused layoffs or cyber disruption. Kiongozi and Nepal energy development provide contexts for technological leapfrogging, local skills and domestic value retention. Compare alternative investment strategies and actual realized outcomes rather than announced capital alone. Cambodia and China institutional comparisons concern bargaining, dependency and governance, not identical causal pathways.
+
+Connect the [Sovereign Agentic Ledger](2026-11-27-sovereign-agentic-ledger-working-paper.md), [Nelson methodological boundaries](nelson-model-methodological-boundaries.md), [faculty scholarship crosswalk](faculty-public-scholarship-ai-paradox-crosswalk.md), and [Kiongozi protocol](../Research-Governance/Institutional-Source-Registry/KIONGOZI_WORLD_BANK_AFRICA_EMPIRICAL_PROTOCOL.md). Booth's finance discipline, Signé's development scholarship, Nelson's political economy, Ear's institutional dependency lens and Javidan's leadership scholarship inform GRI's independent synthesis; no endorsement or attribution of the proposed paradox to faculty. Potential policy responses (skills transition, competition, broader ownership, tax reform and domestic investment) are alternatives for jurisdiction-specific evaluation, not prescriptions.
+
+### Consolidation and evidence gate
+
+The seven related constructs are autonomy inversion, institutional autonomy, legitimacy, velocity, delegation, recovery, and productivity versus prosperity. They are overlapping proposed hypotheses, not validated scales or seven independent discoveries. Computational contagion remains a candidate transmission mechanism. Preregister sector-specific units, baselines, comparison groups, time windows and competing explanations; use dated issuer disclosures, official labor and national accounts data, and authorized field records. Report null and contrary findings, uncertainty and missingness. No causal inference from simple correlations or coincident incidents. No new expenditure, project, engineering, dashboard promotion or assurance ledger admission. Primary source reconciliation and independent empirical review remain pending.
