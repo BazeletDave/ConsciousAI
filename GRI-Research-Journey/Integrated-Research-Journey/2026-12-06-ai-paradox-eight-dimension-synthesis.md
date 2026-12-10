@@ -51,3 +51,25 @@ No new project, expenditure, deployment, monitoring, or empirical finding is aut
 ## December 9 | Agent communication and leadership continuity
 
 The [agent communication and institutional authority assessment](2026-12-09-ai-paradox-agent-communication-and-authority.md) extends the existing eight lenses through cognitive, communicative and temporal asymmetries. These are overlapping mechanisms, not new dimensions. The institutional leadership proposition distinguishes delegation of analytical and execution capability from accountability for consequences. Candidate principles are bounded authority, independent oversight, durable institutional memory, revocable delegation and identifiable human accountability. These are normative requirements, not demonstrated outcomes or universal legal conclusions. The linked assessment maps them to existing Tiger Legacy measures and identifies untested latent communication, semantic observability and intervention latency. Counterevidence includes improved autonomous coordination with maintained legitimate control and independently reproducible outcomes. No new research project, experimental authorization or operational change follows from this cross-reference.
+
+
+## December 10 | Intellectual continuity, identity and institutional evolution
+
+Founder authorized conceptual extension of the existing AI Paradox, not a new project. From Code to Consciousness and the living GRI ecosystem distinguish biological survival, subjective consciousness, digital representation, intellectual continuity and institutional succession. Computationally actionable knowledge may support inquiry beyond the lifetime of its contributors; this does not demonstrate personal survival, consciousness transfer or perpetual operation.
+
+The paradox is that technologies enabling intellectual continuity may simultaneously concentrate practical power to alter, accelerate, restrict or terminate that continuity. GRI is both observer and participant. Its mission of public interest research connects founder practitioner history (including Grand Advertising and Bazelet), academic learning, published work, longitudinal field observations, comparative governance, contributors, independent reviewers, creative engagement and research infrastructure. Historical testimony, documented contributions, academic influence and institutional endorsement remain distinct.
+
+| Existing dimension | Continuity question |
+|---|---|
+| Capability | Can authorized successors extend inquiry without impersonating contributors? |
+| Economics | Who funds continuity, bears costs and captures resulting value? |
+| Institutions | Who may delegate, revoke, amend or terminate operations? |
+| Education | Can future contributors learn, critique and renew the methodology? |
+| Time | Can records and decision norms survive model, hardware and leadership transitions? |
+| Knowledge | Can original contributions be distinguished from later human and machine interpretations? |
+| Sovereignty | Can data and critical workflows be recovered or transferred across providers? |
+| Legitimacy | Are succession, consent, attribution, correction and appeal accountable? |
+
+Institutional continuity, transferable authority, technological independence and governed research autonomy are crosscutting design requirements, not replacement dimensions. Reflexivity requires the institution to examine its own dependencies and authority. Future milestones should demonstrate portable evidence and restoration, documented succession and revocation, bounded research execution with promotion gates, and independent review of attribution and corrections. These are proposed acceptance criteria, not completed tests. Counterevidence includes durable continuity under accountable interdependence and evidence that digital representation does not preserve meaningful intellectual agency.
+
+Preserve original records and dated amendments; distinguish founder statements from later interpretations; respect contributor rights, privacy and consent. No posthumous impersonation, assumed consent, self granted authority, production deployment, new expenditure or autonomous monitoring is authorized by this amendment. No claim of institutional endorsement, independent validation or digital immortality. See the [canonical portfolio](../Grand-Research-Institute-Research-Portfolio/README.md) and [institutional reflexivity](2026-12-06-ai-paradox-institutional-reflexivity.md).
