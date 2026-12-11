@@ -14,6 +14,8 @@ jobs:
           python-version: '3.12'
       - name: Test fail-closed research rights gate
         run: PYTHONPATH=security python -m unittest discover -s security -p 'test_*.py' -v
+      - name: Governed source identity and rights regression tests
+        run: python -m unittest discover -s research_tools -p 'test_evidence_identity.py' -v
       - name: Validate tracked research intake JSON files
         shell: bash
         run: |
