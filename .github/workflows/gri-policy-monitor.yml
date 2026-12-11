@@ -16,7 +16,7 @@ on:
   schedule:
     - cron: '17 */3 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: gri-policy-monitor
   cancel-in-progress: false
@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -101,26 +103,20 @@ jobs:
       - name: Verify generated evidence and local HTTP endpoints
         working-directory: GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems
         run: python -m unittest -v test_server.ResearchServiceTests.test_assurance_evidence_integrity_and_classification test_server.ResearchServiceTests.test_governance_telemetry_fails_closed_without_source test_server.ResearchServiceTests.test_health_endpoint
-      - name: Commit updated review queue
-        run: |
-          git config user.name "gri-policy-monitor[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/learning_ledger/robotics_pages.json GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/learning_ledger/snapshot.json
-          git add GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/assurance_evidence_snapshot.json
-          git add GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/country_intelligence/feed.json
-          git add GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/country_intelligence/research_evolution.json
-          git add GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_dataset/candidate_metadata.json GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_dataset/manifest.json GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/policy_candidates.json GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/intelligence_feed.json GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/international_mobility_feed.json
-          if ! git diff --cached --quiet; then
-            git commit -m "data: refresh official Federal Register policy review queue"
-            # A concurrent README or research commit can advance main during collection.
-            # Rebase only this generated-data commit; fail closed on conflicting edits.
-            for attempt in 1 2 3; do
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              git fetch origin main
-              git rebase origin/main || { git rebase --abort; exit 1; }
-            done
-            echo "Unable to publish review queue after three attempts" >&2
-            exit 1
-          fi
+      - name: Stage generated evidence for authorized review
+        uses: actions/upload-artifact@v4
+        with:
+          name: policy-monitor-review
+          path: |
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/learning_ledger/robotics_pages.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/learning_ledger/snapshot.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/assurance_evidence_snapshot.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/country_intelligence/feed.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/country_intelligence/research_evolution.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_dataset/candidate_metadata.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/research_dataset/manifest.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/policy_candidates.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/intelligence_feed.json
+            GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/international_mobility_feed.json
+          retention-days: 30
+          if-no-files-found: error
