@@ -19,6 +19,13 @@ jobs:
           python-version: '3.11'
       - name: Install scientific test dependencies
         run: python -m pip install -r GRI-Research-Journey/Research-Governance/Motion-Classification/requirements.txt
+      - name: Install protected recovery test dependency
+        run: python -m pip install 'cryptography>=42,<47'
+      - name: Protected evidence recovery regression
+        working-directory: GRI-Research-Journey/Research-Governance/CISA-2030
+        run: |
+          python -c "from cryptography.hazmat.primitives.ciphers.aead import AESGCM"
+          python -m unittest discover -p 'test_protected_backups.py' -v
       - name: Academic integrity tests
         working-directory: GRI-Research-Journey/Research-Governance/Academic-Integrity
         run: python -m unittest discover -p 'test_*.py' -v
