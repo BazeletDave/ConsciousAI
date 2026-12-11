@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '43 */6 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: gri-governance-intelligence
   cancel-in-progress: false
@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -25,12 +25,11 @@ jobs:
       - name: Collect public GitHub metadata for review
         working-directory: GRI-Research-Journey/institutional-ai-governance-assurance/intelligence-registry
         run: python collect.py
-      - name: Commit evidence ledger only
-        run: |
-          git config user.name "gri-intelligence[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GRI-Research-Journey/institutional-ai-governance-assurance/intelligence-registry/evidence_ledger.json
-          if ! git diff --cached --quiet; then
-            git commit -m "data: update unreviewed GRI public intelligence ledger"
-            git push
-          fi
+      - name: Stage generated evidence for authorized review
+        uses: actions/upload-artifact@v4
+        with:
+          name: governance-intelligence-review
+          path: |
+            GRI-Research-Journey/institutional-ai-governance-assurance/intelligence-registry/evidence_ledger.json
+          retention-days: 30
+          if-no-files-found: error
