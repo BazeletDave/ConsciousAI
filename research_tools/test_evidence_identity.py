@@ -26,5 +26,29 @@ class EvidenceIdentityTests(unittest.TestCase):
         del self.record["title"]
         self.assertFalse(classify(self.record)["accepted"])
 
+    def test_public_metadata_requires_review(self):
+        result = classify(self.record)
+        self.assertTrue(result["accepted"])
+        self.assertEqual(result["rights_basis"], "public_metadata")
+        self.assertEqual(result["review_status"], "HUMAN_REVIEW_REQUIRED")
+        for flag in ("training_eligible", "publication_approved", "automated_promotion_allowed"):
+            self.assertIs(result[flag], False)
+
+    def test_licensed_metadata_requires_review(self):
+        result = classify(dict(self.record, rights_basis="licensed"))
+        self.assertTrue(result["accepted"])
+        self.assertEqual(result["rights_basis"], "licensed")
+        self.assertIs(result["publication_approved"], False)
+        self.assertIs(result["training_eligible"], False)
+
+    def test_pending_permission_rejected(self):
+        self.assertFalse(classify(dict(self.record, rights_basis="permission_pending"))["accepted"])
+
+    def test_participant_consent_requires_separate_workflow(self):
+        self.assertFalse(classify(dict(self.record, rights_basis="participant_consented"))["accepted"])
+
+    def test_personal_data_rejected(self):
+        self.assertFalse(classify(dict(self.record, contains_personal_data=True))["accepted"])
+
 if __name__ == "__main__":
     unittest.main()
