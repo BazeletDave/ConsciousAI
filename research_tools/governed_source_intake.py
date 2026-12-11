@@ -60,12 +60,17 @@ def validate(record):
         errors.append("permission pending; do not ingest")
     return errors
 
+def evidence_digest(record):
+    """Preserve the existing public-source identity serialization."""
+    stable = {k: record[k] for k in sorted(REQUIRED)}
+    return hashlib.sha256(json.dumps(stable, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
 def classify(record):
     errors = validate(record)
     if errors:
         return {"accepted": False, "errors": errors}
-    stable = {k: record[k] for k in sorted(REQUIRED)}
-    digest = hashlib.sha256(json.dumps(stable, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+    digest = evidence_digest(record)
     return {
         "accepted": True, "intake_id": "GRI-" + digest[:16],
         "sha256": digest, "source_type": record["source_type"],
