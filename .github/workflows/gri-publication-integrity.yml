@@ -1,0 +1,50 @@
+name: GRI Collection Publication Integrity
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check collector authority and observed commit provenance
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os, pathlib, re, subprocess
+          names = ('gri-enrollment-research.yml', 'gri-governance-intelligence.yml', 'gri-policy-monitor.yml')
+          for name in names:
+              data = (pathlib.Path('.github/workflows') / name).read_text()
+              if not re.search(r'^permissions:\s*\n  contents: read\s*$', data, re.M):
+                  raise SystemExit(f'Expected read-only permission declaration: {name}')
+              if re.search(r'\b(?:contents|pull-requests):\s*write\b|\bwrite-all\b|\bgit\s+push\b|persist-credentials:\s*true', data):
+                  raise SystemExit(f'Unexpected publication capability marker: {name}')
+              if 'persist-credentials: false' not in data or 'actions/upload-artifact@v4' not in data:
+                  raise SystemExit(f'Expected staging controls missing: {name}')
+          if os.environ['EVENT'] == 'push':
+              before, after = os.environ['BEFORE'], os.environ['AFTER']
+              if not all(re.fullmatch(r'[0-9a-f]{40}', x) for x in (before, after)) or before == '0'*40:
+                  raise SystemExit('Commit range unavailable; review required')
+              if subprocess.run(['git','merge-base','--is-ancestor',before,after]).returncode:
+                  raise SystemExit('Non-fast-forward or unavailable history; review required')
+              records = subprocess.check_output(['git','log','--format=%an%x09%cn%x09%s',before+'..'+after],text=True)
+              bots = ('gri-enrollment-research[bot]', 'gri-intelligence[bot]', 'gri-policy-monitor[bot]')
+              subjects = ('data: refresh enrollment research discovery and adaptive retrieval', 'data: update unreviewed GRI public intelligence ledger', 'data: refresh official Federal Register policy review queue')
+              for line in records.splitlines():
+                  author, committer, subject = line.split('\t',2)
+                  if author in bots or committer in bots or subject in subjects:
+                      raise SystemExit('Legacy collector publication marker detected; review required')
+          print('Known collector control markers checked. This is detective monitoring, not authentication or branch protection.')
+          PY
