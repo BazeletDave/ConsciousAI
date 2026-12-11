@@ -80,10 +80,42 @@ jobs:
           print("Synthetic report passed repository-pinned integrity verification.")
           PY
       - name: GitHub-signed provenance for synthetic snapshot
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        id: attest_first
+        if: (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        continue-on-error: true
         uses: actions/attest-build-provenance@v2
         with:
           subject-path: GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/tiger_legacy_synthetic_snapshot.json
+      - name: Wait before attestation retry
+        if: steps.attest_first.outcome == 'failure'
+        run: sleep 20
+      - name: Retry signed provenance
+        id: attest_second
+        if: steps.attest_first.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/tiger_legacy_synthetic_snapshot.json
+      - name: Wait before final attestation attempt
+        if: steps.attest_second.outcome == 'failure'
+        run: sleep 40
+      - name: Final signed provenance attempt
+        id: attest_final
+        if: steps.attest_second.outcome == 'failure'
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/tiger_legacy_synthetic_snapshot.json
+      - name: Enforce successful attestation
+        if: ${{ !cancelled() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
+        env:
+          FIRST: ${{ steps.attest_first.outcome }}
+          SECOND: ${{ steps.attest_second.outcome }}
+          FINAL: ${{ steps.attest_final.outcome }}
+        run: |
+          if [[ "$FIRST" != success && "$SECOND" != success && "$FINAL" != success ]]; then
+            echo "::error::Required signed provenance was not produced."
+            exit 1
+          fi
 
       - name: Reproduce complete Tiger Legacy evidence package
         run: python GRI-Research-Journey/Research-Governance/Tiger-Legacy/verify_release.py
