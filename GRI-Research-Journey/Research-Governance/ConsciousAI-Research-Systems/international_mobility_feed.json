@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T12:51:41.513046+00:00",
+  "generated_at": "2026-12-11T13:07:42.227817+00:00",
   "mode": "official_publisher_index_or_feed_discovery",
   "sources": [
     {
@@ -144,6 +144,18 @@
       "category": "international_regulatory",
       "title": "Remarks by Commissioner Dombrovskis at the Eurogroup press conference",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2798",
+      "verification_status": "publisher_feed_item_unreviewed",
+      "human_review_required": true,
+      "publication_authorized": false
+    },
+    {
+      "id": "102aad9fe1343ec37ab6",
+      "source_id": "UK-DfT",
+      "publisher": "UK Department for Transport",
+      "jurisdiction": "UK",
+      "category": "international_regulatory",
+      "title": "Platform for change: Great Western Railway moves into public ownership with satellite wifi and more seats to improve journeys",
+      "source_url": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wifi-and-more-seats-to-improve-journeys",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
@@ -372,18 +384,6 @@
       "category": "international_regulatory",
       "title": "Guidance: Road traffic, travel time measures and vehicle speed compliance statistics: pre-release access",
       "source_url": "https://www.gov.uk/government/publications/pre-release-access-lists-for-road-traffic-speeds-and-congestion-series",
-      "verification_status": "publisher_feed_item_unreviewed",
-      "human_review_required": true,
-      "publication_authorized": false
-    },
-    {
-      "id": "7895af44f4625c7266a4",
-      "source_id": "UK-DfT",
-      "publisher": "UK Department for Transport",
-      "jurisdiction": "UK",
-      "category": "international_regulatory",
-      "title": "Accredited official statistics: Travel time measures for local \u2018A\u2019 roads in Great Britain: October 2025 to September 2026",
-      "source_url": "https://www.gov.uk/government/statistics/travel-time-measures-for-local-a-roads-in-great-britain-october-2025-to-september-2026",
       "verification_status": "publisher_feed_item_unreviewed",
       "human_review_required": true,
       "publication_authorized": false
