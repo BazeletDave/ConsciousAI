@@ -91,6 +91,23 @@ Distinguish primary disclosures, documented observations, theoretical propositio
 
 [Source registry](../Research-Governance/Institutional-Source-Registry/README.md) · [Continuous intake](../Research-Governance/ConsciousAI-Research-Systems/CONTINUOUS_RESEARCH_INTAKE.md) · [Confidential verification](../Research-Governance/ConsciousAI-Research-Systems/CONFIDENTIAL-REVIEW-RECONCILIATION.md)
 
+## Active December observation window | December 12 to 31, 2026
+
+This gateway is an active research synthesis, not a year end closeout. The remaining December period is part of the existing longitudinal observation program.
+
+| Observation window | Existing research emphasis |
+| --- | --- |
+| December 12 to 16 | G20 policy statements, transportation restrictions, institutional coordination and Lyft policy transition |
+| December 17 to 24 | Holiday travel, airport demand, platform allocation, private mobility and operating economics |
+| December 25 to 30 | Christmas period service availability, demand variation, digital distribution and institutional resilience |
+| December 31 into January 1 | New Year's Eve mobility demand, surge offers, realized compensation, unpaid mileage, safety and operational constraints |
+
+These are prospective observation windows, not commitments to drive or claims of completed observations. Field participation remains subject to safety and founder discretion. Record dates, platform, online and active time where available, offers, completed trips, gross receipts, tips, fuel, total mileage and empty legs. Separate private mobility receipts from platform earnings. Distinguish fuel purchases from fuel consumed and gross receipts from net earnings. Record weather, road restrictions, event demand and selection effects as potential confounders.
+
+For G20 developments, distinguish official declarations, binding measures, voluntary commitments and implementation. For digital distribution, preserve comparable measurement windows and distinguish views from unique reach and conversion. Add dated, privacy reviewed evidence to the existing research streams and link material milestones here. No new research program or infrastructure is required.
+
+December 31 is a reporting boundary, not a termination of research. Overnight observations crossing into January should retain actual timestamps and a consistent reporting convention. The annual synthesis should be reconciled only after relevant evidence is available.
+
 ## Public engagement and 2027 continuity
 
 The published book *From Code to Consciousness* provides intellectual context. *The Back Door* is a distinct fictional creative work. [Sunday Funday](https://www.youtube.com/@grandresearchinstitute) provides public engagement. None is a substitute for empirical evidence.
