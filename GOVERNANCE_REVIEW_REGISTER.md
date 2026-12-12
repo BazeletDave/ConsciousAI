@@ -136,3 +136,15 @@ Sources:
 - December 9, 2026, Palm Beach Daily News: https://www.aol.ca/articles/feds-want-place-missile-launchers-121023000.html
 
 **Release boundary:** No operational defense details, images, participant identities or protected source material reproduced. User-supplied imagery is not independently authenticated and is excluded from the public record. Financial effects, final agreement terms and independent academic assurance remain open. No runtime changes or certification.
+
+## December 11, 2026 | Florida Turnpike transportation disruption
+
+**Research leadership:** David Grand, Founder, Grand Research Institute. Bounded extension of the December 10 G20 municipal governance observation and existing mobility research. Observation reported shortly after midnight December 12, local time.
+
+**Evidence:** Three founder-supplied photographs identified by the submitter as the evening Turnpike closure. Visible evidence includes queued civilian vehicles, apparent law enforcement vehicles with emergency lights, a person beside a vehicle, and unidentified lights above the roadway. Exact location, capture time, closure duration, official cause and identity of any aircraft remain unverified. G20 attribution is contextual, not established. No AI involvement is established.
+
+**Research continuity:** Compare with [December 11 mobility field closeout](GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-11-field-closeout.md). Preserve existing field measurements without adjustment. Examine civilian mobility, public authority, information asymmetry, routing accuracy, unpaid travel, opportunity costs, public expenditure and recovery of ordinary access. Distinguish measured incremental costs from hypothetical losses; require a defensible counterfactual before causal attribution. No aggregate cost estimate or platform failure finding is asserted.
+
+**Verification plan:** Seek dated official transportation notices and retrospective closure records, independently corroborate duration and cause, and compare available aggregate travel and platform records. Record missing evidence explicitly. No new research project.
+
+**Release and assurance:** Textual observation only; original images, identifying details and operational security information are excluded from public redistribution. Image custody, authentication, independent academic review and financial reconciliation of this incident remain outstanding. No runtime changes, signed ledger entry or certification asserted.
