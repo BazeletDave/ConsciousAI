@@ -10,6 +10,12 @@ Grand Research Institute (GRI) investigates how artificial intelligence, algorit
 
 GRI operates as an independent, research focused institute. Its stated mission prioritizes scholarly inquiry, evidence integrity, public interest governance analysis and responsible technological development over routine commercial revenue generation. GRI draws on graduate level study and interdisciplinary scholarship, including learning undertaken at Thunderbird School of Global Management, Arizona State University. **GRI is independent: its research is not sponsored, reviewed or endorsed by Thunderbird, ASU, government agencies or other institutions unless explicitly documented.** Academic integrity, source attribution, licensing and independent verification govern the publication of this work.
 
+## 2026 Global Research Synthesis
+
+**[The AI Paradox: Global Leadership, Algorithmic Authority and the Future of Institutional Governance](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md)**
+
+A unified public gateway to the established GRI research mission, global political economy, academic foundations, field observations and institutional assurance. December 12 living edition; underlying research and evidence classifications remain unchanged.
+
 ## Research infrastructure
 
 [![Grand Research Institute institutional identity, linking to the Governance Intelligence Dashboard](assets/gri-institutional-identity.svg)](https://gri-global-intelligence.onrender.com/dashboard)
