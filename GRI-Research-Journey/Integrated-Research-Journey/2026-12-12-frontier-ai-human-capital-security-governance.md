@@ -20,6 +20,19 @@ Compare compartmentalized access, targeted clearance requirements and broader ov
 
 Research question: Under what institutional arrangements can national security objectives be achieved while preserving innovation capacity, proportionality and individual autonomy?
 
+## Institutional decision authority
+
+| Domain | Decision right to examine | Observable evidence |
+| --- | --- | --- |
+| Personnel | Eligibility for sensitive work | Published clearance scope and aggregate staffing outcomes |
+| Knowledge | Access to sensitive research | Classification and access rules |
+| Deployment | Authorization and suspension | Published approval and oversight mechanisms |
+| Intellectual property | Ownership and licensing | Public contracts and statutory provisions |
+| Compute | Allocation and operational control | Documented procurement and access arrangements |
+| International mobility | Location and retention of talent | Aggregate labor mobility and retention data |
+
+Compare formal ownership with effective decision authority. Government procurement, targeted vetting and direct operational control are distinct mechanisms; none should be inferred from another. Assess security effectiveness, innovation capacity, proportionality and accountability without presuming a preferred governance model. These are proposed analytical dimensions, not empirical findings.
+
 ## Evidence and validation
 
 Track only publicly documented policy changes, official clearance requirements, aggregate staffing outcomes and published research. No prevalence estimates, causal conclusions or predictions of researcher migration are supported by the present record. Independent review remains pending. No institutional endorsement is implied.
