@@ -44,9 +44,33 @@ This chronology connects entrepreneurship, biotechnology, global management, aut
 - THE BACK DOOR: forthcoming fiction and interactive creative project, not empirical evidence.
 - ConsciousAI: independent research and engineering archive.
 
-## Historical corporate identity and governance
+## Historical corporate and institutional landscape
 
-Bazelet Americas, Bazelet Health Systems, Bazelet Oglesby, Bazelet Research and Bazelet Medical Products must be treated as distinct legal entities. Israeli Bazelet Group and reported Pharmacy, Education and India entities require separate registration and ownership reconciliation. Oglesby Plants International, Biomax Seeds and Hemp Trading belong in the historical scientific and commercial context; their precise contractual relationships must be sourced individually. Brian Schinderle and Solidum Capital Advisors are historical governance and capital network leads; board service does not prove investment or ownership. Intrinsic Capital Partners, GW Pharmaceuticals and Greenwich Biosciences provide sector context, not evidence of direct Bazelet investment. No private banking details or inferred ownership are published.
+**Bazelet entities**
+
+- Bazelet Americas
+- Bazelet Health Systems
+- Bazelet Oglesby
+- Bazelet Research
+- Bazelet Medical Products
+- Bazelet Group (Israel)
+
+**Scientific and commercial organizations**
+
+- Oglesby Plants International
+- Biomax Seeds
+- Hemp Trading
+- Tikun Olam
+- Neon Bloom
+
+**Capital and industry context**
+
+- Solidum Capital Advisors
+- Intrinsic Capital Partners
+- GW Pharmaceuticals
+- Greenwich Biosciences
+
+Organizations are listed individually for historical context, without implying common ownership or current affiliation.
 
 ## Source register and limitations
 
