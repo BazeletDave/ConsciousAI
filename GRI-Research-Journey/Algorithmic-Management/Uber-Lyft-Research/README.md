@@ -513,3 +513,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 7, 2026 | Split session field closeout
 
 [Closed field record](2026-12-07-split-session-field-closeout.md): $572.05 gross, $550 direct and $22.05 Uber; conditional 658 miles and 1002 session minutes; $36.35 fuel purchases. December 4–7 cumulative $1,629.43 gross across conditional 1,659 miles. Morning baseline and duration require confirmation; no causal or audited profitability claim.
+
+
+## December 11, 2026 | Mixed channel field closeout
+
+[Reconciled field record](2026-12-11-field-closeout.md): $196.13 gross, $160 direct and $36.13 Lyft, conditional 346 miles and 600 elapsed minutes; $17.28 fuel purchases. December 6–9 plus December 11 cumulative gross $1901.98; December 10 confirmed no fieldwork. Closing odometer interpretation and independent assurance pending. Existing research only.
