@@ -10,6 +10,20 @@ Grand Research Institute (GRI) investigates how artificial intelligence, algorit
 
 GRI operates as an independent, research focused institute. Its stated mission prioritizes scholarly inquiry, evidence integrity, public interest governance analysis and responsible technological development over routine commercial revenue generation. GRI draws on graduate level study and interdisciplinary scholarship, including learning undertaken at Thunderbird School of Global Management, Arizona State University. **GRI is independent: its research is not sponsored, reviewed or endorsed by Thunderbird, ASU, government agencies or other institutions unless explicitly documented.** Academic integrity, source attribution, licensing and independent verification govern the publication of this work.
 
+## Research infrastructure
+
+[![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
+
+**[AI Paradox Lab](https://the-back-door.onrender.com)**
+
+Research on algorithmic authority, human oversight and accountability.
+
+[![Grand Research Institute institutional identity, linking to the Governance Intelligence Dashboard](assets/gri-institutional-identity.svg)](https://gri-global-intelligence.onrender.com/dashboard)
+
+**[GRI Global Governance Intelligence Dashboard](https://gri-global-intelligence.onrender.com/dashboard)**
+
+Institutional intelligence, source evidence and governance analysis.
+
 ## Founder and institutional history
 
 [David Grand | Founder chronology, 1990s through December 2026](FOUNDER_CHRONOLOGY.md) connects historical enterprises, ZERO, academic milestones and operational initiatives with the existing research archive. Evidence qualifications and independent review requirements are retained.
@@ -19,20 +33,6 @@ GRI operates as an independent, research focused institute. Its stated mission p
 **[The AI Paradox: Global Leadership, Algorithmic Authority and the Future of Institutional Governance](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md)**
 
 A unified public gateway to the established GRI research mission, global political economy, academic foundations, field observations and institutional assurance. December 12 living edition; underlying research and evidence classifications remain unchanged.
-
-## Research infrastructure
-
-[![Grand Research Institute institutional identity, linking to the Governance Intelligence Dashboard](assets/gri-institutional-identity.svg)](https://gri-global-intelligence.onrender.com/dashboard)
-
-**[GRI Global Governance Intelligence Dashboard](https://gri-global-intelligence.onrender.com/dashboard)**
-
-Institutional intelligence, source evidence and governance analysis.
-
-[![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
-
-**[AI Paradox Lab](https://the-back-door.onrender.com)**
-
-Research on algorithmic authority, human oversight and accountability.
 
 [Service health](https://gri-global-intelligence.onrender.com/health) · [Institutional source registry](GRI-Research-Journey/Research-Governance/Institutional-Source-Registry/README.md) · [Research intake and methodology](GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/CONTINUOUS_RESEARCH_INTAKE.md)
 
