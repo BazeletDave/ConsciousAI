@@ -10,7 +10,7 @@ Gross $196.13 = $160 direct + $36.13 Lyft; no Uber receipts reported. Conditiona
 
 ## Cumulative reconciliation
 
-Using the [December 9 closeout](2026-12-09-field-closeout.md) December 6–9 baseline and adding December 11 only: $1901.98 gross, $1660 direct, $241.98 platform, conditional 1905 session miles, $142.48 fuel purchases, $100.49 oil change, $1659.01 residual after documented purchases, gross $1.00/mile rounded. December 10 is not represented; no zero-activity assumption. Four miles between December 9 close and December 11 opening excluded. Earlier provisional mileage caveats carry forward. No duplicate counting.
+Using the [December 9 closeout](2026-12-09-field-closeout.md) December 6–9 baseline and adding December 11 only: $1901.98 gross, $1660 direct, $241.98 platform, conditional 1905 session miles, $142.48 fuel purchases, $100.49 oil change, $1659.01 residual after documented purchases, gross $1.00/mile rounded. December 10: researcher explicitly confirmed no fieldwork; zero field-session activity, not a missing observation. Four miles between December 9 close and December 11 opening excluded. Earlier provisional mileage caveats carry forward. No duplicate counting.
 
 ## Governance and interpretation
 
