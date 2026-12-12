@@ -24,7 +24,7 @@ The institutional history of Grand Research Institute reflects more than three d
 | August 14, 2023 | Global Futures and resilience academic recognition |
 | 2024 | National Society of Leadership and Success and advanced leadership recognition; GRI AI thesis development |
 | July 7, 2025 | From Code to Consciousness first edition |
-| November–December 2025 | Global Futures and resilience academic recognition |
+| November–December 2025 | HIDCL institutional experience, Nepal |
 | May 2026 | Bachelor of Global Management, magna cum laude, Thunderbird School of Global Management, Arizona State University |
 | May 30, 2026 | From Code to Consciousness audiobook release |
 | 2026 | Graduate leadership and management studies with AI concentration; Thunderbird AI and Emerging Technologies Committee leadership and ASU digital teaching and learning committee participation |
