@@ -9,6 +9,7 @@ The institutional history of Grand Research Institute reflects more than three d
 | Period | Milestone |
 | --- | --- |
 | 1990s | Grand Advertising, Inc., founded in Orlando, Florida: advertising, recruitment and human capital development |
+| 1990s–2008 | Continued entrepreneurial activity in advertising, marketing and human capital development across successive business ventures, including DAG Marketing Group and Future Technologies of Florida |
 | 2008–2010 | DCC general management |
 | 2014–2015 | Bazelet Americas leadership and Florida licensing activity involving Tikun Olam |
 | 2018 | Federal agricultural legislation changes the commercial environment |
@@ -36,6 +37,8 @@ The institutional history of Grand Research Institute reflects more than three d
 ## Enterprise and project portfolio
 
 - Grand Advertising, Inc.: entrepreneurship and human capital development.
+- DAG Marketing Group: historical marketing enterprise.
+- Future Technologies of Florida: historical enterprise within the founder's early commercial portfolio.
 - ZERO: historical biotechnology and systems innovation.
 - Keys AI Connect: operational mobility and applied research.
 - Family Legacy USA: digital legacy initiative.
