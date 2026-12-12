@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 12, 2026 | Autonomous mobility and institutional authority
+
+[Autonomous mobility, ecosystem integration and institutional authority](2026-12-12-autonomous-mobility-institutional-authority.md) applies the existing October research questions and hypotheses to South Florida mobility observations and the remaining December fieldwork. Participant observations and reported developments remain distinct from verified causal findings. No new research program or independent empirical validation is claimed.
+
 ## December 12, 2026 | G20 institutional governance baseline
 
 The December 14 and 15 Miami summit agenda identifies growth, innovation and energy, including secure and trustworthy AI. The September 2 G20 Innovation Ministerial consensus addresses opportunity, workforce development, intellectual property, standards and industrial innovation. These are documented policy context, not evidence of implemented controls or future summit agreement. Existing GRI research examines delegated operational authority, independent assurance, accessibility and distribution of economic value across mobility, enterprise software, creative production and institutional security. Preserve distinctions between reported incidents, verified evidence, conceptual interpretation and causal findings. Compare subsequent official summit outputs against this baseline; distinguish declarations, voluntary commitments, binding measures and implementation evidence. No new research program, confidential disclosure, ledger promotion or institutional endorsement is implied.
