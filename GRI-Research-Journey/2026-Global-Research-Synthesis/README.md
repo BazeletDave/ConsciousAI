@@ -15,6 +15,20 @@ This synthesis consolidates the existing GRI research journey from 2021 onward. 
 
 **Central question:** Can humanity develop the institutional intelligence necessary to govern the artificial intelligence it has already adopted?
 
+## One Stage Before | Civilizational stewardship
+
+**David Grand | December 12, 2026 | Author approved conceptual synthesis**
+
+*One Stage Before: Artificial Intelligence, Civilizational Inheritance and the Responsibility of Global Leadership* brings together the existing intellectual journey through *From Code to Consciousness*, the AI Paradox, Thunderbird graduate study and GRI research. Inspired by Al Stewart's 1976 composition and the account by Andrea Grasso and Luca Perasi, it articulates a conclusion of significance, not a conclusion to discovery.
+
+The present performer inherits a foundation constructed through experiences extending far beyond his own existence.
+
+The synthesis distinguishes technological capability from legitimate authority, computational representation from consciousness, and optimization from civilizational advancement. It connects algorithmic management, cultural intelligence, political economy, autonomous mobility, resilience and institutional assurance to the preservation of human agency and future generations' freedom.
+
+The existing Kiongozi and Landry Signé research records provide complementary context; no faculty endorsement or new empirical finding is implied. The full author approved essay remains a separate publication text; this entry is its institutional integration summary, not a substitute for the full text. Bibliographic verification and independent academic review remain distinct from author approval.
+
+**We are not the final generation of civilization. We are the foundation of someone else's beginning.**
+
 ## Research navigation
 
 | Existing research | Access |
