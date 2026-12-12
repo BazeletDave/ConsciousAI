@@ -517,4 +517,4 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 
 ## December 11, 2026 | Mixed channel field closeout
 
-[Reconciled field record](2026-12-11-field-closeout.md): $196.13 gross, $160 direct and $36.13 Lyft, conditional 346 miles and 600 elapsed minutes; $17.28 fuel purchases. December 6–9 plus December 11 cumulative gross $1901.98; December 10 excluded. Closing odometer interpretation and independent assurance pending. Existing research only.
+[Reconciled field record](2026-12-11-field-closeout.md): $196.13 gross, $160 direct and $36.13 Lyft, conditional 346 miles and 600 elapsed minutes; $17.28 fuel purchases. December 6–9 plus December 11 cumulative gross $1901.98; December 10 confirmed no fieldwork. Closing odometer interpretation and independent assurance pending. Existing research only.
