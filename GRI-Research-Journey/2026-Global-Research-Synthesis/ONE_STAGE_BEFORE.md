@@ -660,7 +660,7 @@ The ultimate responsibility of consciousness is to care about a future in which 
 
 Grasso, A., & Perasi, L. (2026). *Al Stewart: Year of the Cat: The inside story of a 1976 masterpiece*. L.I.L.Y. Publishing. ISBN 9791281758353.
 
-Grand, D. (2025). *From Code to Consciousness*.
+Grand, D. (2025). *From Code to Consciousness: Algorithmic life and global governance in the fourth industrial revolution (O.O. Ojeba,Narr.) {Audiobook}. Grand Research Institute, LLC. ASIN:BOFZX78Z66
 
 House, R. J., Hanges, P. J., Javidan, M., Dorfman, P. W., & Gupta, V. (Eds.). (2004). *Culture, leadership, and organizations: The GLOBE study of 62 societies*. SAGE.
 
@@ -676,7 +676,7 @@ Witt, S. (2025). *The Thinking Machine: Jensen Huang, Nvidia, and the World's Mo
 
 ### About the author
 
-David Grand is the author of *From Code to Consciousness* and founder of Grand Research Institute. A magna cum laude graduate of Thunderbird School of Global Management at Arizona State University, he is pursuing graduate studies in leadership and management with a concentration in artificial intelligence.
+David Grand is the author of From Code to Consciousness and founder of Grand Research Institute. A magna cum laude graduate of Thunderbird School of Global Management at Arizona State University, he is pursuing graduate studies in leadership and management with a concentration in artificial intelligence.
 
 His research encompasses artificial intelligence, global leadership, algorithmic management, autonomous mobility, coastal resilience, institutional governance and the advancement of human civilization.
 
