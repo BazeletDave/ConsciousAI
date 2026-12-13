@@ -22,8 +22,6 @@ Inspired by Al Stewart's 1976 composition, *One Stage Before* brings together *F
 
 > We are not the final generation of civilization. We are the foundation of someone else's beginning.
 
-**[Read the complete publication](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md)** · [2026 Global Research Synthesis](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md)
-
 ## Research infrastructure
 
 [![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
