@@ -10,6 +10,22 @@ Grand Research Institute (GRI) investigates how artificial intelligence, algorit
 
 GRI operates as an independent, research focused institute. Its stated mission prioritizes scholarly inquiry, evidence integrity, public interest governance analysis and responsible technological development over routine commercial revenue generation. GRI draws on graduate level study and interdisciplinary scholarship, including learning undertaken at Thunderbird School of Global Management, Arizona State University. **GRI is independent: its research is not sponsored, reviewed or endorsed by Thunderbird, ASU, government agencies or other institutions unless explicitly documented.** Academic integrity, source attribution, licensing and independent verification govern the publication of this work.
 
+## Featured Publication | December 2026
+
+### [ONE STAGE BEFORE](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md)
+
+**Artificial Intelligence, Civilizational Inheritance and the Responsibility of Global Leadership**
+
+**David Grand | Founder, Grand Research Institute**
+
+Inspired by Al Stewart's 1976 composition, *One Stage Before* brings together *From Code to Consciousness*, the AI Paradox, global leadership and the existing GRI research journey. This philosophical synthesis examines the relationship between intelligence, power, cultural diversity, human agency and the responsibility of civilization toward future generations.
+
+> We are not the final generation of civilization. We are the foundation of someone else's beginning.
+
+**[Read the complete publication](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md)** · [2026 Global Research Synthesis](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md)
+
+The author approved essay includes twelve civilizational principles and eight selected references. It is a conceptual synthesis, not a new research initiative or an independently validated empirical study. A conclusion of significance, not a conclusion to discovery.
+
 ## Research infrastructure
 
 [![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
