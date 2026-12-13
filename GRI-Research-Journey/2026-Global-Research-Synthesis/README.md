@@ -68,6 +68,10 @@ National jurisdiction and transnational technological influence are distinct. Do
 
 These are analytical lenses, not national rankings or exclusive regional attributes. India's aggregate growth must be distinguished from household wealth distribution, access to insurance, educational opportunity and regional differences. Global professional mobility illustrates potential mechanisms of human capital transfer, not proof of representative outcomes. Private family histories are excluded.
 
+### December 13 | G20 continuity and algorithmic globalization
+
+The [bounded G20 analytical extension](../Integrated-Research-Journey/README.md#december-13-2026--g20-political-economy-and-algorithmic-participation) connects geographical sovereignty, computational authority, capital ownership and human economic participation to existing field research. Distinguish policy intentions from implementation and realized distributional outcomes. Domestic output, employment, compensation and cross border computational dependencies require separate measures. The proposition extends the existing AI Paradox and One Stage Before conceptual framework; it does not establish the end of globalization or endorse political positions. Public communications are context, not a substitute for participant observation, academic rigor or independent verification. Preserve the existing December protocol and original evidence.
+
 ## Financial infrastructure and platform authority
 
 Semiconductor suppliers, cloud providers, AI laboratories, digital platforms, banks, insurers and market infrastructure institutions perform different functions within interconnected economic systems. NVIDIA, Microsoft, Alphabet, Meta, Amazon, Uber and DTCC are illustrative institutional comparators, not evidence of a single coordinated system.
