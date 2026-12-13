@@ -25,9 +25,15 @@ The present performer inherits a foundation constructed through experiences exte
 
 The synthesis distinguishes technological capability from legitimate authority, computational representation from consciousness, and optimization from civilizational advancement. It connects algorithmic management, cultural intelligence, political economy, autonomous mobility, resilience and institutional assurance to the preservation of human agency and future generations' freedom.
 
-The existing Kiongozi and Landry Signé research records provide complementary context; no faculty endorsement or new empirical finding is implied. The full author approved essay remains a separate publication text; this entry is its institutional integration summary, not a substitute for the full text. Bibliographic verification and independent academic review remain distinct from author approval.
+The existing Kiongozi and Landry Signé research records provide complementary context; no faculty endorsement or new empirical finding is implied. The [complete author approved essay](ONE_STAGE_BEFORE.md) is preserved as a standalone publication; this entry is its institutional integration summary. Bibliographic verification and independent academic review remain distinct from author approval.
 
 **We are not the final generation of civilization. We are the foundation of someone else's beginning.**
+
+### Publication context and related research
+
+[From Code to Consciousness](../Grand-Research-Institute-Research-Portfolio/source-papers/From_Code_to_Consciousness_GRI_Research_Working_Paper.md) · [Algorithmic management and institutional leadership](../Algorithmic-Management-Institutional-Leadership/Research-Monograph-Full-Text.md) · [Apple and China](../Global-Leadership/Apple-China-Institutional-Leadership/README.md) · [Kiongozi source audit](../Research-Governance/Institutional-Source-Registry/KIONGOZI_WORLD_BANK_AFRICA_EMPIRICAL_PROTOCOL.md) · [Landry Signé scholarship crosswalk](../Research-Governance/Institutional-Source-Registry/LANDRY_SIGNE_PUBLIC_RESEARCH.md)
+
+The essay retains its eight selected references and original author biography. Its source attributions are preserved as approved; original Stewart interview and book page verification and independent scholarly review remain outstanding. The essay is a conceptual synthesis, not an empirical validation or a claim of university endorsement.
 
 ## Research navigation
 
