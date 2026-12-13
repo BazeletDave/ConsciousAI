@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 13, 2026 | Frontier AI governance and demonstrable human control
+
+[Primary source comparison](2026-12-13-frontier-governance-human-control.md) integrates Anthropic and OpenAI governance proposals into existing AI Paradox and independent assurance research. Distinguishes proposed rules, reported voluntary actions and independently verified implementation. No new research program or ledger promotion; independent review pending.
+
 ## December 12, 2026 | Autonomous mobility and institutional authority
 
 [Autonomous mobility, ecosystem integration and institutional authority](2026-12-12-autonomous-mobility-institutional-authority.md) applies the existing October research questions and hypotheses to South Florida mobility observations and the remaining December fieldwork. Participant observations and reported developments remain distinct from verified causal findings. No new research program or independent empirical validation is claimed.
