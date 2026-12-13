@@ -24,8 +24,6 @@ Inspired by Al Stewart's 1976 composition, *One Stage Before* brings together *F
 
 **[Read the complete publication](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md)** · [2026 Global Research Synthesis](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md)
 
-The author approved essay includes twelve civilizational principles and eight selected references. It is a conceptual synthesis, not a new research initiative or an independently validated empirical study. A conclusion of significance, not a conclusion to discovery.
-
 ## Research infrastructure
 
 [![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
