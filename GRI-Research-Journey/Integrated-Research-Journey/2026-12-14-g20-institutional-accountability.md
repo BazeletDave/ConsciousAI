@@ -33,6 +33,24 @@ The [OECD Recommendation on Artificial Intelligence](https://legalinstruments.oe
 
 Distinguish summit statements, negotiations, signed commitments, implementation and measured outcomes. No specific G20 agreement or aircraft attribution is asserted here. Field photographs and circulated media require separate provenance and verification before archival admission.
 
+## Declared governance versus demonstrated governance
+
+Proposed analytical protocol for founder review. A declaration establishes a stated intention, not evidence of implementation or effectiveness.
+
+| Evidence stage | Admission criterion |
+| --- | --- |
+| Declaration | Attributable, dated statement with identifiable issuer and scope |
+| Formal commitment | Authenticated policy, agreement or rule with documented status |
+| Implementation | Observable procedures, resources, controls and accountable owners |
+| Outcomes | Measured results with denominators, observation windows and limitations |
+| Independent assurance | External examination of evidence, methods and stated conclusions |
+
+Apply these stages separately to public institutions, technology corporations, algorithmic management platforms and GRI. Do not infer progression between stages. Record contradictory evidence, missing data, jurisdictional differences and alternative explanations. No composite ranking or causal claim is authorized by this protocol.
+
+For computational sovereignty, distinguish announced infrastructure investment from commissioned capacity and measured access. For algorithmic management, distinguish stated worker protections from observed access to contestability and documented remedies. For GRI, distinguish internal approval from independent review and reproducibility.
+
+Maintain a record of source, date, jurisdiction, responsible institution, evidence stage, observable indicator, limitations and review status. Confidential engagement is excluded from the public record; circulation does not establish endorsement or policy influence.
+
 ## Reflexive application
 
 GRI applies the same standards to its own AI assisted research and management: human strategic authority, methodological transparency, traceable evidence, correction and independent review.
