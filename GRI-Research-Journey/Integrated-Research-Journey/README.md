@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 14, 2026 | G20 institutional accountability and human agency
+
+[Institutional accountability proposition](2026-12-14-g20-institutional-accountability.md) connects existing G20, frontier governance and algorithmic management research with One Stage Before. Founder endorsed conceptual extension; proposed indicators and independent assurance pending. No new research program or ledger promotion.
+
 ## December 13, 2026 | Frontier AI governance and demonstrable human control
 
 [Primary source comparison](2026-12-13-frontier-governance-human-control.md) integrates Anthropic and OpenAI governance proposals into existing AI Paradox and independent assurance research. Distinguishes proposed rules, reported voluntary actions and independently verified implementation. No new research program or ledger promotion; independent review pending.
