@@ -55,6 +55,23 @@ Maintain a record of source, date, jurisdiction, responsible institution, eviden
 
 GRI applies the same standards to its own AI assisted research and management: human strategic authority, methodological transparency, traceable evidence, correction and independent review.
 
+## December 15 extension | Interpretability and delegated authority
+
+The author approved cultivated intelligence section in [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md) connects the technical problem of incomplete mechanistic understanding to institutional accountability. See Dario Amodei, [The Urgency of Interpretability](https://www.darioamodei.com/post/the-urgency-of-interpretability) (2025). The analogy is illustrative, not evidence of consciousness or proof of a governance outcome.
+
+Proposed operational extension for review:
+
+| Dimension | Evidence required |
+| --- | --- |
+| Computational capability | Task-specific evaluations, failure rates and documented operating boundaries |
+| Scientific understanding | Available interpretability evidence, uncertainty and known limitations |
+| Institutional authority | Documented decision rights, accountable human owners and enforceable limits |
+| Corrective capacity | Tested intervention, appeal, suspension and remediation mechanisms |
+
+Institutional authority must not advance beyond demonstrable accountability. Complete mechanistic understanding is not asserted as a prerequisite for every deployment; the adequacy of safeguards must be evaluated in relation to the consequences and reversibility of decisions. Performance alone does not establish legitimate authority.
+
+Apply the same evidence requirements to GRI's own AI assisted workflows. No new research program, empirical finding or independent assurance is claimed. Operational indicators remain proposals for review.
+
 ## Assurance gate
 
 Reviewers should assess conceptual consistency, source accuracy, indicator validity, competing explanations and scope compliance. Founder endorsement is not independent assurance. No university endorsement, ledger promotion, dashboard deployment or independently validated outcome is claimed.
