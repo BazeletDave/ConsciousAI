@@ -108,6 +108,24 @@ The computational laboratory increasingly produces instruments capable of partic
 
 The instrument is beginning to influence the performance.
 
+### The paradox of cultivated intelligence
+
+Dario Amodei's analogy of growing a plant rather than building a bridge illustrates a fundamental distinction in the development of artificial intelligence. Researchers design architectures and training processes, but the internal mechanisms and capabilities acquired through learning are not individually specified or comprehensively understood. His essay *The Urgency of Interpretability* (2025) establishes the technical context for this concern.
+
+Humanity is cultivating systems whose capabilities increasingly challenge our understanding of their internal mechanisms. Yet we are simultaneously integrating those systems into the economic, educational, political and institutional structures upon which future generations will depend.
+
+We determine the conditions under which artificial intelligence develops, but we cannot comprehensively explain everything that emerges from those conditions.
+
+This distinction carries profound implications for global leadership. The ability to create intelligence does not automatically confer the wisdom to govern it.
+
+The danger is not simply that artificial intelligence may become more capable than its creators. It is that institutions may grant it authority faster than researchers develop the means to understand, evaluate and independently verify its behavior.
+
+Civilization must therefore distinguish between technological advancement and institutional readiness.
+
+**The responsibility of global leadership is not merely to cultivate intelligence, but to ensure that human accountability grows alongside it.**
+
+We are, once again, one stage before.
+
 ### The emergence of intelligent infrastructure
 
 Artificial intelligence is frequently discussed as though it were another commercial product entering the marketplace.
@@ -657,6 +675,8 @@ The ultimate responsibility of consciousness is to care about a future in which 
 ---
 
 ### Selected references
+
+Amodei, D. (2025, April). *The urgency of interpretability*. https://www.darioamodei.com/post/the-urgency-of-interpretability
 
 Grasso, A., & Perasi, L. (2026). *Al Stewart: Year of the Cat: The inside story of a 1976 masterpiece*. L.I.L.Y. Publishing. ISBN 9791281758353.
 
