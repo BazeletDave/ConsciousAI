@@ -80,6 +80,32 @@ For existing algorithmic management research, assess documented decision criteri
 
 Uncertainty about the instrument does not diminish responsibility for the performance. Independent evaluation may support bounded claims about behavior without establishing complete mechanistic understanding. Record the scope, version, test conditions, residual uncertainty and reviewer independence for each assurance claim.
 
+## Institutional succession test | December 15, 2026
+
+Founder authorized conceptual extension of the existing framework, not independent validation.
+
+| Criterion | Evidence required |
+| --- | --- |
+| Authorization | Identifiable legitimate decision maker and documented mandate |
+| Duration | Review dates, expiration conditions or documented renewal procedure |
+| Succession | Documented transfer of decision rights and operational access |
+| Contestability | Accessible challenge procedure and evidence of corrective outcomes |
+| Revocability | Authorized, tested suspension or withdrawal mechanisms |
+| Assurance | Independent examination of the preceding evidence |
+
+Distinguish technical failure (deviation from intended behavior) from institutional failure (continued intended behavior under a mandate that is no longer legitimate). The latter does not require consciousness or malfunction. Preserve knowledge without making inherited authority irrevocable. Apply the criteria to GRI itself; no claim of tested succession or termination controls is made. Record unknowns, scope, responsible institution, source and review status; do not aggregate into a score.
+
+### Miami evidence baseline
+
+Sources retrieved December 15, 2026:
+
+- [Roll Call / Factbase opening remarks transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-plenary-session-g20-summit-miami-december-14-2026/): Trump raised alternative approaches to superintelligence safeguards with China. The page contains inconsistent date metadata; retain this limitation.
+- [Associated Press, December 14](https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit?app=): reports national positions and the UK ambition for a future AI pact; not evidence of an adopted agreement.
+- [Reuters, December 15](https://www.reuters.com/sustainability/leaders-discuss-ai-threats-g20-2026-12-15/): reports AI risk discussions and international cooperation challenges.
+- [University of Toronto G20 Research Group summit archive](https://www.g20.utoronto.ca/summits/2026miami.html): official documents were not yet listed at retrieval.
+
+The final authenticated declaration, complete dedicated AI session and private corporate discussions remain evidence gaps. The proposed succession test is GRI analysis, not a summit commitment. Compare subsequent Manchester preparations and implementation within the existing research scope.
+
 ## Assurance gate
 
 Reviewers should assess conceptual consistency, source accuracy, indicator validity, competing explanations and scope compliance. Founder endorsement is not independent assurance. No university endorsement, ledger promotion, dashboard deployment or independently validated outcome is claimed.
