@@ -97,7 +97,7 @@ Distinguish technical failure (deviation from intended behavior) from institutio
 
 ### Miami evidence baseline
 
-Sources retrieved December 15, 2026:
+Previously recorded source leads dated December 15, 2026; retrieval and attributed claims require fresh verification before evidentiary use:
 
 - [Roll Call / Factbase opening remarks transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-plenary-session-g20-summit-miami-december-14-2026/): Trump raised alternative approaches to superintelligence safeguards with China. The page contains inconsistent date metadata; retain this limitation.
 - [Associated Press, December 14](https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit?app=): reports national positions and the UK ambition for a future AI pact; not evidence of an adopted agreement.
@@ -105,6 +105,23 @@ Sources retrieved December 15, 2026:
 - [University of Toronto G20 Research Group summit archive](https://www.g20.utoronto.ca/summits/2026miami.html): official documents were not yet listed at retrieval.
 
 The final authenticated declaration, complete dedicated AI session and private corporate discussions remain evidence gaps. The proposed succession test is GRI analysis, not a summit commitment. Compare subsequent Manchester preparations and implementation within the existing research scope.
+
+## December 15 | Reflexive operational evidence and scope closure
+
+Founder directed consolidation within the existing research journey. No infrastructure redesign, new project, new monitoring, succession appointment or operational mandate change is authorized.
+
+Read only connector observations on December 15: GitHub returned admin permission for the repository owner; Render returned five services, all marked not suspended, three configured for automatic deployment from ConsciousAI main; the accessible Vercel team returned one confirmed owner and zero projects in both team and unscoped project queries; ChatGPT task inventory returned five active GRI scheduled tasks. These are first party configuration observations, not uptime tests, proof of autonomous learning, or independent assurance. Vercel coverage remains incomplete. Private identifiers and credentials are excluded.
+
+| Criterion | Evidence disposition |
+| --- | --- |
+| Authorization | Current repository administrative permission observed; future legitimate authority unverified |
+| Duration | Five active scheduled tasks observed; mandate expiry and renewal not established |
+| Succession | Transfer of administrative and institutional authority unverified |
+| Contestability | Existing synthetic evidence; live corrective outcomes untested |
+| Revocability | Suspension status observable; actual authorized termination not tested |
+| Assurance | Internal connector inspection only; independent review pending |
+
+Existing [Tiger Legacy synthetic evidence](../Research-Governance/Tiger-Legacy/version_one/README.md) documents 28 lab and 217 dashboard tests as passed in a prior CI run; these were not rerun for this review. The [eight dimension synthesis](2026-12-06-ai-paradox-eight-dimension-synthesis.md) already addresses intellectual continuity and legitimacy. The present observations are a bounded illustration of the distinction between continued intended execution and enduring legitimate authority, not a finding that any external company has equivalent controls or deficiencies. No changes to services, credentials, tasks or permissions were made. Preserve the established algorithmic management, global leadership, political economy and independent assurance research direction.
 
 ## Assurance gate
 
