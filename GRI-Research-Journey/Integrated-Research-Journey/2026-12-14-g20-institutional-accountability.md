@@ -72,6 +72,14 @@ Institutional authority must not advance beyond demonstrable accountability. Com
 
 Apply the same evidence requirements to GRI's own AI assisted workflows. No new research program, empirical finding or independent assurance is claimed. Operational indicators remain proposals for review.
 
+## Allocation of responsibility under incomplete interpretability
+
+Proposed assurance extension, December 15, 2026. Distinguish developer disclosures of capabilities and limitations, deploying institution responsibility for authorized use and remedies, and independent evaluation of evidence. These are analytical responsibilities, not a determination of legal liability.
+
+For existing algorithmic management research, assess documented decision criteria, observed outcomes, effective contestability and correction separately. Do not infer that a platform uses a frontier model, or that incomplete model interpretability caused a particular outcome, without supporting evidence. For GRI workflows, retain human approval, provenance and correction records; internal checks do not constitute independent assurance.
+
+Uncertainty about the instrument does not diminish responsibility for the performance. Independent evaluation may support bounded claims about behavior without establishing complete mechanistic understanding. Record the scope, version, test conditions, residual uncertainty and reviewer independence for each assurance claim.
+
 ## Assurance gate
 
 Reviewers should assess conceptual consistency, source accuracy, indicator validity, competing explanations and scope compliance. Founder endorsement is not independent assurance. No university endorsement, ledger promotion, dashboard deployment or independently validated outcome is claimed.
