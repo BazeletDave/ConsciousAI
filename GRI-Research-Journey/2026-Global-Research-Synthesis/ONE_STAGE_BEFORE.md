@@ -562,6 +562,22 @@ The greatest responsibility of an intelligent civilization is not to predict the
 
 It is to preserve the possibility that the next performer will create something we could never have imagined.
 
+### The freedom to interrupt the performance
+
+The right of future generations to disagree with their predecessors must extend to the intelligent systems they inherit.
+
+We are no longer simply leaving future generations the sheet music. We may be leaving them an instrument that continues composing.
+
+An intelligent system does not need consciousness or independent intentions to constrain human choices. It may simply execute its original objectives within an increasingly different world.
+
+Four complementary principles follow from this distinction: continuity preserves institutional knowledge; adaptability responds to changing circumstances; legitimacy requires the renewal of authority; and revocability preserves the effective human capacity to withdraw that authority.
+
+Without effective revocability, institutional continuity risks becoming institutional entrenchment. This proposition applies to international arrangements, corporate governance, algorithmic management and the computational research infrastructure of Grand Research Institute itself.
+
+Perhaps the ultimate measure of responsible innovation is not the permanence of what we create, but the freedom we preserve for those who inherit it.
+
+**We must never compose a future so perfectly that those who inherit it are no longer permitted to change the music.**
+
 ### The purpose of Grand Research Institute
 
 The intellectual journey through *From Code to Consciousness*, the AI Paradox, Thunderbird and the existing research undertaken through Grand Research Institute converges around a fundamental question.
