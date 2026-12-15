@@ -332,6 +332,22 @@ Civilization can benefit from shared technological capabilities without surrende
 
 Global intelligence must not become intellectual uniformity.
 
+### The succession of authority
+
+The author's photographic reflections spanning 1992 and the December 2026 G20 period in South Florida provide a personal context for considering the passage of institutional time. Relationships, cultural encounters and the infrastructure of international exchange acquire new significance as generations of leadership change.
+
+The question of what happens after a political leader leaves office is equally relevant to the founder of an institution and the architect of an intelligent system. Personal relationships can facilitate cooperation, but their continuity cannot be assumed. International trade, semiconductor supply chains and artificial intelligence infrastructure may operate across time horizons far exceeding an individual tenure.
+
+The same question applies reflexively to Grand Research Institute. If its computational research infrastructure continues operating after its founder's death, who possesses legitimate authority to reconsider its mandate, correct its objectives or terminate its operation?
+
+Continued execution does not necessarily imply continued learning. Nor does technical compliance establish enduring legitimacy. A system may perform precisely as intended while the circumstances that originally justified its mandate change.
+
+Authority expires. Its consequences do not necessarily expire with it.
+
+The responsibility of leadership is therefore not merely to establish safeguards for the present, but to preserve the legitimate authority of future generations to reconsider the systems they inherit.
+
+The photographic material is contextual evidence, not proof of diplomatic relationships, policy outcomes or the identity of vehicle occupants. The succession question is a conceptual extension of existing research, not an independently validated finding.
+
 ### The invisible inheritance
 
 The people who occupied Al Stewart's metaphorical stage before him were not necessarily remembered.
