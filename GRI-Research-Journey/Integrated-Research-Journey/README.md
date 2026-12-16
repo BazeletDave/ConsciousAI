@@ -1284,3 +1284,8 @@ Validation gate: obtain authorized, deidentified service-level evidence, matched
 ## November 29, 2026 | Institutional authority and contractor autonomy milestone
 
 The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Research/2026-11-29-quest-geographic-infrastructure-risk.md#november-29-milestone--contractual-authority-algorithmic-discretion-and-capital-exposure) now integrates Florida statutory classification, public platform terms, contractual change risk, conditional incentives, vehicle capital exposure and corridor resilience with the July 2025 labor governance paper. Formal independence and substantive commercial autonomy are distinct research constructs. No finding of illegality, measured population effect or independent assurance; outstanding evidence gates remain explicit. No new project.
+
+
+### December 16, 2026 | Human capital and institutional authority
+
+[Human capital investment, institutional authority and technological transition](2026-12-16-human-capital-institutional-authority.md) extends existing historical leadership and Algorithmic Mobility Paradox research with comparative education benefit incidence, decision rights and occupational transition hypotheses H13–H17. Working protocol; independent assurance pending.
