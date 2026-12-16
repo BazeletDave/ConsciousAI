@@ -69,3 +69,23 @@ Cross institutional outcomes (productivity, financial returns, service quality) 
 
 ### Assurance boundary
 Public announcements and secondary reporting reconciled at claim level; original Seidman model, exact contract versions, current immigration legal status, investor transaction history and independent empirical assurance remain open. No source hashes claimed. No causal link between visa policy, education changes and automation established. 
+
+
+## Platform governance and contractual participation | December 16, 2026
+
+Compare the platform as an institutional operating architecture: admission, identity, allocation, pricing, data, rule revision, dispute resolution, exit and portability. Do not equate employment, independent contracting, consumer contracts, banking, insurance or clinical duties. Historical founder testimony adds Larry Tenenbaum, WWI and Nick Iovino's reported Orlando interview and subsequent roofing leadership as archival leads; verify spelling, corporate identity, career chronology and independent testimony before attribution of outcomes. Do not publish private records.
+
+### Primary evidence retrieved
+- Uber FY2025 10-K https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm : gross bookings $193.454bn, revenue $52.017bn, operating income $5.565bn versus $2.799bn in 2024, adjusted EBITDA $8.730bn, trips 13.567bn. Distinguish GAAP and non-GAAP measures. Company describes proprietary matching, pricing and routing and AV competitive risk.
+- Uber 2026 proxy https://www.sec.gov/Archives/edgar/data/1543151/000130817926000303/uber014597-defr14a.htm : 9.7m monthly drivers/couriers, AV partnerships and executive incentive goals. Corporate stated hybrid strategy, not evidence of intent to eliminate all drivers.
+- Uber governance report https://s23.q4cdn.com/407969754/files/doc_downloads/2025/08/Uber-2025-Governance-Strategy-and-Engagement-Report.pdf : board oversight and AV goals in annual cash incentive program.
+- Dave disclosures https://dave.com/legal dated October 9 2026: fintech, not bank; Coastal Community Bank provides banking services. Membership and overdraft terms warrant product-specific analysis.
+- Ro terms https://ro.co/terms-of-use/ dated October 2 2026: platform coordinates access to affiliated clinicians; distinguishes clinical services, payment, amendment, termination and arbitration. Do not infer clinical decision automation or equivalence to insurance.
+
+### Comparative register and collection protocol
+Uber/Lyft/DoorDash: dispatch, earnings, deactivation, appeal, AV supply. Amazon: marketplace seller, employee and logistics agreements separately; AWS infrastructure as separate role. Meta: consumer/content/advertiser terms separately. Oscar: insurance risk and statutory appeals. Ro: clinician independence and continuity of care. Nubank: jurisdiction-specific licensed entities and financial obligations. Dave: fintech/bank division of responsibility. Starbucks/Tata: employment, supply chain and franchise/JV distinctions. Unretrieved terms are leads, not findings.
+
+For each document record entity, jurisdiction, participant role, effective date, retrieval date, official URL, prior version, clause identifier, amendment notice, assent mechanism, economic effect, data permissions, suspension, appeal, arbitration, portability and applicable statutory constraints. Hash only actual retained authorized bytes; do not bypass access controls. Compare changes only when both versions are available. Distinguish formal rights from observed enforcement. Link existing GRI terms monitoring and field ledgers rather than duplicate infrastructure.
+
+### Empirical and assurance extension
+Measure switching costs, notice interval, appeal resolution, net resources, concentration of decision rights and credential portability separately. Compare corporate financial performance with participant outcomes without interpreting aggregate ratios as individual take rates. Test whether AV incentives and deployment coincide with changing driver opportunities, controlling for demand, geography, seasonality and supply. Preserve complementarity and adverse findings. No causal inference from compensation metrics alone. Historical leadership outcomes require independent corroboration. Remaining full Seidman study, immigration enforceability, investor exits, contract version pairs, Nubank/Meta/Amazon/DoorDash/Lyft primary review and independent assurance remain open.
