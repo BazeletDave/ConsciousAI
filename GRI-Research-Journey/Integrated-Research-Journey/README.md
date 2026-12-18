@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 18, 2026 | Energy, compute, education and human development
+
+[Institutional value chain evidence crosswalk](2026-12-18-energy-compute-education-development.md) consolidates Brazil's enacted Redata conditions, US semiconductor export-control testimony, historical Universal Basic Compute remarks, ASU engineering education context and a reported State Department service disruption with existing capital, mobility, human capital, Kiongozi and assurance research. Distinguishes statutory commitments, historical proposals and reported events from realized outcomes. Connects energy, chips, AI adoption, education and development without creating a new research program, modifying hypotheses or promoting evidence to the ledger. Independent review pending.
+
 ## December 18, 2026 | Kodiak and IKEA autonomous freight
 
 [Autonomous freight and institutional authority](2026-12-18-kodiak-ikea-autonomous-freight.md) incorporates the December 14 corporate launch announcement and independent editorial reporting into the existing mobility, algorithmic management, labor economics and assurance research. Distinguishes announced recurring commercial operations, company-reported experience and safety controls from independently measured outcomes; proposes weather and operating-domain comparisons with explicit denominators. No new research program, ledger promotion or independent assurance. Review pending.
