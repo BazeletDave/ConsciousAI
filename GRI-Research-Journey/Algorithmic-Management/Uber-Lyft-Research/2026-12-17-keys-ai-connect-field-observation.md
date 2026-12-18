@@ -62,3 +62,22 @@ The evidence supports concurrent weather, roadway and aviation disruption in the
 Within Case Study 001, compare planned G20 access disruption with unplanned weather and incident disruption, without treating the two as equivalent or claiming effectiveness of AI routing. Prospective evaluation should record time-stamped official hazard and closure inputs, route alternatives and ETA revisions, driver decisions, actual travel time, empty mileage and revenue per elapsed hour where verified. Safety constraints must take precedence over matching and revenue optimization; no routing through flooded roads. Assess adaptive routing against a documented baseline rather than infer a counterfactual from this episode. No new research program, assurance promotion, changes to the prior reconciled financial figures, or production changes.
 
 Independent reviewers should recover original NWS warning products, FAA advisory 104, historical FDOT/Turnpike records, and any original timestamped field or media evidence before attributing the delay or promoting the evidence classification.
+
+
+## Supplementary visual intake and municipal corroboration
+
+December 17, 2026 | Same evidence ID, GRI-KAC-2026-12-17-01.
+
+The researcher supplied four additional image attachments: IMG_9224.jpeg, IMG_9223.jpeg, IMG_9222.jpeg and IMG_9221.jpeg. Earlier conversational assessment describes apparent roadway inundation, airport access congestion, surface runoff and vehicles traversing flooded intersections; one image reportedly carries an FLL December 17, 2026 label. These are contextual submissions, not authenticated original capture records. The attachments have not been independently inspected for metadata, capture location, timestamps, duplication with S8, or original publication rights in this supplement. No raw imagery, passenger identifiers or private attachment links are published. Do not count images as separate incidents or infer flood depths from them.
+
+### Additional source register
+
+Retrieved December 17, 2026:
+
+- S9. City of Fort Lauderdale, [Flash Flood Warning in Effect for Fort Lauderdale](https://www.fortlauderdale.gov/Residents/City-News/Flash-Flood-Warning-in-Effect-for-Fort-Lauderdale), December 17, updates at 12:30 and 13:50 EST. Primary municipal statement identifies rainfall exceeding local drainage capacity in parts of the city, roadway ponding on Broward Boulevard, operational pumps and additional drainage resources, and extension of the warning until 15:00 EST. This establishes reported infrastructure conditions and public safety guidance, not the vehicle's specific exposure.
+- S10. Calhoun, J., Allen, C., & Garcia, M. (2026, December 17). [Police urge drivers to use caution as downpours overwhelm several roads across Broward](https://wsvn.com/news/local/broward/broward-county-storm-flooding/). WSVN. Independent local reporting documents road inundation and congestion around FLL, as well as stranded vehicles on nearby expressways. It corroborates the regional operating conditions, not the precise duration of the researcher's delay.
+- S11. Vaughan, K. (2026, December 17, updated 15:58 EST). [Flooding at FLL airport impacts inbound flights, FAA says](https://www.wflx.com/2026/12/17/flooding-fll-airport-impacts-inbound-flights-faa-says/). WFLX. Secondary reporting of FAA inbound traffic restrictions linked to airport flooding. The article's illustrative runway photograph is explicitly dated April 14, 2023 and must not be treated as visual evidence of the December 17, 2026 event.
+
+### Measurement and decision constraint
+
+Retain the existing field closeout unchanged: receipts USD 280, fuel purchase USD 11, closing odometer 6074, researcher estimated delay exceeding 120 minutes. The additional evidence independently supports regional hazard exposure, not a quantified weather attributable loss, an observed AI routing failure, or the safety of a particular alternate road. Distinguish traffic availability from physical traversability. In existing Case Study 001 evaluation, record official hazard status, road closure verification and safe suspension decisions separately from estimated travel time and directional matching. A flooded route must not be recommended merely because an application lists it as open; uncertainty about traversability requires avoidance or safe suspension. No new project, new financial estimate, independent assurance claim, production change or expansion of the research mandate.
