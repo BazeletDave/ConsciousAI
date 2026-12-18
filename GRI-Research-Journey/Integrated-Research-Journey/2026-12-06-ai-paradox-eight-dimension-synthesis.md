@@ -269,3 +269,39 @@ The first sentence is preserved verbatim as a candidate opening discussion theme
 Platform terms, vendor policy, technical controls, corporate governance, statutory law and regulatory oversight have different sources of authority. Compare the existing [frontier governance and contractual dependency record](2026-12-13-frontier-governance-human-control.md) with the [Uber and Lyft longitudinal research](../Algorithmic-Management/Uber-Lyft-Research/README.md) on access, rule changes, exit options and contestability. This is a structural comparison, not a finding that contracts are laws, providers are unregulated, a named executive unilaterally determines every technical control, or that the different systems impose equivalent effects. Provider and government decisions may change the conditions of access; actual effects require dated evidence and appropriate legal review.
 
 **Operational status:** The [research systems register](../Research-Governance/ConsciousAI-Research-Systems/DEPLOYMENT_AND_RESEARCH_STATUS.md), existing [research intake](../Research-Governance/ConsciousAI-Research-Systems/CONTINUOUS_RESEARCH_INTAKE.md), and Tiger Legacy assurance boundaries govern this extension. Repository documentation preserves an inspectable source for future authorized retrieval; it is not evidence that a running dashboard has ingested this note, that succession or restoration has been tested, or that GRI will operate forever. The existing continuity milestones above remain open until demonstrated; independent assessment remains separate. No change to code, deployment, dashboard, permissions, credentials, frozen assurance baseline, research hypotheses, or confidential material. No new experiment, monitoring or expenditure authorized.
+
+
+## December 18, 2026 | Living ecosystem observation: deployment success versus operational availability
+
+**Disposition:** Founder authorized preservation as a bounded reflexive assurance observation within the existing eight dimensions. This is not a new project, new dimension, formal reliability study, causal finding, or claim of independent academic validation.
+
+### Dated incident record
+
+All times Eastern (EST), December 18, 2026. Evidence consists of contemporaneous Render deployment records, application logs and resource telemetry inspected through the authorized connector; a separate external browser attempt; and founder supplied mobile screen observations. Private screenshots and raw account telemetry are not reproduced in this public record.
+
+| Time | Observed evidence | Evidentiary qualification |
+| --- | --- | --- |
+| 09:48 | Render marked deployment of [main revision d6569a2](https://github.com/BazeletDave/ConsciousAI/commit/d6569a2cd1ca6ac2f2844bd329cc4a755749f923) live; internal HEAD and GET requests returned HTTP 200. | Establishes startup and internal response at that time, not continuous external usability. |
+| 10:00 | Last available CPU and memory samples for the prior instance before remediation. | Telemetry gap is not proof of continuous downtime, a crash, or its cause. |
+| 13:34–13:37 | Founder observed repeated blank mobile browser pages; a separate browser navigation returned HTTP 503. | External user experience contradicted deployment status; exact incident onset and duration are unknown. |
+| 13:37–13:38 | Authorized manual redeployment of the same source revision; Render reported live at 13:38:31 and logged internal HTTP 200. | Recovery intervention changed running instance, not repository source or hosting plan. |
+| 13:39 | Founder supplied a screenshot showing the dashboard rendered and confirmed restoration. | Independent-of-provider user observation corroborates recovery for that session, not all functionality or sustained availability. |
+
+The service was on Render's Free plan and was not marked suspended. The available app logs and service events between the last morning log and remediation contained no recorded failure or wakeup event. Render's [Free service documentation](https://render.com/docs/free#spinning-down-on-idle) describes idle spin-down and automatic startup on subsequent requests; the observed telemetry is consistent with dormancy, but the failure to restore access ordinarily remains unexplained. [Render health-check documentation](https://render.com/docs/health-checks) distinguishes transport readiness from HTTP application checks. This service had no configured HTTP health-check path. Neither telemetry nor successful redeployment identifies a definitive root cause. No evidence establishes an AI-generated defect, malicious action, compromise, data loss, memory exhaustion, or provider-wide outage. A fresh instance's startup logs reported 372 indexed documents and 7,670 passages; these are application-reported counts, not an independent record integrity audit.
+
+### Existing AI Paradox and institutional assurance
+
+The observed assurance gap is between provider-reported deployment success, external usability, detection, authorized corrective action and subsequent user confirmation. It is an infrastructure reliability observation in an AI-assisted institutional ecosystem, not proof that AI caused the outage. Operational dependency creates a need for external evidence of actual capability, meaningful human intervention and reviewable recovery, even where automated indicators report success.
+
+> We must distinguish successful performance against familiar tests from independently established reliability.
+
+This previously preserved January 2027 discussion proposition is retained verbatim. The incident illustrates the distinction at the deployment and user experience layer; it does not constitute a model generalization experiment or faculty endorsement.
+
+| Existing lens | Bounded assurance implication |
+| --- | --- |
+| Knowledge and capability | Distinguish reported readiness, observed public usability, functional correctness and independent reproduction. |
+| Time and institutions | Track detection, intervention and actual service restoration separately; incomplete telemetry limits duration estimates. |
+| Sovereignty and legitimacy | Preserve authorized recovery options and identifiable accountability; human confirmation does not replace independent external technical review. |
+| Economics and education | Consider the cost and limitations of hosting dependencies when interpreting assurance claims; treat the observation as a candidate teaching example, not a validated causal generalization. |
+
+**Review status:** User-confirmed restoration; precise root cause unresolved; independent technical review pending. Future review may consider representative external checks, documented recovery criteria and alternatives to provider-only readiness reporting through the existing [research systems register](../Research-Governance/ConsciousAI-Research-Systems/DEPLOYMENT_AND_RESEARCH_STATUS.md). These are candidate improvements only. No new monitoring, expense, experiment, deployment, configuration, code change, or alteration of frozen assurance artifacts is authorized by this documentation. No merge or redeploy is necessary to preserve the proposed incident record on its review branch.
