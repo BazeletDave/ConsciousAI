@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 18, 2026 | Kodiak and IKEA autonomous freight
+
+[Autonomous freight and institutional authority](2026-12-18-kodiak-ikea-autonomous-freight.md) incorporates the December 14 corporate launch announcement and independent editorial reporting into the existing mobility, algorithmic management, labor economics and assurance research. Distinguishes announced recurring commercial operations, company-reported experience and safety controls from independently measured outcomes; proposes weather and operating-domain comparisons with explicit denominators. No new research program, ledger promotion or independent assurance. Review pending.
+
 ## December 14, 2026 | G20 institutional accountability and human agency
 
 [Institutional accountability proposition](2026-12-14-g20-institutional-accountability.md) connects existing G20, frontier governance and algorithmic management research with One Stage Before. Founder endorsed conceptual extension; proposed indicators and independent assurance pending. No new research program or ledger promotion.
