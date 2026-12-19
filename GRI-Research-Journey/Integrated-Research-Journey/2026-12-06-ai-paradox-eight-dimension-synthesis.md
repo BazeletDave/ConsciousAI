@@ -305,3 +305,18 @@ This previously preserved January 2027 discussion proposition is retained verbat
 | Economics and education | Consider the cost and limitations of hosting dependencies when interpreting assurance claims; treat the observation as a candidate teaching example, not a validated causal generalization. |
 
 **Review status:** User-confirmed restoration; precise root cause unresolved; independent technical review pending. Future review may consider representative external checks, documented recovery criteria and alternatives to provider-only readiness reporting through the existing [research systems register](../Research-Governance/ConsciousAI-Research-Systems/DEPLOYMENT_AND_RESEARCH_STATUS.md). These are candidate improvements only. No new monitoring, expense, experiment, deployment, configuration, code change, or alteration of frozen assurance artifacts is authorized by this documentation. No merge or redeploy is necessary to preserve the proposed incident record on its review branch.
+
+
+### December 18, 2026 | Operational closeout
+
+**Disposition: operational recovery confirmed at the sampled readiness layer; incident notes closed for this episode. Independent assurance and account specific causal attribution remain open.**
+
+* [Render's dated incident record](https://status.render.com/incidents/lylmjyylqr15) reports investigation at 17:31 UTC (12:31 EST), identification and fix implementation at 21:15 UTC (16:15 EST), and resolution at 21:48 UTC (16:48 EST). The elapsed provider reporting window was 4 hours 17 minutes, not measured GRI downtime. All five named free tier regions (Oregon, Frankfurt, Ohio, Singapore and Virginia) were affected. [Render's status page](https://status.render.com/) subsequently showed all systems operational.
+* Founder David Grand reported that service had returned to normal and that this restoration pattern had recurred. The number, duration and causes of separate recurrences are not independently established.
+* A separate external browser navigation on December 18 to the repository documented [GRI health endpoint](https://gri-global-intelligence.onrender.com/health) rendered JSON with `status: ok`, six required datasets, zero missing and zero invalid. The endpoint itself limits readiness to local presence and JSON parsing; this does not establish source freshness, complete dashboard functionality, continuous availability, data integrity, or independent research validation. The public search retrieval could not access the endpoint; that retrieval limitation is distinct from the subsequent browser observation.
+* No code, production configuration, restart, redeployment or new monitoring was initiated during this closeout. Earlier deployment activity remains documented above and in the related records; no fresh private deployment history inspection was performed at this closeout, so restoration without **any** intervening deployment cannot be asserted.
+
+The provider reported recovery, founder observation and external readiness sample support operational closure, not definitive GRI specific root cause or permanent reliability. No evidence establishes AI causation, a cyberattack, absence of compromise, loss magnitude, or the duration of the GRI outage. Reopen the incident record if external failures recur; retain prior incidents and independent review requirements. The version controlled documentation remains on its review branch to avoid automatically deploying main. No independent assurance promotion, frozen baseline change, new research project or expenditure.
+
+> We must distinguish successful performance against familiar tests from independently established reliability.
+
