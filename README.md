@@ -10,6 +10,8 @@ Grand Research Institute (GRI) investigates how artificial intelligence, algorit
 
 GRI operates as an independent, research focused institute. Its stated mission prioritizes scholarly inquiry, evidence integrity, public interest governance analysis and responsible technological development over routine commercial revenue generation. GRI draws on graduate level study and interdisciplinary scholarship, including learning undertaken at Thunderbird School of Global Management, Arizona State University. **GRI is independent: its research is not sponsored, reviewed or endorsed by Thunderbird, ASU, government agencies or other institutions unless explicitly documented.** Academic integrity, source attribution, licensing and independent verification govern the publication of this work.
 
+**Public research conversations:** [Watch and subscribe to the Grand Research Institute YouTube channel](https://www.youtube.com/@grandresearchinstitute).
+
 ## Featured Publication | December 2026
 
 ### [ONE STAGE BEFORE](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md)
@@ -103,6 +105,8 @@ The game project is active and available through ASU Handshake. The game will co
 Explore conversations on artificial intelligence, leadership, management, and governance.
 
 **[Watch Sunday Funday on YouTube](https://www.youtube.com/@grandresearchinstitute)**
+
+**Latest discussion | December 20, 2026:** [G20, AI, Cybersecurity and the Future of Global Leadership](https://www.youtube.com/watch?v=zlBPZjO3yEw). This public engagement video complements the research archive and is not independently verified research evidence.
 
 ## Research collections
 
