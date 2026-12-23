@@ -51,3 +51,33 @@ The existing One Stage Before manuscript remains unchanged. Its floorboards meta
 - [Continuous research intake](../Research-Governance/ConsciousAI-Research-Systems/CONTINUOUS_RESEARCH_INTAKE.md)
 
 This entry is a public-safe consolidation candidate, not an exhaustive archive of raw evidence, independently assured finding or institutional endorsement.
+
+
+## December 23, 2026 | Retrospective participant testimony: AI risk, employment and public legitimacy
+
+This is a post-summit contextual addition to the existing closed field-observation window, not a new contemporaneous GRI observation. It is classified as attributed public testimony and official institutional context, not independently assured evidence of a private conversation or an empirical risk estimate.
+
+| Source and date | Evidence admitted | Limits |
+| --- | --- | --- |
+| White House official photo gallery, December 14, 2026 | Documents a G20 leaders and spouses dinner at Mar-a-Lago in Palm Beach on December 14. | Event corroboration only; does not establish the content of private conversations or the identity of DeSantis's reported interlocutor. |
+| POLITICO interview with Florida Governor Ron DeSantis, December 22, 2026 | Search-accessible original interview excerpts and subsequent reporting attribute to DeSantis a recollection of discussing AI's risks with an unnamed technology executive during the summit dinner. He used a meal analogy to communicate the seriousness of uncertain catastrophic risk and questioned public acceptance of projected employment losses. | First-person recollection reported by a journalist, not a recording or transcript of the dinner. The full POLITICO article could not be opened during this check. HuffPost's supplied link likewise could not be opened; its syndicated version is corroborative of the reporting chain, not an independent witness. No inference about the unnamed executive, other attendees' positions or the governor's private motives. |
+| Florida Executive Office of the Governor, December 4, 2025 | Official announcement of a proposed citizen AI rights framework and data-center protections, including privacy, consumer notice, human involvement in insurance decisions, utility-cost allocation and local authority. | Establishes the announced proposal, not enactment, present legal status, policy effects or independent assessment. |
+| White House, Doral Declaration, December 15, 2026 | Official declaration connects technological innovation with productivity and opportunity, secure and reliable deployment, human-centered innovation and sector-specific risk approaches. The text uses the presidency's SI terminology and notes that some countries refer to it as AI. | Declaration is evidence of stated governance principles, not a binding universal rule, demonstrated implementation or evidence of agreement on all risk thresholds. |
+
+### Research interpretation
+
+The recalled dinner discussion illuminates a tension between technological optimism, uncertain severe risks, distribution of economic gains and public legitimacy. The meal analogy is a rhetorical illustration of risk tolerance, not a scientific risk model. The cited probability of human extinction is an attributed individual's forecast, not a calibrated estimate established by this record; employment-loss projections are similarly not measured displacement or a prediction validated here.
+
+The existing [institutional accountability protocol](2026-12-14-g20-institutional-accountability.md) separates declaration, formal commitment, implementation, outcomes and independent assurance. Apply it to both state-level proposals and summit-level statements. Jurisdictional responsibilities, enforceability, actual safeguards, implementation costs and observed outcomes require separate evidence, and tradeoffs cannot be resolved by comparing rhetoric alone.
+
+The relationship to [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md), [frontier governance and human control](2026-12-13-frontier-governance-human-control.md), [human agency and shared value validation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md), [algorithmic capital](2026-12-23-algorithmic-capital-global-management-and-humanity.md), and existing [platform visibility research](../Algorithmic-Management/Digital-Platform-Visibility/observational-study-001-organic-visibility.md) is conceptual: distinguish technical advances from independently established safety, durable human opportunities, distributional effects and legitimate authority. Evaluate realized labor outcomes, voluntary professional transitions, access to remedy, and contrary evidence of augmentation and improved welfare; do not infer individual AI-caused displacement from a career transition or establish broader effects from a single case. Participant privacy and existing consent boundaries remain unchanged.
+
+### Sources checked December 23, 2026
+
+- White House, [G20 Summit official photo gallery, December 14, 2026](https://www.whitehouse.gov/gallery/g20-summit-2026-december-14-2026/). Primary institutional event documentation.
+- POLITICO, [Inside DeSantis' Mar-a-Lago AI warnings over crab cocktail](https://www.politico.com/news/2026/12/22/inside-desantis-mar-a-lago-ai-warnings-over-crab-cocktail-01225708), December 22, 2026. Original interview identified via indexed excerpts; full text inaccessible during this review.
+- HuffPost, [syndicated reporting on Yahoo](https://nz.news.yahoo.com/maga-governor-slams-ai-during-192015197.html), December 23, 2026. Secondary account derived from the interview; not independent corroboration of the dinner conversation.
+- Florida Executive Office of the Governor, [AI citizen rights proposal](https://www.flgov.com/eog/news/press/2025/governor-ron-desantis-announces-proposal-citizen-bill-rights-artificial), December 4, 2025. Primary statement of proposed policy.
+- White House, [Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/), December 15, 2026. Primary official text, particularly the innovation section and terminology footnote.
+
+**Review gate:** Obtain the complete original interview if accessible, preserve the difference between recollection and contemporaneous recording, and verify any claimed legal status or implementation against appropriate official records before advancing evidence status. No change to frozen field logs, G20 observation dates, published manuscript, participant disclosure permissions or independent assurance status. No new empirical conclusion or research program.
