@@ -66,3 +66,45 @@ Otherwise, we are building a future in which **surveillance doesn’t feel like 
 ---
 
 **David Grand** is a global business leader and researcher exploring the intersection of AI, policy, and ethics. He is currently studying international business and AI policy at Thunderbird Global Management School.
+
+
+---
+
+## GRI Evidence Supplement | December 23, 2026
+
+**Scope:** Bounded continuation of the original Hertz policy analysis, the [December 10 AI Paradox academic synthesis](autonomous-mobility-research/Academic-Synthesis-2026-12-10.md), and the [December 22 integrated authority evidence review](GRI-Research-Journey/Integrated-Research-Journey/2026-12-22-cross-sector-automation-authority-evidence.md). Not a new project or independent assurance milestone. The original essay is retained verbatim; this supplement does not independently substantiate every historical assertion in that essay or equate prior rental inventory and theft reporting errors with modern computer vision inspection systems.
+
+### Evidence register
+
+Sources retrieved December 23, 2026 (US Eastern date).
+
+| Evidence | Source and observation | Boundary |
+| --- | --- | --- |
+| R1 | [Hertz and UVeye partnership announcement, April 16, 2025](https://newsroom.hertz.com/articles/article-details/hertz-and-uveye-partner-to-modernize-vehicle-maintenance-with-ai-technology/). Hertz announced deployment of automated camera and machine learning inspection at major US airports, covering vehicle body, glass, tires and undercarriage. | Primary corporate disclosure of intended deployment and claimed benefits, not independent evidence of coverage, accuracy, error rates or outcomes. Hertz identifies Dollar and Thrifty as brands within its group; this does not establish identical deployment across all brands. |
+| R2 | [Hertz Digital Vehicle Inspection](https://www.hertz.com/supporthub/article/what-is-dVI), [damage assessment responsibility](https://www.hertz.com/supporthub/article/damage-assessment), [damage cost assessment](https://www.hertz.com/supporthub/article/how-Is-damage-assessed), and [inspection FAQ](https://www.hertz.com/supporthub/topic/Accident-and-Damage). Hertz describes comparing exit and return scans at equipped locations, UVeye assessments and subsequent reports; costs may include estimated repair and other permitted contractual components. | Primary published customer guidance. It does not establish automatic charging at every location, effective human review of each decision, contractual liability in any individual case, or operational accuracy. |
+| R3 | [UVeye rental platform](https://uveye.com/rentals/). The vendor advertises automated damage billing and increased recovery of repair costs alongside fleet safety and faster returns. | Primary vendor marketing, documenting a commercial objective and advertised capability rather than demonstrated recovery, fairness, or a specific operator's actual billing configuration. |
+| R4 | [SIXT Car Gate](https://www.sixt.com/help-center/articles/car-gate/). The operator describes automated photography and condition comparisons at participating branches, with trained staff responsible for final damage assessment. | Primary operator statement of intended safeguards. Independent adherence, reviewer authority, accuracy and customer outcomes remain untested. No inference that SIXT uses UVeye. |
+| R5 | [Better Business Bureau Hertz complaint register, page 34](https://www.bbb.org/us/fl/estero/profile/car-rental/hertz-0653-11000079/complaints?page=34), complaint dated August 28, 2026. A complainant alleges a $445 charge following an AI scanner return and insufficient supporting documentation; the displayed complaint status is resolved. | First person allegation published by a consumer dispute organization, not a regulatory adjudication or validated transaction. The register is dynamic. Resolution status does not establish fault or the remedy. No inference about prevalence. |
+| R6 | Seven founder supplied broadcast photographs received December 23, 2026 (IMG_9387, IMG_9390, IMG_9391, IMG_9396, IMG_9399, IMG_9406, IMG_9407). Intake describes Hertz, Dollar, Thrifty and SIXT, an alleged $609.85 damage charge and reported BBB complaint statistics. | Secondary broadcast observation, not an authenticated invoice, source dataset, or independently verified count. The broadcast date, original segment and methodology have not been independently established. No quantitative complaint trend is adopted. Images and personal details are not redistributed. |
+| R7 | [NIST AI Risk Management Framework 1.0 (2023)](https://doi.org/10.6028/NIST.AI.100-1), particularly GOVERN and MEASURE. | Primary voluntary risk management guidance; not a legal mandate, certification of a rental operator, or evidence of compliance. |
+
+### Continuity with original policy recommendations
+
+The new technical mechanism is automated visual inspection linked to damage assessment and potential financial enforcement. The following distinctions are essential: detecting a physical feature, establishing that it is new, attributing it to the relevant rental interval, determining contractual responsibility, estimating a defensible amount, authorizing billing, and enabling effective contestation. Success at one stage does not validate the next. Faster inspection and greater recoveries may be legitimate operational benefits; whether they coexist with fair and reliable financial decisions is an empirical question.
+
+| Original recommendation | Candidate assurance evidence |
+| --- | --- |
+| Algorithmic transparency | Access to paired images, vehicle identity, time stamps, scan conditions and itemized charge rationale; distinguish manual and automated steps. |
+| Human oversight | Proportion of proposed charges reviewed before collection; reviewer authority, independence, overrides and reasons; documented escalation for ambiguous evidence. |
+| Consumer rights | Notice, access to evidence, meaningful dispute channel, time to response and refund, challenge outcomes and burden of contesting a charge. |
+| Vendor accountability | Named accountable operator, vendor and reviewer responsibilities; audit trails, version history and correction ownership. |
+| Data integrity | Vehicle and rental interval matching, paired scan completeness, independent labeled reference inspections, repeatability across lighting, dirt, water and camera conditions. |
+
+### Proposed independent assurance measures
+
+* Measure false positive and missed damage rates against independent adjudication with reported denominators and uncertainty. Distinguish flaw detection, new damage classification and justified financial liability; sample challenged and unchallenged transactions to avoid dispute selection bias.
+* Record charge incidence per completed comparable rental; independently supported charges per audited charge; reversed or corrected charges per adjudicated dispute; median time to resolution; and actual repair costs, fees, recovered amounts and administrative costs separately. Complaint totals alone do not establish error rates or causal change.
+* Compare equipped and nonequipped locations using comparable vehicles, durations, weather, fleet condition, contract terms and reporting practices. Do not attribute differences to AI without a defensible identification strategy.
+* Preserve authorized, minimized evidence and access controls. No new collection of customer identifiers or private rental records, no testing against live billing systems, and no finding of unlawful conduct or independently established reliability is made here.
+
+**GRI analytical connection:** Successful performance against familiar tests must be distinguished from independently established reliability. Even accurate visual detection is not sufficient assurance that a financial claim is properly attributed, authorized, proportionate and contestable. This is the same institutional authority question examined in the original Hertz policy analysis, the AI Paradox and algorithmic management research. Independent review remains pending.
