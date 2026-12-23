@@ -86,3 +86,45 @@ Record timestamp, account identity, metric definition, reporting window, source,
 Weekly checkpoints assess identity and discoverability, audience development, search amplification and readiness, with cumulative assessment January 5. Compare external platform allocation with internal AI facilitated management, retaining human strategic ownership and approval authority. Cross-sector analogies to medicine, defense, consumer marketing and research are conceptual, not empirical findings. No independent validation or causal efficiency claim is made.
 
 Related: [Integrated Research Journey](../../Integrated-Research-Journey/README.md), [publishing economics](../../Algorithmic-Management-Institutional-Leadership/2026-11-30-publishing-platform-economics-case.md), [mobility research](../Uber-Lyft-Research/README.md).
+
+
+## December 23, 2026 | Comparative creator visibility pilot
+
+**Scope:** Candidate comparison within Study 001 and its existing December 6 through January 5 observation. No new research program. Descriptive, nonexperimental, screenshot-supported baseline; no independent platform authentication, human-subjects determination, or causal finding. The candidate's name, handle, profile image and original screenshots are withheld from this public repository pending explicit permission. The candidate's reported audience geography is not independently verified. Do not pursue private analytics or interventions before voluntary participant consent and applicable research ethics review.
+
+### Evidence register
+
+All three screenshots were supplied by the founder on December 23 and visually rechecked during intake. The device clock alone does not establish AM/PM, time zone or exact capture timestamp. Originals remain access restricted, not committed to GitHub. SHA-256 fingerprints below identify the submitted image versions for authorized reviewers; they do not authenticate the platform or prove the measurements independently.
+
+| Evidence ID | Platform / observation unit | Screen clock | Visible data |
+| --- | --- | --- | --- |
+| DPV-20261223-A1 | Facebook / founder's December 10 event-related post | 4:22 | Displayed 70.4K views, 88 reactions, 39 comments, 23 shares |
+| DPV-20261223-A2 | Facebook / founder's second event-related post; publication date not visible | 4:22 | Displayed 17.6K views, 13 reactions, comment count not displayed, 1 share |
+| DPV-20261223-B1 | Instagram / candidate concert-content creator account | 4:24 | 818 followers, 919 following, 96 posts; visible concert video portfolio |
+
+Source fingerprints (submitted WebP bytes):
+- A1: `589308f63d3de1040f0ba314eee46e1b54ba1d937e63b13dbc19caa74baad49b`
+- A2: `b470e251d189003282201ee9d9eff1c87e619a74848c01204529bca9800b4678`
+- B1: `99c61ceb86bbea8f4816dbbe8662b8cade4712d819d8061d5a1c0ee71ab0fd2e`
+
+Derived values: the two displayed Facebook counts sum to approximately 88,000 views (rounded display counts, not exact nor unique viewers); 101 visible reactions, 24 shares and at least 39 visible comments across the two posts. The missing comment count is unknown, not zero. The candidate account's descriptive follower-to-following ratio is 818 / 919 = approximately 0.89. Account-level follower stock is not comparable to content-level views. No Instagram reel-level views, audience countries, follower growth history, traffic sources, campaign spending or retention are available. Founder reports audience connections extending to India; treat this as an unverified qualitative lead, not demonstrated geographic reach or evidence of cultural affinity.
+
+### Prospective schedule and normalization
+
+Proposed candidate pilot: December 23, 2026 through January 22, 2027, subject to consent and authorization; this is an additional comparison window within Study 001, not a replacement for the existing founder cohort ending January 5. Candidate checkpoints: December 30, January 6, January 13, January 20, January 22. First seven days: observe normal publishing behavior if consented; no directed optimization or paid promotion intervention. If consent is not secured, do not initiate further collection and retain only this limited intake description subject to ethics review. Later optimization, if authorized, must be predefined, separately logged and never described as randomized or causal unless actually designed and implemented as such.
+
+Continue the study's existing video-level data schema; add case ID, source type, reporting window, account-level following count, content category/format, video duration, nonfollower reach share, audience-country distribution (aggregate only, with suppression for small groups), content-attributed follows, promotion status, and missingness flags where available. Distinguish native analytics from participant reports and screenshots; never substitute an unknown with zero. Preserve reporting windows, timezone, platform metric labels and source versions. Collect only consenting creator-provided aggregate analytics using permitted access; no scraping, individual viewer details, private messages, ethnicity inference, passwords, or copyrighted concert media. Record recommendation eligibility or rights-related restrictions only when documented by the participant or platform, without presuming infringement.
+
+- Net follower change = current account followers minus previous observed account followers; relative growth = net change / previous followers (if positive). Candidate cumulative baseline denominator is 818.
+- Per-post views and growth velocity compared at matched ages after publication; record rounded counters and exclude unknown exposure intervals.
+- Engagement per unique reach and attributable follows per unique reach only when matched numerator, denominator and reporting window exist. If using views as denominator instead, label that distinct measure; do not mix the two.
+- International distribution measured only using documented aggregate audience-location data and stated denominator (followers versus reached accounts); do not infer nationality, ethnicity or cultural preferences from location.
+- Paid status remains unknown for these specific observations until campaign evidence is supplied. Record any spend, creator labor, reposting, format, posting frequency, event timing and account maturity as potential confounders.
+
+### Analytical propositions and governance
+
+Extend H1–H4 as exploratory questions: whether niche music versus public-affairs content differs in measured reach composition and follower conversion; whether documented external sharing and audience geography associate with subsequent discovery; whether visibility translates into retained followers, repeat engagement or separately measured outcomes. Selection effects, different account histories, events, platform ranking systems, formats, rights restrictions and observation windows prevent attribution of differences to an algorithm, content genre or culture alone. Two cases cannot support population inference. No claim of monetization, persuasion, deliberate amplification, organic-only distribution or AI effectiveness follows from these screenshots.
+
+The AI Paradox linkage is conceptual: platform-visible success and durable human or institutional value are distinct outcomes. This comparison tests the usefulness of observable metrics and the limits of managerial inference, not the internal operation or intent of either recommender. Retain the existing study's peer-reviewed methodological references and [institutional leadership analysis](../../Algorithmic-Management-Institutional-Leadership/Research-Monograph-Full-Text.md). No university endorsement, independent assurance or modification of frozen evidence, infrastructure or collectors is asserted.
+
+**Independent review gates:** Reconcile screenshots with authorized source exports, confirm metric definitions and denominators, confirm consent and public disclosure permissions, review provenance and missingness, and verify no duplicated observations before promotion to a validated dataset. Preserve future updates as dated observations; do not overwrite the baseline. No further data collection, public identification or participant-directed interventions are authorized by this record.
