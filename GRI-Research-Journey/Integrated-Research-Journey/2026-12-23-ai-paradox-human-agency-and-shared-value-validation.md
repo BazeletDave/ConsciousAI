@@ -194,3 +194,54 @@ Publication/institutional sources checked December 23, 2026; connected existing 
 The [December 16–23 empirical reconciliation packet](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23/README.md) applies this method retrospectively to eight defined field records. The completed-ride receipt decline narrows materially on reported trip-hour and receipt-component denominators; the comparison is not an earnings-cap test. Direct and Uber gross recorded-mile versus reported-hour comparisons point in different directions. Frozen inputs, code, results and reviewer checklist are published; independent assurance remains pending.
 
 - [Computational reproduction, prospective field replication and independent review](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23-replication-and-review/README.md) — Reproduction of existing field arithmetic and proposed prospective feasibility/independent assessment gates without promoting causal claims.
+
+
+## December 23, 2026 | Capability, authority and human agency across domains
+
+This dated evidence extension connects three supplied materials to the existing framework rather than opening a separate research program. The materials are leads for comparison, not a new validation dataset. Source checks were performed on December 23, 2026; publisher records establish bibliographic identity, not the truth of the books' arguments. No participant identifiers, private analytics, supplied screenshots or reconstructed conversations are reproduced.
+
+### Source-qualified observations and unresolved claims
+
+| Evidence lead | What is supported and at what level | What remains unestablished |
+|---|---|---|
+| Autonomous mobility and changing commercial roles | Business Insider [8] attributes to former Uber CEO Travis Kalanick statements on X about regular use of Tesla Cybercab in Austin and joining a purchase waitlist. Tesla's own FAQ [9] describes limited ride availability and commercial purchase inquiries. | The original social post was not independently authenticated here. An individual preference or waitlist statement does not establish completed ownership, consumer purchase terms, broad service availability, safety, affordability, profitability or net labor effects. |
+| Product safety and institutional authority | NHTSA [10] announced an Audit Query into Cybercab self-certification on September 4, 2026. This is a primary regulatory record of the inquiry opening. | The announcement is not a noncompliance finding or an independent safety verdict; its subsequent disposition is not verified here. Product design, regulatory conformity and operational safety are separate claims. |
+| AI inference, privacy and epistemic accountability | Robert Hart's reporting in The Verge [11] describes viral claims about GPT-6.3 Astra and surveillance-like inference, with mixed reproduction outcomes and uncertain provenance of some examples. OpenAI's model system card [12] documents company-described advances and risk evaluations, including challenges around permission boundaries. | Apparent reconstruction is not authenticated private information, an accurate transcript, evidence of consent or independent confirmation of a capability claim. The system card does not validate the reported viral examples. Neither output plausibility nor engagement counts establish accuracy or authorization. |
+| Human development, leadership and institutions | The supplied reading-list image identifies six titles whose bibliographic records are linked below. Their subject matter motivates questions spanning employment adaptation, AI development, geopolitical authority and meaningful achievement. | The image and catalog records do not independently establish that any person completed the books, nor do they substitute for close reading, page-specific claims or empirical validation. |
+
+### Connection to existing GRI work
+
+The common question is not whether a technology can perform a task, but whether the resulting decision, benefit or inference is independently reliable, appropriately authorized and compatible with human agency. These are structural comparisons, not claims of a shared causal mechanism.
+
+| Existing research connection | Bounded inquiry and potential counterevidence |
+|---|---|
+| [Autonomous mobility and institutional authority](2026-12-12-autonomous-mobility-institutional-authority.md) and [mobility labor, capital and safety](2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md) | Distinguish individual adoption from verified service outcomes. Compare exposure-adjusted safety, access, costs, changes in human work and allocation of value. Independently established improvements in safety and access count in favor of the technology rather than against the hypothesis. |
+| [Organic creator visibility observational study](../Algorithmic-Management/Digital-Platform-Visibility/observational-study-001-organic-visibility.md) | Visibility may create new opportunities for people entering alternative forms of work. Evaluate the existing consented observational design without treating views, followers or an external promotional intervention as proof of durable income, employment restoration or platform intent. Record voluntary choice, time, costs, sustained participation and alternative explanations; exclude private participant data from this extension. |
+| [Training a Tiger / AI Paradox](../Algorithmic-Management/Training-a-Tiger-AI-Paradox/README.md) | Distinguish technical capability and model-assessed success from externally established outcomes and legitimate authority. For privacy and inference risks, use only authorized synthetic or explicitly consented defensive assessments; measure error, unjustified confidence, permission-boundary compliance and effective remedies. No reproduction of targeted surveillance or private reconstructions is proposed. |
+| [Algorithmic capital and global management](2026-12-23-algorithmic-capital-global-management-and-humanity.md) | Examine how gains and burdens accrue to individuals, firms and institutions, with education, reskilling, bargaining power, meaningful choice and access to remedy as empirical questions. Evidence of improved worker learning, welfare or autonomy should be retained even when contrary to a proposed mechanism. |
+| [GRI research infrastructure and assurance](../Research-Governance/ConsciousAI-Research-Systems/DEPLOYMENT_AND_RESEARCH_STATUS.md) | Apply the same separation between internally reported success and an externally established result to GRI's own AI-assisted work. A social report, system card, successful deployment or merged document is not independent assurance. Preserve source limitations and contradictory evidence. |
+
+Use the existing paired-outcome framework and non-compensatory safeguards above. None of these leads advances an evidence gate by itself. No new data collection, platform intervention, technical test or causal identification is claimed in this extension. Record any future intervention separately from its baseline, preserve evidence provenance, and seek qualified independent review before advancing claims. Primary issuer and regulator evidence, secondary reporting and contextual reading should remain distinct; an issuer's own measures require independent corroboration where an independent conclusion is sought.
+
+### Contextual reading register
+
+The following links identify the works depicted in the supplied reading-list image. The research questions are GRI's proposed lenses, not attributed arguments or quotations from a book. Bibliographic records were consulted; full texts were not examined for this extension.
+
+| Work and bibliographic record | Proposed research lens |
+|---|---|
+| Daniel Susskind, *What Should My Children Do?* [Penguin Random House](https://www.penguinrandomhouse.com/books/812111/what-should-my-children-do-by-daniel-susskind/) | Education, changing occupations and human agency. |
+| Sebastian Mallaby, *The Infinity Machine* [Penguin Random House](https://www.penguinrandomhouse.com/books/752231/the-infinity-machine-by-sebastian-mallaby/) | Institutional development of frontier AI and the distribution of decision authority. |
+| Kevin Roose, *The AGI Chronicles* [Macmillan](https://us.macmillan.com/books/9780374618759/theagichronicles/) | Competition, organizational incentives and accountability in AI development. |
+| Jack Watling, *Statecraft* [Macmillan Academic](https://academic.macmillan.com/academictrade/9781035059034/statecraft/) | State capacity, strategy and technological dependence. |
+| Simon Sebag Montefiore, *The Cauldron* [Penguin Random House](https://www.penguinrandomhouse.com/books/803078/the-cauldron-by-simon-sebag-montefiore/) | Historical context and institutional path dependence; no direct AI causal claim. |
+| Brad Stulberg, *The Way of Excellence* [Google Books bibliographic listing](https://books.google.com/books/about/WAY_OF_EXCELLENCE.html?id=Zaqg0QEACAAJ) | Meaningful achievement, personal development and well-being beyond output metrics. The catalog identifies the work; the original publisher page was not independently located during this check. |
+
+### Dated source register (continuation of section 9)
+
+8. Business Insider, December 23, 2026. [Report on Travis Kalanick's use of Cybercab and purchase waitlist](https://www.businessinsider.com/uber-travis-kalanick-tesla-cybercab-wait-list-2026-12). Secondary reporting; original social statement not independently authenticated.
+9. Tesla. [Cybercab FAQ](https://www.tesla.com/support/robotaxi/cybercab). Primary company documentation; scope is limited to what the issuer states, not independent operational assurance.
+10. NHTSA, September 4, 2026. [Announcement of inquiry into Tesla Cybercab self-certification](https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification). Primary regulatory record; opening of an inquiry, not a determination.
+11. Robert Hart, The Verge, December 17, 2026. [Reporting on GPT-6.3 Astra surveillance claims](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine). Secondary reporting; no reconstructed dialogue is relied upon.
+12. OpenAI, December 11, 2026. [GPT-6.3 Astra system card](https://deploymentsafety.openai.com/gpt-6-3-astra). Primary developer assessment; not independent validation of third-party claims.
+
+**Review status:** AI-assisted source qualification and conceptual integration only. Independent review, operational verification, causal evidence and full-text engagement with the reading register remain pending. No change to frozen empirical records, participant consent boundaries or existing assurance status.
