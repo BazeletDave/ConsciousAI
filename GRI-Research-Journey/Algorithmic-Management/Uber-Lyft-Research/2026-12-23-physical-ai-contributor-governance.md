@@ -177,3 +177,74 @@ H6 (incidence): conditional on comparable tasks, compare participant net income 
 * S16. Acemoglu, D., Lelarge, C., & Restrepo, P. (2020). Competing with Robots: Firm-Level Evidence from France. *AEA Papers and Proceedings*, 110, 383–388. [doi:10.1257/pandp.20201003](https://doi.org/10.1257/pandp.20201003). Published abstract reviewed; sector-specific empirical evidence.
 
 Observed December 23, 2026. Baseline merge baac5f83222a7e3a158b996887607eab91d93ebf (PR #314). Searched existing repository for Arrieta-Ibarra, data as labor, Competing with Robots and unpaid time; related literature/thematic work exists, so this supplement confines itself to the explicit contributor cohort illustration and research questions rather than claiming novelty for the underlying scholarship. Independent reviewers should verify source population boundaries and reproduce arithmetic; assess licensing and market power only with applicable primary evidence. Prior source caveats and independent assurance requirements remain open.
+
+## 11. Consolidated review receipt and primary-source resolution | December 23, 2026
+
+**Status:** Prepared for independent academic assessment; internal source verification and arithmetic replay only. No review appointment, signature, certification, collection or new field trial.
+
+### Versioned integration receipt
+
+| PR | Merge commit | Scope | GitHub workflows |
+| --- | --- | --- | --- |
+| [313](https://github.com/BazeletDave/ConsciousAI/pull/313) | 3561c6087c480f4d44c4fb79de24d0970a3dcf9e | Contributor governance and comparative design | 3/3 successful |
+| [314](https://github.com/BazeletDave/ConsciousAI/pull/314) | baac5f83222a7e3a158b996887607eab91d93ebf | Technical feasibility and evidence gates | 3/3 successful |
+| [315](https://github.com/BazeletDave/ConsciousAI/pull/315) | 0c44352e27a46ce7babae0b676f8cfa7d728e6c8 | Data labor and value incidence | 3/3 successful |
+
+GitHub PR records, pull request review collections and associated head-commit workflow runs checked December 23, 2026. Each PR was merged; nine total completed successful workflow runs (Research rights and security checks, GRI Research Quality Gate, GRI Collection Publication Integrity). Review collections were empty for all three. Automated success and founder merge are not independent academic review, evidence of source truth, ethics determination or a grant of operational authority. No inference about any off-platform review is made.
+
+### Source resolution receipt (S1, S2)
+
+At this later observation on December 23, the public [terms](https://upload.memories.ai/terms) and [privacy policy](https://upload.memories.ai/privacy) both rendered fully in an interactive browser without login, registration or accepting a task. Both displayed October 4, 2026 as their last update. Manually reviewed relevant published text against the indexed versions. This resolves the earlier direct rendering limitation for these public versions; it does not authenticate any participant-specific contract, undisplayed in-app terms, enforcement, jurisdictional applicability or historical version. No raw policy copies, account information, footage or credentials are deposited in the repository.
+
+* PA01–03: S1 §§1, 4–7 and 9 confirm qualified-duration compensation, task selection, device loan with conditional deposit refund, quality grading, review dispute window, and acquisition of compensated recordings without a downstream revenue share; read alongside S2 Automated Processing.
+* PA04: S2 Recording Metadata, De-identification, Retention and Your Choices and Rights confirm the declared collection and retention framework. Rejected recordings are normally retained up to 30 days following review, subject to dispute/fraud/law exceptions. Accepted data may remain indefinitely when needed; a valid deletion request can limit future use where practicable but does not necessarily erase accepted assets or previously trained models. The provider acknowledges residual recognition risk despite stated de-identification controls. None of these controls has been independently audited.
+* PA14 (D): [S2 Notice of Financial Incentive](https://upload.memories.ai/privacy#notice-of-financial-incentive) explicitly defines the provider's estimated value of recording data in terms of the compensation it pays, referring to its acquisition/preparation costs and estimated usefulness. This is the company's declared valuation methodology, not an arm's-length market appraisal, measured downstream contribution, or independently established fair compensation. It directly sharpens H3 and H6: distinguish a contributor's price, the buyer's total expenditure, and returns contingent on later use.
+* PA15 (D): [S1 §§8–10](https://upload.memories.ai/terms#8-your-recording-obligations-consents-and-prohibited-content) assign specified recording permissions and safety responsibilities to the participant. Section 10.1 expressly excludes use during driving or operation of heavy machinery. This is directly relevant to GRI's mobility comparator: never combine ridehail driving or passenger transport with this recording program. No consent to record third parties is inferred from platform participation. The public terms also specify limitations, remedy and individual arbitration provisions (§§16–17); enforceability and applicable mandatory legal rights must be evaluated separately by qualified reviewers.
+
+The two published documents remain company declarations; there is no observed contributor payment, buyer contract, validated deletion, or training dataset lineage. The earlier notes about direct web-text access were accurate at the earlier observation, and remain retained for audit history. PHANTOM clarification: §9's reference to slow-motion task assumptions means the authors evaluated *quasi-static* tasks and did not address timing/latency differences; no slowed-down recording technique is claimed.
+
+### Reproduction of illustrative arithmetic (internal, executable; not empirical replication)
+
+The following dependency-free Python 3 code was executed December 23, 2026 with exit status 0. Assertions concern published proportions and synthetic financial scenarios only. Independent reviewers can copy and run it in a clean environment; rechecking these constants cannot verify the study's raw trials or a company's costs and revenues.
+
+```python
+from decimal import Decimal as D
+from math import sqrt
+
+p = D("12") * 60
+assert p == 720
+assert p / 100 == D("7.20")
+assert (p - 100) / 100 == D("6.20")
+assert (p + 480) / 60 == 20
+g = max(p, D("10") * 100)
+assert g - p == 280
+assert (g - 100) / 100 == 9
+assert ((g + 480) / 60).quantize(D("0.01")) == D("24.67")
+for proceeds, expected in [(0, "6.20"), (6000, "9.20"), (20000, "16.20")]:
+    assert (p + D("0.05") * proceeds - 100) / 100 == D(expected)
+assert [round(x/25*100) for x in (23,18,16,10)] == [92,72,64,40]
+n, phat, z = 25, 23/25, 1.96
+center = (phat + z*z/(2*n))/(1+z*z/n)
+half = z*sqrt(phat*(1-phat)/n+z*z/(4*n*n))/(1+z*z/n)
+assert round(100*(center-half),2) == 75.03
+assert round(100*(center+half),2) == 97.78
+print("Arithmetic checks passed; no empirical validation implied.")
+```
+
+### Claim-level independent review worksheet
+
+Use the evidence classes in §2, the [GRI evidence and methods protocol](../../institutional-ai-governance-assurance/evidence-and-methods-protocol.md) and the existing [reviewer invitation and assessment template](Validation/2026-12-23-replication-and-review/review-checklist.md). Candidate reviewers should possess the appropriate expertise and disclose independence and conflicts. No reviewer has been assigned or contacted; all verdict fields below remain pending.
+
+| Claim scope | Required independent check | Verdict |
+| --- | --- | --- |
+| PA01, PA02, PA03, PA04, PA14, PA15 | Fetch applicable official documents; inspect source/date, exclusions, contractual applicability and distinction between stated and implemented policy | Pending |
+| PA05, PA06, PA07 | Confirm public guidance and dated mobility notice; no generalization to actual employment or payment | Pending |
+| PA08, PA09 | Re-extract research conditions and outcomes; preserve negative controls, denominators and distinction between technical demonstrations and commercial capture | Pending |
+| PA10, PA11, PA12, PA13 | Confirm source populations and distinctions between conceptual and empirical work; no extrapolation of sector estimates | Pending |
+| H1–H6 | Challenge causal design, selection and rival mechanisms; distinguish proposed hypotheses from tested results | Pending |
+| §5, §9, §10 | Reproduce all denominators, source-to-result links, uncertainty and counterexamples; check overlap and resource/transfer boundaries | Pending |
+| Privacy and research ethics | Identify required permissions, jurisdiction and review; no private data, filming, recruitment or signed participation in this package | Pending |
+
+For each row, reviewer records name/role or consented identifier, conflict disclosure, revision, source access limitation, verdict (supported as qualified / contradicted / inconclusive / not tested), reasoning, dissent and required remediation. Keep actual reviewer reports separate, dated and linked; do not fabricate attestation. A documented descriptive claim can be supported while a causal or operational claim remains not tested. No human-subject research or commercialization authorization follows from a favorable review.
+
+**Review decision gates:** (1) resolve any source/version and arithmetic discrepancy; (2) evaluate construct validity across mobility/data-work populations and privacy obligations; (3) assess the proposed comparative design prospectively; (4) only if separately authorized and ethically cleared, consider empirical collection; (5) preserve unresolved outcomes and dissent. Do not make another documentary extension merely to claim greater assurance: the remaining substantive blockers require independent review, applicable agreements and/or actual data.
