@@ -61,3 +61,5 @@ AI capability depends on a chain: semiconductor architecture and design; foundry
 - No inference of guilt, espionage, exoneration by independent investigators, government endorsement, stock-price causation or deployment of new assurance controls.
 - Respect publisher access restrictions and existing repository research-intake policy.
 - Integrate only with existing AI Paradox, algorithmic management, AI capital infrastructure, institutional governance and Integrated Research Journey records. Do not alter operational collectors, dashboards, confidential studies or frozen assurance baselines.
+
+- [Globalization, physical AI and resilient infrastructure](2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Adds December 1 physical-AI and compute developments, explicitly without inferring leadership-transition causation, and links compute dependencies to service and society.
