@@ -192,3 +192,5 @@ Publication/institutional sources checked December 23, 2026; connected existing 
 ## December 23, 2026 | Initial descriptive validation run
 
 The [December 16–23 empirical reconciliation packet](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23/README.md) applies this method retrospectively to eight defined field records. The completed-ride receipt decline narrows materially on reported trip-hour and receipt-component denominators; the comparison is not an earnings-cap test. Direct and Uber gross recorded-mile versus reported-hour comparisons point in different directions. Frozen inputs, code, results and reviewer checklist are published; independent assurance remains pending.
+
+- [Computational reproduction, prospective field replication and independent review](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23-replication-and-review/README.md) — Reproduction of existing field arithmetic and proposed prospective feasibility/independent assessment gates without promoting causal claims.

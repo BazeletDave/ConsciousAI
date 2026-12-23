@@ -1,0 +1,74 @@
+{
+  "classification": "second implementation on same data: computational reproducibility only; not new-data replication, independent review or causal validation",
+  "source_revision": "60d77da1f903fb995b1396efee3826bf4b4d6258",
+  "source_identity_receipt_revision": "09bd442d65e371bc28f451668ec822abf1a94cd0",
+  "checks": {
+    "performed": 210,
+    "passed": 210,
+    "failures": []
+  },
+  "frozen_legacy_sessions": 8,
+  "prospective_intake_row_count": 0,
+  "field_replication_status": "not started in this packet",
+  "baseline_readiness": {
+    "fully_matched_three_channel_blocks": 0,
+    "lyft_only_full_cycles": 0,
+    "uber_only_reported_online_cycles": 1,
+    "new_data_replications": 0,
+    "independent_reviewer_attestations": 0,
+    "basis": "prior frozen cohort only; no matched complete three-channel blocks, common time denominator, complete offer series, verified costs or independent safety data"
+  },
+  "derived_diagnostics": {
+    "recorded_distance_outside_reported_trip_pct": "42.48",
+    "online_time_outside_reported_trip_duration_pct": "46.01",
+    "uber_zero_modeled_residual_cost_per_mile_ex_known_tolls_usd": "0.6983",
+    "direct_zero_modeled_residual_cost_per_mile_using_reported_receipts_usd": "0.6818",
+    "denominator_note": "residual miles/time unallocated, not confirmed unpaid or empty. Direct toll/receipt boundary unknown. Cost break-even excludes labor/opportunity cost and unallocated overhead. Added minutes are synthetic sensitivity inputs, not observations; all mileage and modeled costs held constant."
+  },
+  "modeled_cost_and_time_sensitivity": [
+    {
+      "inclusive_cost_cents_per_mile": 30,
+      "uber_residual_usd": "23.90",
+      "uber_residual_per_hour_in_assumed_total_minutes": {
+        "130": "11.03",
+        "145": "9.89",
+        "160": "8.96",
+        "190": "7.55"
+      },
+      "direct_residual_per_reported_elapsed_hour": "17.68"
+    },
+    {
+      "inclusive_cost_cents_per_mile": 40,
+      "uber_residual_usd": "17.90",
+      "uber_residual_per_hour_in_assumed_total_minutes": {
+        "130": "8.26",
+        "145": "7.41",
+        "160": "6.71",
+        "190": "5.65"
+      },
+      "direct_residual_per_reported_elapsed_hour": "13.05"
+    },
+    {
+      "inclusive_cost_cents_per_mile": 50,
+      "uber_residual_usd": "11.90",
+      "uber_residual_per_hour_in_assumed_total_minutes": {
+        "130": "5.49",
+        "145": "4.92",
+        "160": "4.46",
+        "190": "3.76"
+      },
+      "direct_residual_per_reported_elapsed_hour": "8.42"
+    },
+    {
+      "inclusive_cost_cents_per_mile": 70,
+      "uber_residual_usd": "-0.10",
+      "uber_residual_per_hour_in_assumed_total_minutes": {
+        "130": "-0.05",
+        "145": "-0.04",
+        "160": "-0.04",
+        "190": "-0.03"
+      },
+      "direct_residual_per_reported_elapsed_hour": "-0.84"
+    }
+  ]
+}
