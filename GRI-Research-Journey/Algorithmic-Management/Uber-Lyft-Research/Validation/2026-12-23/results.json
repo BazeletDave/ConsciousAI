@@ -1,0 +1,267 @@
+{
+  "source_commit": "60d77da1f903fb995b1396efee3826bf4b4d6258",
+  "session_count": 8,
+  "sessions": [
+    {
+      "evidence_id": "GRI-KAC-2026-12-16-01",
+      "channel": "direct",
+      "receipt_scope": "reported_direct_receipts",
+      "distance_status": "reported_interval",
+      "time_status": "reported_checkpoints",
+      "time_basis": "elapsed_checkpoints",
+      "recorded_miles": 220,
+      "reported_minutes": 285,
+      "odometer_gap_from_previous": null,
+      "allocated_receipts_usd": "150.00",
+      "reported_fuel_outlay_usd": "20.00",
+      "allocated_receipts_less_fuel_outlay_usd": "130.00",
+      "allocated_receipts_per_recorded_mile": "0.6818",
+      "allocated_receipts_per_reported_hour": "31.58",
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "84.00",
+        "40": "62.00",
+        "50": "40.00",
+        "70": "-4.00"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-17-01",
+      "channel": "direct",
+      "receipt_scope": "reported_direct_receipts",
+      "distance_status": "prior_close_proxy",
+      "time_status": "unknown",
+      "time_basis": "unknown",
+      "recorded_miles": 241,
+      "reported_minutes": null,
+      "odometer_gap_from_previous": 0,
+      "allocated_receipts_usd": "280.00",
+      "reported_fuel_outlay_usd": "11.00",
+      "allocated_receipts_less_fuel_outlay_usd": "269.00",
+      "allocated_receipts_per_recorded_mile": "1.1618",
+      "allocated_receipts_per_reported_hour": null,
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "207.70",
+        "40": "183.60",
+        "50": "159.50",
+        "70": "111.30"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-19-01",
+      "channel": "direct",
+      "receipt_scope": "aggregate_receipts_timing_unresolved",
+      "distance_status": "checkpoint_interval",
+      "time_status": "partial_checkpoint",
+      "time_basis": "partial_checkpoint_interval",
+      "recorded_miles": 180,
+      "reported_minutes": 236,
+      "odometer_gap_from_previous": 56,
+      "allocated_receipts_usd": "200.00",
+      "reported_fuel_outlay_usd": "16.47",
+      "allocated_receipts_less_fuel_outlay_usd": "183.53",
+      "allocated_receipts_per_recorded_mile": "1.1111",
+      "allocated_receipts_per_reported_hour": "50.85",
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "146.00",
+        "40": "128.00",
+        "50": "110.00",
+        "70": "74.00"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-20-01",
+      "channel": "unknown_composition",
+      "receipt_scope": "reported_aggregate_unclassified",
+      "distance_status": "reported_interval",
+      "time_status": "approximate",
+      "time_basis": "approximate_elapsed_checkpoints",
+      "recorded_miles": 358,
+      "reported_minutes": 460,
+      "odometer_gap_from_previous": 18,
+      "allocated_receipts_usd": "350.00",
+      "reported_fuel_outlay_usd": "40.00",
+      "allocated_receipts_less_fuel_outlay_usd": "310.00",
+      "allocated_receipts_per_recorded_mile": "0.9777",
+      "allocated_receipts_per_reported_hour": "45.65",
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "242.60",
+        "40": "206.80",
+        "50": "171.00",
+        "70": "99.40"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-21-01",
+      "channel": "mixed_activity_partial_receipts",
+      "receipt_scope": "allocated_platform_only_direct_receipt_excluded",
+      "distance_status": "reported_interval",
+      "time_status": "reported_checkpoints",
+      "time_basis": "elapsed_checkpoints",
+      "recorded_miles": 254,
+      "reported_minutes": 319,
+      "odometer_gap_from_previous": 3,
+      "allocated_receipts_usd": "90.32",
+      "reported_fuel_outlay_usd": "10.00",
+      "allocated_receipts_less_fuel_outlay_usd": "80.32",
+      "allocated_receipts_per_recorded_mile": "0.3556",
+      "allocated_receipts_per_reported_hour": "16.99",
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "14.12",
+        "40": "-11.28",
+        "50": "-36.68",
+        "70": "-87.48"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-21-02",
+      "channel": "mixed",
+      "receipt_scope": "allocated_mixed_receipts_direct_timing_unresolved",
+      "distance_status": "reported_interval",
+      "time_status": "unknown",
+      "time_basis": "unknown",
+      "recorded_miles": 250,
+      "reported_minutes": null,
+      "odometer_gap_from_previous": 0,
+      "allocated_receipts_usd": "273.95",
+      "reported_fuel_outlay_usd": "7.17",
+      "allocated_receipts_less_fuel_outlay_usd": "266.78",
+      "allocated_receipts_per_recorded_mile": "1.0958",
+      "allocated_receipts_per_reported_hour": null,
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "198.95",
+        "40": "173.95",
+        "50": "148.95",
+        "70": "98.95"
+      }
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-22-01",
+      "channel": "direct",
+      "receipt_scope": "reported_direct_receipts",
+      "distance_status": "reported_interval",
+      "time_status": "unknown",
+      "time_basis": "unknown",
+      "recorded_miles": 267,
+      "reported_minutes": null,
+      "odometer_gap_from_previous": 0,
+      "allocated_receipts_usd": "170.00",
+      "reported_fuel_outlay_usd": "20.00",
+      "allocated_receipts_less_fuel_outlay_usd": "150.00",
+      "allocated_receipts_per_recorded_mile": "0.6367",
+      "allocated_receipts_per_reported_hour": null,
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "89.90",
+        "40": "63.20",
+        "50": "36.50",
+        "70": "-16.90"
+      }
+    },
+    {
+      "evidence_id": "GRI-ALM-2026-12-23-01",
+      "channel": "uber_only",
+      "receipt_scope": "platform_reported_receipts",
+      "distance_status": "reported_interval_includes_return",
+      "time_status": "platform_online",
+      "time_basis": "platform_online",
+      "recorded_miles": 60,
+      "reported_minutes": 130,
+      "odometer_gap_from_previous": 0,
+      "allocated_receipts_usd": "43.64",
+      "reported_fuel_outlay_usd": "10.01",
+      "allocated_receipts_less_fuel_outlay_usd": "33.63",
+      "allocated_receipts_per_recorded_mile": "0.7273",
+      "allocated_receipts_per_reported_hour": "20.14",
+      "inclusive_cost_scenarios_using_allocated_receipts": {
+        "30": "25.64",
+        "40": "19.64",
+        "50": "13.64",
+        "70": "1.64"
+      }
+    }
+  ],
+  "cohort_total_withheld": "differing time, receipt, channel and mileage boundaries; not a cumulative financial ledger",
+  "uber_completed_group_comparison": {
+    "first_two": {
+      "gross": "32.84",
+      "tips": "3.50",
+      "tolls": "1.74",
+      "perks": "1.40",
+      "miles": "28.44",
+      "seconds": 2996,
+      "gross_per_trip_hour": "39.46",
+      "gross_per_trip_mile": "1.15",
+      "ex_tips_tolls_per_trip_hour": "33.16",
+      "base_residual": "26.20"
+    },
+    "last_two": {
+      "gross": "10.80",
+      "tips": "0.00",
+      "tolls": "0.00",
+      "perks": "0.52",
+      "miles": "6.07",
+      "seconds": 1215,
+      "gross_per_trip_hour": "32.00",
+      "gross_per_trip_mile": "1.78",
+      "ex_tips_tolls_per_trip_hour": "32.00",
+      "base_residual": "10.28"
+    },
+    "all_four": {
+      "gross": "43.64",
+      "tips": "3.50",
+      "tolls": "1.74",
+      "perks": "1.92",
+      "miles": "34.51",
+      "seconds": 4211,
+      "gross_per_trip_hour": "37.31",
+      "gross_per_trip_mile": "1.26",
+      "ex_tips_tolls_per_trip_hour": "32.83",
+      "base_residual": "36.48"
+    },
+    "last_vs_first_percent": {
+      "gross": "-67.11",
+      "gross_per_trip_hour": "-18.91",
+      "gross_per_trip_mile": "54.09",
+      "ex_tips_tolls_per_trip_hour": "-3.51"
+    },
+    "recorded_miles_outside_reported_trip_miles": "25.49",
+    "online_seconds_outside_reported_trip_seconds": 3589,
+    "operating_receipts_excluding_known_tolls": "41.90",
+    "inclusive_cost_scenarios_excluding_known_tolls": {
+      "30": {
+        "residual_usd": "23.90",
+        "residual_per_online_hour": "11.03"
+      },
+      "40": {
+        "residual_usd": "17.90",
+        "residual_per_online_hour": "8.26"
+      },
+      "50": {
+        "residual_usd": "11.90",
+        "residual_per_online_hour": "5.49"
+      },
+      "70": {
+        "residual_usd": "-0.10",
+        "residual_per_online_hour": "-0.05"
+      }
+    }
+  },
+  "dec16_direct_inclusive_cost_scenarios": {
+    "30": {
+      "residual_usd": "84.00",
+      "residual_per_elapsed_hour": "17.68"
+    },
+    "40": {
+      "residual_usd": "62.00",
+      "residual_per_elapsed_hour": "13.05"
+    },
+    "50": {
+      "residual_usd": "40.00",
+      "residual_per_elapsed_hour": "8.42"
+    },
+    "70": {
+      "residual_usd": "-4.00",
+      "residual_per_elapsed_hour": "-0.84"
+    }
+  },
+  "classification": "descriptive computation, not mechanism attribution, verified costs or independent assurance"
+}

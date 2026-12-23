@@ -1322,3 +1322,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 23, 2026 | AI Paradox: human agency and shared value validation
 
 [Human agency and shared value validation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) operationalizes the existing eight dimensions with paired institutional and human outcomes, uncertainty-aware classifications, an endogenous human benchmark decomposition, field-ledger break-even sensitivity, prospective regression-to-the-mean and censoring controls, cross-sector counterexamples and scoped independent review gates. Extends PR #306 and #307; no new field receipts, model, theory registry, deployment or causal finding.
+
+
+## December 23, 2026 | Empirical reconciliation and independent review packet
+
+[AI Paradox initial field validation](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23/README.md) advances the shared-value specification with eight source-blob-checked observations, reproducible descriptive analysis, contrary evidence, censoring and denominator limitations, and scoped human review handoff. Does not establish causality, a representative global conclusion, new field results or independent assurance.
