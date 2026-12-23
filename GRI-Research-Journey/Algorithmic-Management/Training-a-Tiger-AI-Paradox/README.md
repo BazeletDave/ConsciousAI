@@ -51,3 +51,7 @@ The [new assurance experiment](Implementation/Assurance-Experiment/README.md) im
 ## Kiongozi | Institutional learning connection
 
 The [Kiongozi Framework](../../../README.md#the-kiongozi-framework) interprets the Training a Tiger and Tiger Assurance research through institutional capacity, human authority, cybersecurity resilience and independently reviewable evidence. Its [Integrated Research Journey connection](../../Integrated-Research-Journey/README.md#kiongozi--institutional-learning-and-assurance) links attributed academic scholarship to proposed synthetic tests and subsequent human-reviewed findings. This is conceptual research integration only: no new operational autonomy, external cybersecurity code, confidential system details or claims of empirical validation are introduced.
+
+## Physical AI contributor governance | December 23, 2026
+
+[Human labor as training infrastructure](../Uber-Lyft-Research/2026-12-23-physical-ai-contributor-governance.md) connects paid human demonstrations to the existing AI Paradox and compensation research. The documentary comparison distinguishes data purchase and stated training uses from independently established capabilities, labor displacement and realized compensation. No modification to the teaching case or experiment results; independent review pending.
