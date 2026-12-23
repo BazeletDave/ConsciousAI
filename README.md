@@ -78,7 +78,7 @@ GRI consolidates new evidence and comparative observations within its establishe
 | **Algorithmic management and human decision authority** | [Uber and Lyft field research](GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/README.md) · [Institutional leadership monograph](GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/README.md) |
 | **Kiongozi, comparative development and institutional capacity** | [Integrated Research Journey](GRI-Research-Journey/Integrated-Research-Journey/README.md) · [Global AI and SI governance](GRI-Research-Journey/Institutional-Governance/Global-AI-SI-Governance/README.md) |
 | **Independent AI assurance and cybersecurity** | [Institutional AI governance and assurance](GRI-Research-Journey/institutional-ai-governance-assurance/README.md) · [Tiger Legacy research record](GRI-Research-Journey/Research-Governance/Tiger-Legacy/README.md) |
-| **Applied research, evidence and reproducibility** | [Research systems](GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/README.md) · [Evidence maturity baseline](GRI-Research-Journey/Integrated-Research-Journey/2026-10-26-evidence-maturity-baseline.md) |
+| **Applied research, evidence and reproducibility** | [Research systems](GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/README.md) · [Comparative evidence and methods protocol](GRI-Research-Journey/institutional-ai-governance-assurance/evidence-and-methods-protocol.md) |
 
 ### Research standards and verification
 
