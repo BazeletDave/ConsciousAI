@@ -120,3 +120,60 @@ Prospective analysis, if separately authorized: predefine tasks, treatment and c
 * S12. Same authors, [Phantom author-hosted paper](https://phantom-human-videos.github.io/static/phantom25.pdf), §3.1, Table 1 and §6. Publisher-linked raw PDF retrieval unavailable; author-hosted PDF text supplied the methods, numerical results and limits. Not a separate independent study.
 
 Observed December 23, 2026. Merge baseline 3561c6087c480f4d44c4fb79de24d0970a3dcf9e (PR #313). Targeted repository searches for EgoMimic, Phantom: Training, egocentric, and human demonstration found no direct coverage of these two papers in inspected indexed results. Scope is append-only within the already indexed contributor note; no new project, data collection, experiment, independent review or runtime changes. Independent reviewers should reproduce source versions and numeric table extraction, confirm the difference between first-person and third-person capture, and assess each gate separately. Earlier Memories Upload source-rendering caveat remains unresolved.
+
+## 10. Data labor, bargaining power and value incidence | December 23, 2026
+
+Bounded economic supplement following PR #314; connects the existing [mobility labor, capital and safety synthesis](../../Integrated-Research-Journey/2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md) to the contributor mechanism in §2 and the capability gates in §9. No new field observations, new research program, legal wage conclusion or finding of market power by a named physical AI platform.
+
+### Academic comparators and limits
+
+* PA10 (institutional survey evidence): ILO (2021), §4.2.3, reports approximately 20 minutes of uncompensated activity per paid task hour on microtask platforms, and 23 minutes on freelance platforms. These are findings for surveyed online work populations, not wearable contributors or Uber drivers. They justify measuring the full denominator rather than importing a rejection rate or wage estimate. [S13]
+* PA11 (conceptual scholarship): Arrieta-Ibarra et al. (2018) propose treating some data contributions as compensated labor and examine countervailing institutions. This supplies a prior economic framework for GRI's value-incidence inquiry, not proof of a universal royalty entitlement or market failure. [S14]
+* PA12 (published empirical comparator): Dube et al. (2020) report requester-facing labor supply elasticities around 0.1 in their Mechanical Turk analyses. This is evidence of buyer power in that studied online labor market, not an elasticity estimate or antitrust conclusion for Uber, Memories, HUMXN, Weftline or physical AI. [S15]
+* PA13 (published empirical comparator): Acemoglu, Lelarge and Restrepo (2020) find growing employment and productivity among French robot adopters alongside losses at competing firms, illustrating why firm-level expansion can differ from aggregate effects. Their sample covers manufacturing; the result cannot be used as an estimate for household tasks, specific AI training programs, or this study's participants. [S16]
+
+### Matched illustrative incidence ledger (not observed, forecast, company cost or recommended wage)
+
+Use the same hypothetical cohort and task quality across alternatives: 100 committed contributor hours (including setup and wait), 80 recorded hours, 60 accepted hours; assume contracted $12/accepted hour as the ordinary kitchen recording rate in PA05, excluding first-hour exception, bonuses and reimbursements. All other numbers below are deliberately constructed: $100 incremental worker expenses, $480 buyer noncontributor acquisition/review costs (excluding payments counted separately). No underlying kitchen wages included because these are separate data-recording receipts, and overlapping job/recording time must be disclosed in actual work. For simplicity, all committed time is assumed attributable to the recording cohort; no individual estimate follows.
+
+| Alternative | Initial contributor compensation | Gross per committed hour | Net after incremental expenses per committed hour | Buyer initial acquisition spend | Buyer initial cost per accepted hour |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A: accepted-hour purchase | $720 | $7.20 | $6.20 | $1,200 | $20.00 |
+| B: hypothetical committed-hour guarantee of at least $10 gross (top-up only) | $1,000 | $10.00 | $9.00 | $1,480 | $24.67 |
+| C: accepted-hour purchase + conditional future shared proceeds | $720 | $7.20 | $6.20 | $1,200 | $20.00 |
+
+A uses 60 × $12. B uses max(A, 100 × $10) and therefore adds $280, not $1,000 on top of A. C retains A's initial allocation; assume for illustration an additional pooled share of 5% of separately defined, auditable net licensing receipts attributable to this dataset (after expressly agreed permitted deductions, before the share itself). This share is hypothetical, not part of PA05 or the Memories purchase contract. Actual definitions, timing, dataset attribution and permitted costs must be negotiated and independently reviewed; no company-specific revenue is known.
+
+| C: future qualifying licensing receipts (assumed scenarios, not projections) | 5% cohort share | Total cohort compensation over both periods | Net compensation per original committed hour, undiscounted |
+| ---: | ---: | ---: | ---: |
+| $0 | $0 | $720 | $6.20 |
+| $6,000 | $300 | $1,020 | $9.20 |
+| $20,000 | $1,000 | $1,720 | $16.20 |
+
+The final column is an ex-post equivalent return against original time, not an hourly wage or current cash receipt; it ignores delay, tax, collection, ongoing expense, default and risk. Future share is not buyer's initial acquisition cost. If no qualifying proceeds occur, the share is zero. Compare cash flows at equal dates, and discount contingent future transfers when doing valuation. Allocating the cohort share by accepted duration would not necessarily reflect relative marginal data contribution; avoid implying it does. Do not add buyer spend to worker expenses as though both were unrelated societal costs: compensation is a transfer between parties while real resource costs require their own inventory. No dataset resale, model revenue, valuation, profit or labor displacement is established by this exercise.
+
+### Institutional alternatives and research questions
+
+| Candidate mechanism | Risk allocation and tradeoff | Evidence needed to judge |
+| --- | --- | --- |
+| Outright purchase | Simple known rate per accepted unit, with contributors exposed to rejection; future upside assigned as specified | Payment timeliness, effective return, consent, contract and actual acceptance |
+| Minimum compensation for committed work or paid qualification | Reduces contributor exposure to rejection/setup subject to eligibility; may increase acquisition costs or alter participation | Matched task quality, acquisition budget, participant retention, distribution of hours |
+| Contingent revenue participation or limited licensing | Potential benefit sharing; deferred uncertain revenue, lineage/accounting costs and possible sale restrictions | Auditable licensing definitions, dataset provenance, payment records, independent remedy and allocation rule |
+| Collective representation or standardized portable terms | May improve information or negotiating access; implementation and lawful scope depend on institutional context | Market alternatives, barriers to switching, actual bargaining outcomes and jurisdiction-specific requirements |
+
+No recommendation to change a current contract, establish a marketplace, make licensing commitments or initiate a new cooperative. This research asks whether different allocations change welfare and data quality; it does not assume equity and efficiency necessarily conflict or coincide.
+
+### Observable tests and negative cases
+
+H5 (bargaining): assess actual availability of alternative tasks/buyers, concentration by accepted-hours purchased, switching costs, entry requirements and matched-offer response to exogenous compensation changes. Rival explanations include participant preferences, task scarcity, skill and quality differences. Neither a low advertised rate nor analogies with Mechanical Turk suffice to show monopsony; do not infer intent or unlawful conduct.
+
+H6 (incidence): conditional on comparable tasks, compare participant net income distribution, accepted duration, buyer acquisition cost, quality and retention under different observable compensation/qualification arrangements. If suitably comparable data are unavailable, report descriptive differences and bounds only. Retain counterexamples where base payment materially improves participation, flat purchase benefits contributors relative to deferred risk, or contingent proceeds never arise. Link downstream productivity/worker outcomes only after §9 gates are met; track both adopter and competitor employment where relevant. No trial launch, personal footage or real dataset valuation is authorized.
+
+### Additional institutional and academic sources
+
+* S13. International Labour Organization (2021), *World Employment and Social Outlook: The role of digital labour platforms in transforming the world of work*, [report landing page](https://www.ilo.org/publications/flagship-reports/role-digital-labour-platforms-transforming-world-work), [§4.2.3, printed p. 166](https://www.ilo.org/wcmsp5/groups/public/---dgreports/---dcomm/---publ/documents/publication/wcms_771749.pdf#page=168). Survey findings for online workers, not the programs here.
+* S14. Arrieta-Ibarra, I., Goff, L., Jiménez-Hernández, D., Lanier, J., & Weyl, E. G. (2018). Should We Treat Data as Labor? Moving beyond “Free.” *AEA Papers and Proceedings*, 108, 38–42. [doi:10.1257/pandp.20181003](https://doi.org/10.1257/pandp.20181003). Conceptual economics, not a legal determination.
+* S15. Dube, A., Jacobs, J., Naidu, S., & Suri, S. (2020). Monopsony in Online Labor Markets. *American Economic Review: Insights*, 2(1), 33–46. [doi:10.1257/aeri.20180150](https://doi.org/10.1257/aeri.20180150). Published abstract reviewed; study-specific empirical estimate.
+* S16. Acemoglu, D., Lelarge, C., & Restrepo, P. (2020). Competing with Robots: Firm-Level Evidence from France. *AEA Papers and Proceedings*, 110, 383–388. [doi:10.1257/pandp.20201003](https://doi.org/10.1257/pandp.20201003). Published abstract reviewed; sector-specific empirical evidence.
+
+Observed December 23, 2026. Baseline merge baac5f83222a7e3a158b996887607eab91d93ebf (PR #314). Searched existing repository for Arrieta-Ibarra, data as labor, Competing with Robots and unpaid time; related literature/thematic work exists, so this supplement confines itself to the explicit contributor cohort illustration and research questions rather than claiming novelty for the underlying scholarship. Independent reviewers should verify source population boundaries and reproduce arithmetic; assess licensing and market power only with applicable primary evidence. Prior source caveats and independent assurance requirements remain open.
