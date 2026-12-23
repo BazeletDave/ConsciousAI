@@ -14,6 +14,10 @@ This index preserves the chronological record of GRI's research. The [Master Res
 **November 3, 2026 institutional milestone:** [Model learning, managerial cognition and AI Paradox governance synthesis (PDF)](GRI%202026%2011%3A03%20Institutional_AI_Paradox_Milestone.pdf). This archival research synthesis extends existing algorithmic management and institutional assurance work. Conceptual integration is distinct from empirical validation; November 4 engineering and independent reproduction remain pending.
 
 
+## December 22, 2026 | Financial infrastructure and cryptographic transition
+
+[Congressional PQC policy evidence and institutional assurance](2026-12-22-financial-cryptographic-transition-assurance.md) integrates the verified bipartisan December 22 congressional letter with NIST's December 3 security assessment and existing migration standards. Distinguishes quantum risk, AI-enabled threat acceleration and institutional migration readiness; proposes auditable visibility, continuity and assurance-lag measures. No established RSA break, new statutory mandate, new research program or independent assurance is inferred; review pending.
+
 ## December 18, 2026 | Energy, compute, education and human development
 
 [Institutional value chain evidence crosswalk](2026-12-18-energy-compute-education-development.md) consolidates Brazil's enacted Redata conditions, US semiconductor export-control testimony, historical Universal Basic Compute remarks, ASU engineering education context and a reported State Department service disruption with existing capital, mobility, human capital, Kiongozi and assurance research. Distinguishes statutory commitments, historical proposals and reported events from realized outcomes. Connects energy, chips, AI adoption, education and development without creating a new research program, modifying hypotheses or promoting evidence to the ledger. Independent review pending.
