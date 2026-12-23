@@ -542,3 +542,5 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 - [Societal costs, worker rights and enterprise transition](../../Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — interprets the existing field observations without adding or duplicating rides, accounts for full-system miles and safety exposure, and distinguishes managerial control from statutory classification.
 
 - [Globalization, physical AI and resilient infrastructure](../../Integrated-Research-Journey/2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Adds prospective hazard-conditioned access, service availability and matched comparison design without backfilling any field observations.
+
+- [Computational reproduction, prospective field replication and independent review](Validation/2026-12-23-replication-and-review/README.md) — Computational reproduction and predeclared feasibility pilot for Uber, Lyft and direct service; new-data replication and independent assessment remain pending.

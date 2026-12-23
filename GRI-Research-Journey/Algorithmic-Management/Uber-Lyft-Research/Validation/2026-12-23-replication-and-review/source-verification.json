@@ -1,0 +1,72 @@
+{
+  "source_revision": "60d77da1f903fb995b1396efee3826bf4b4d6258",
+  "current_revision": "09bd442d65e371bc28f451668ec822abf1a94cd0",
+  "verification_date": "2026-12-23",
+  "verification_scope": "GitHub connector source blob identity, not independent confirmation of the original observations",
+  "records": [
+    {
+      "evidence_id": "GRI-KAC-2026-12-16-01",
+      "expected_sha": "5ff55c84e52827133c64883e28d62144b8338c9f",
+      "retrieved_sha": "5ff55c84e52827133c64883e28d62144b8338c9f",
+      "current_sha": "5ff55c84e52827133c64883e28d62144b8338c9f",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-17-01",
+      "expected_sha": "b93dd8dd2b2711db05f8c0e0caf345389c53b2e4",
+      "retrieved_sha": "b93dd8dd2b2711db05f8c0e0caf345389c53b2e4",
+      "current_sha": "b93dd8dd2b2711db05f8c0e0caf345389c53b2e4",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-19-01",
+      "expected_sha": "4584430c9185d58c7500c49740ba2df92bedf506",
+      "retrieved_sha": "4584430c9185d58c7500c49740ba2df92bedf506",
+      "current_sha": "4584430c9185d58c7500c49740ba2df92bedf506",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-20-01",
+      "expected_sha": "52df1a3d89210c7df42e04944ae1815b4957f881",
+      "retrieved_sha": "52df1a3d89210c7df42e04944ae1815b4957f881",
+      "current_sha": "52df1a3d89210c7df42e04944ae1815b4957f881",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-21-01",
+      "expected_sha": "ae929943b4896eba9f2742225abb06d1ab9dfb46",
+      "retrieved_sha": "ae929943b4896eba9f2742225abb06d1ab9dfb46",
+      "current_sha": "ae929943b4896eba9f2742225abb06d1ab9dfb46",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-21-02",
+      "expected_sha": "91990b2cc8cf2d780f5827e9a2b3525395be7f0b",
+      "retrieved_sha": "91990b2cc8cf2d780f5827e9a2b3525395be7f0b",
+      "current_sha": "91990b2cc8cf2d780f5827e9a2b3525395be7f0b",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-KAC-2026-12-22-01",
+      "expected_sha": "ffc2d9c178885571f041c47b8ded18b23527bd7c",
+      "retrieved_sha": "ffc2d9c178885571f041c47b8ded18b23527bd7c",
+      "current_sha": "ffc2d9c178885571f041c47b8ded18b23527bd7c",
+      "frozen_match": true,
+      "current_match": true
+    },
+    {
+      "evidence_id": "GRI-ALM-2026-12-23-01",
+      "expected_sha": "25906fb846121e5693e3adad3498ff3877bc7c7c",
+      "retrieved_sha": "25906fb846121e5693e3adad3498ff3877bc7c7c",
+      "current_sha": "25906fb846121e5693e3adad3498ff3877bc7c7c",
+      "frozen_match": true,
+      "current_match": true
+    }
+  ]
+}

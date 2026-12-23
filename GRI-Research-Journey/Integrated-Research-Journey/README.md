@@ -1331,3 +1331,5 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 - [Societal costs, worker rights and enterprise transition](2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — source-qualified integration of environmental externalities, crash expenses, management authority, enterprise finance and autonomous transition.
 
 - [Globalization, physical AI and resilient infrastructure](2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Cross-scale synthesis of globalization, compute capital, algorithmic management, agricultural technology, mobility, human sustainability and physical resilience.
+
+- [Computational reproduction, prospective field replication and independent review](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23-replication-and-review/README.md) — AI Paradox field computational reproduction and predeclared replication/independent review packet: 210 checks, seven regression tests, eight source identities; no new observations or endorsements.
