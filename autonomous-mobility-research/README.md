@@ -177,3 +177,5 @@ This section extends the Broward Turnpike observation above. The cited sources e
 - [Societal costs, worker rights and enterprise transition](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — conditional crash-cost and emissions scenarios, exposure-adjusted safety, workforce transition and societal vs private financial accounts.
 
 - [Globalization, physical AI and resilient infrastructure](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Distinguishes conditional ODD performance from all-demand safe access; integrates coastal infrastructure, public cost and distribution analysis.
+
+- [Islamorada charging and geospatial governance](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md) — local digital participation, covered charging infrastructure reporting, vehicle sensing and distinct training/inference architecture; site financing and operations unverified.

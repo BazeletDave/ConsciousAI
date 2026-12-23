@@ -1333,3 +1333,5 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 - [Globalization, physical AI and resilient infrastructure](2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Cross-scale synthesis of globalization, compute capital, algorithmic management, agricultural technology, mobility, human sustainability and physical resilience.
 
 - [Computational reproduction, prospective field replication and independent review](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23-replication-and-review/README.md) — AI Paradox field computational reproduction and predeclared replication/independent review packet: 210 checks, seven regression tests, eight source identities; no new observations or endorsements.
+
+- [Islamorada charging and geospatial governance](2026-12-23-islamorada-charging-and-geospatial-governance.md) — Keys AI Connect Case Study 001: vote evidence, Tesla privacy and compute disclosures, public financing precedents, data governance, local resilience and H1–H5 crosswalk. No verified local installation or independent assurance.
