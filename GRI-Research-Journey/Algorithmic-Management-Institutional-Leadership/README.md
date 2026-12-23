@@ -413,3 +413,5 @@ The [integrated institutional milestone](../Integrated-Research-Journey/README.m
 ## December 23, 2026 | Corporate authority, agency and human participation
 
 [Algorithmic capital, global management and humanity](../Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) links the existing GLOBE and institutional evidence, Uber internal Vibe engineering disclosure and capital allocation through Booth's public Thunderbird finance teaching methods. Distinguishes internal employee capability from external earner decision rights, public political signaling from actual policy and prospective family benefits from unrestricted compensation. Independent GRI research, not academic endorsement or proof of intent.
+
+- [Societal costs, worker rights and enterprise transition](../Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — links the founder's historical manager analogy to functional authority, jurisdiction-specific labor rights and accountable AI governance.
