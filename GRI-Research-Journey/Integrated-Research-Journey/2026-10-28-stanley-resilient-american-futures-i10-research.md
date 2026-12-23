@@ -33,3 +33,5 @@ Potential comparison dimensions: land and ownership regimes; interstate freight 
 
 ### Evidence integrity
 The bibliography is a public source register, not evidence that the full works have been ingested or used to train models. Abstract-level or full-text claims require retrieval, rights checks, and independent reading. Keep the author's achievement distinct from course catalog listings, faculty scholarship, and GRI's independent AI-governance conclusions. No faculty or ASU endorsement is implied.
+
+- [Globalization, physical AI and resilient infrastructure](2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Connects the I-10 comparative framework and public coastal resilience evidence to safe accessible mobility, institutional governance and social resource appraisal.
