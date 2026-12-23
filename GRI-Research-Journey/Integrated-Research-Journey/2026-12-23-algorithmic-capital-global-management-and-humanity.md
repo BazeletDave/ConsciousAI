@@ -215,3 +215,5 @@ Accessed/checked December 23, 2026. SEC filings are primary corporate financial 
 ## Methodological continuation: human agency and shared value
 
 [Human agency and shared value validation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) develops the operational distinction between technical, financial and societal outcomes, provides illustrative break-even arithmetic from the existing field record, controls for regression toward the mean and early-exit selection, and identifies independent review requirements. This is a prospective analytical specification, not a completed empirical study.
+
+- [Societal costs, worker rights and enterprise transition](2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — extension from platform economics and global managerial authority to public costs, rights, entrepreneurship and transition governance.

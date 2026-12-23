@@ -1327,3 +1327,5 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 23, 2026 | Empirical reconciliation and independent review packet
 
 [AI Paradox initial field validation](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23/README.md) advances the shared-value specification with eight source-blob-checked observations, reproducible descriptive analysis, contrary evidence, censoring and denominator limitations, and scoped human review handoff. Does not establish causality, a representative global conclusion, new field results or independent assurance.
+
+- [Societal costs, worker rights and enterprise transition](2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — source-qualified integration of environmental externalities, crash expenses, management authority, enterprise finance and autonomous transition.

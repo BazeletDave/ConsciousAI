@@ -173,3 +173,5 @@ This section extends the Broward Turnpike observation above. The cited sources e
 ## December 23, 2026 | Cross-modal capital and societal participation
 
 [Algorithmic capital, global management and humanity](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) applies stakeholder capital budgeting and agency analysis to platform orchestration across ground and air modes. Distinguishes Joby's piloted electric aircraft and reported Dubai milestone from autonomous operation, commercial authorization and independently assessed safety; evaluates lifecycle resource costs, accessibility, human complementarity and value distribution. No new project or independent certification.
+
+- [Societal costs, worker rights and enterprise transition](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — conditional crash-cost and emissions scenarios, exposure-adjusted safety, workforce transition and societal vs private financial accounts.

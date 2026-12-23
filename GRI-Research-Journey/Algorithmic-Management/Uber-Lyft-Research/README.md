@@ -538,3 +538,5 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 23, 2026 | Initial empirical reconciliation and reviewer handoff
 
 [December 16–23 validation packet](Validation/2026-12-23/README.md) freezes eight source-qualified session records, honors the December 21 correction, reproduces allocation and cost sensitivities, tests the December 23 first/last completed-trip narrative against trip time, distance and receipt components, and preserves contrary evidence and nulls. Includes offline deterministic inputs, results, self-tests and the independent reviewer worksheet; no new observations, causal result or completed independent review.
+
+- [Societal costs, worker rights and enterprise transition](../../Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md) — interprets the existing field observations without adding or duplicating rides, accounts for full-system miles and safety exposure, and distinguishes managerial control from statutory classification.
