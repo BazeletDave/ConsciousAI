@@ -210,3 +210,8 @@ Accessed/checked December 23, 2026. SEC filings are primary corporate financial 
 - Existing academic foundation: [cultural interpretation and trust](../Algorithmic-Management-Institutional-Leadership/Cultural-Interpretation-Trust-and-Algorithmic-Management-2026.md) and [December 23 integrated synthesis](2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md), including Kellogg, Valentine and Christin, the ILO and longitudinal institutional references; preserve their original provenance.
 
 **Final boundary:** This is an integrated research argument linking corporate financial value, management power and the wellbeing of people who generate economic activity. It does not establish algorithmic intent, prove a global worker outcome, claim a 2026 annual return or executive profit, infer migrant status, or report an independent conclusion about AV safety. No raw personal images or records are published. No new ledger entries or duplicated announcements. Independent assurance remains pending.
+
+
+## Methodological continuation: human agency and shared value
+
+[Human agency and shared value validation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) develops the operational distinction between technical, financial and societal outcomes, provides illustrative break-even arithmetic from the existing field record, controls for regression toward the mean and early-exit selection, and identifies independent review requirements. This is a prospective analytical specification, not a completed empirical study.
