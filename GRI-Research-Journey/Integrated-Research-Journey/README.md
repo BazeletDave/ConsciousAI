@@ -1312,3 +1312,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 23, 2026 | Integrated mobility, labor capital, safety and autonomous transition
 
 [The AI Paradox: When human labor finances the transition to autonomous mobility](2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md) integrates the already reconciled December 23 Uber-only field session with corporate financial disclosures, algorithmic control, household asset sustainability, work design and safety, human contribution to mobility knowledge, hybrid fleet strategy, constrained economic alternatives, and responsible technological transition. It proposes testing an endogenous human safety benchmark against matched, fairly resourced human service; it does not attribute deliberate harm, intentional earnings compression or legal misconduct. Direct-service evening comparison is prospective. Independent assurance pending; no new research program.
+
+
+## December 23, 2026 | Algorithmic capital, global management and humanity
+
+[Algorithmic capital, global management and the future of human participation](2026-12-23-algorithmic-capital-global-management-and-humanity.md) follows the merged mobility synthesis into global worker and consumer scale, SEC financial and executive-ownership reconciliation, conditional household wealth benefits, political legitimacy, internal AI agency versus platform management, stakeholder capital budgeting and cross-modal ground-to-air orchestration. Includes comparative institutions, auditable scenario arithmetic, societal incidence and falsifiable tests. No duplicate field or announcement record, no inferred intent; independent assurance pending.

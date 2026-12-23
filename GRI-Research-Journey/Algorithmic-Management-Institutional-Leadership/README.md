@@ -408,3 +408,8 @@ The [integrated institutional milestone](../Integrated-Research-Journey/README.m
 ## November 30, 2026 | Publishing and platform economics
 
 [Comparative publishing case foundation](./2026-11-30-publishing-platform-economics-case.md) extends the existing mobility and institutional authority research to publishing royalties, visibility, costs and mission value. Financial evidence and independent validation remain pending.
+
+
+## December 23, 2026 | Corporate authority, agency and human participation
+
+[Algorithmic capital, global management and humanity](../Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) links the existing GLOBE and institutional evidence, Uber internal Vibe engineering disclosure and capital allocation through Booth's public Thunderbird finance teaching methods. Distinguishes internal employee capability from external earner decision rights, public political signaling from actual policy and prospective family benefits from unrestricted compensation. Independent GRI research, not academic endorsement or proof of intent.

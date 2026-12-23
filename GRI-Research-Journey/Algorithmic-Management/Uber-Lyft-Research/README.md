@@ -523,3 +523,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 23, 2026 | Uber exclusive field closeout and institutional synthesis
 
 [Source-reconciled morning field record](2026-12-23-uber-exclusive-field-observation.md) ($43.64 receipts, 60 recorded miles, 130 online minutes, four completed transactions) and [integrated AI Paradox synthesis](../../Integrated-Research-Journey/2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md). The synthesis advances expense-adjusted earnings, household capital, algorithmic authority, occupational safety, technology comparison, autonomous-commercialization data provenance and sustainable human participation. Distinguishes outcome, mechanism and strategic intent; preserves earlier H1–H17, no duplicated receipts or inferred evening results.
+
+
+## December 23, 2026 | Corporate finance and global worker incidence
+
+[Algorithmic capital, global management and humanity](../../Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) connects the December 23 field record to issuer-defined global scale (drivers and couriers), company and household financial boundaries, executive ownership, activity-conditioned family benefit, internal AI empowerment and driver agency. No global extrapolation, duplicate receipts or evening results; independent assurance pending.

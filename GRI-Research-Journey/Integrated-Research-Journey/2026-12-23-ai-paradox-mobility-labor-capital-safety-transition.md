@@ -227,3 +227,8 @@ Primary disclosures confirm declared corporate strategy and reported results; th
 - S18. New York City Taxi and Limousine Commission. [Driver Pay](https://www.nyc.gov/site/tlc/about/driver-pay.page) and [basis and utilization FAQs](https://www.nyc.gov/site/tlc/about/driver-pay-bases.page). Jurisdiction-specific policy design comparator.
 
 **Assurance boundary:** No raw screenshots, passenger details, immigration information, client identities, live safety intervention, new data collection program, independent verification promotion or new deployment. The December 23 field record remains authoritative for morning receipts. The synthesis is an interpretive bridge across existing GRI research and not a second transaction record.
+
+
+## Companion: corporate finance, global management and humanity
+
+[Algorithmic capital, global management and the future of human participation](2026-12-23-algorithmic-capital-global-management-and-humanity.md) develops enterprise versus household and societal valuation, dated global scale, executive compensation and equity-ownership evidence, proposed child-wealth contribution, public institutional signaling, internal AI versus platform agency, cultural/institutional comparisons and air mobility. It extends rather than replaces this document or the field ledger.

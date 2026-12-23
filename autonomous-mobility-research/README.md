@@ -168,3 +168,8 @@ This section extends the Broward Turnpike observation above. The cited sources e
 ## December 23, 2026 | Human mobility benchmark and the autonomous transition
 
 [Integrated GRI mobility, labor capital and safety synthesis](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md) links current field economics with Uber's disclosed AV commercialization, historical network mapping and separate specialized training data, hybrid weather fallback, exposure-adjusted human/ADS comparisons, full fleet costs and accountable distribution of benefits. It proposes an independent test against a safely managed, fairly compensated, matched human reference; does not negate demonstrated AV safety gains or assert intentional harm. The existing archived paper and assurance limits remain intact.
+
+
+## December 23, 2026 | Cross-modal capital and societal participation
+
+[Algorithmic capital, global management and humanity](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) applies stakeholder capital budgeting and agency analysis to platform orchestration across ground and air modes. Distinguishes Joby's piloted electric aircraft and reported Dubai milestone from autonomous operation, commercial authorization and independently assessed safety; evaluates lifecycle resource costs, accessibility, human complementarity and value distribution. No new project or independent certification.
