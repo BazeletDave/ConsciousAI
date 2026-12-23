@@ -187,3 +187,8 @@ Publication/institutional sources checked December 23, 2026; connected existing 
 7. Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at Work. *Quarterly Journal of Economics*, 140(2), 889–942. [Publisher/DOI](https://doi.org/10.1093/qje/qjae044). Published study of a specific augmentation setting; heterogeneity and transfer limits apply.
 
 **Research conclusion:** Corporate success, technical progress and societal progress are meaningfully distinct. The task of global leadership is to align them without sacrificing human agency, safety, opportunity or accountable authority. The AI Paradox is a framework for investigating when alignment fails, what produces divergence, and which institutional designs restore shared progress. The December 23 field evidence motivates that inquiry; it neither proves deliberate manipulation nor establishes the theory at global scale. Continue the existing research with independently auditable evidence, explicit counterexamples and disciplined interpretation.
+
+
+## December 23, 2026 | Initial descriptive validation run
+
+The [December 16–23 empirical reconciliation packet](../Algorithmic-Management/Uber-Lyft-Research/Validation/2026-12-23/README.md) applies this method retrospectively to eight defined field records. The completed-ride receipt decline narrows materially on reported trip-hour and receipt-component denominators; the comparison is not an earnings-cap test. Direct and Uber gross recorded-mile versus reported-hour comparisons point in different directions. Frozen inputs, code, results and reviewer checklist are published; independent assurance remains pending.
