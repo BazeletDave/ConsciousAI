@@ -548,3 +548,7 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## Physical AI contributor governance | December 23, 2026
 
 [Human labor as training infrastructure](2026-12-23-physical-ai-contributor-governance.md) compares wearable recording compensation, documented rights over accepted data, review and effective work time with existing mobility research. Source-qualified documentary comparison only; actual earnings and substitution outcomes remain unverified. Independent review pending.
+
+## December 23, 2026 | Keys AI Connect Case Study 001: infrastructure governance
+
+[Islamorada charging and geospatial governance](../../Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md) records the contributor screenshot baseline, Tesla fleet learning and privacy disclosures, NVIDIA training/inference distinction, external public financing precedents, and prospective resilience and data-governance questions. No new ride records, verified local award, deployment or independent assurance.
