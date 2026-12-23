@@ -108,3 +108,19 @@ The new technical mechanism is automated visual inspection linked to damage asse
 * Preserve authorized, minimized evidence and access controls. No new collection of customer identifiers or private rental records, no testing against live billing systems, and no finding of unlawful conduct or independently established reliability is made here.
 
 **GRI analytical connection:** Successful performance against familiar tests must be distinguished from independently established reliability. Even accurate visual detection is not sufficient assurance that a financial claim is properly attributed, authorized, proportionate and contestable. This is the same institutional authority question examined in the original Hertz policy analysis, the AI Paradox and algorithmic management research. Independent review remains pending.
+
+
+### Congressional oversight evidence | December 23, 2026
+
+**R8. Primary Senate correspondence.** US Senator Richard Blumenthal (D-Connecticut) identified Hertz Global Holdings and its partner UVeye Inc. in his initial inquiry concerning rental return AI inspection, announced [August 27, 2025](https://www.blumenthal.senate.gov/newsroom/press/release/icymi-blumenthal-demands-answers-from-hertz-about-ai-rental-car-inspections). The [December 9, 2026 signed follow-up letter](https://www.blumenthal.senate.gov/imo/media/doc/20261209_follow-up_letter_to_hertz_re_ai_rental_scanning_finalpdf.pdf), announced [December 10](https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-seeks-update-from-hertz-on-ai-scanners-in-rental-car-inspection-process), requests a written response by January 8, 2027. Retrieved December 23, 2026.
+
+The December letter identifies several concrete assurance questions:
+
+* Deployment: the senator attributes to Hertz an earlier report of 11 airport locations and plans for 45 additional locations through 2026; actual installations remain to be established.
+* Reliability: the senator requests the underlying data and methods for Hertz's previously cited approximately 3% false positive rate, including whether it remains current. No definition, denominator, independent replication or confidence interval is established by the letter.
+* Financial assessment: justification and calculation of fees, total scanner-initiated claims, appeal counts, claim outcomes, discounts and discrepancies with employee inspection.
+* Procedural fairness: when an employee reviews a claim, when a consumer may reach a human reviewer, how conflicting human and machine findings are handled, and whether paired initial and final images are provided.
+
+**Evidence boundary:** The signed letter is primary evidence of congressional oversight and the questions asked, not independent confirmation of the allegations or company-provided figures it cites. It is not an adjudication, enforcement action, finding of unlawful conduct, or new statutory requirement. The response deadline is a request; as of intake, no response to this latest letter has been verified. Do not infer that the broadcast's $609.85 amount or BBB statistics were validated by Congress.
+
+**GRI connection:** These documented questions overlap directly with the original essay's recommendations on transparency, human oversight, consumer appeals, vendor accountability and data integrity. The appropriate next evidence checkpoint is the requested January 8, 2027 response, if publicly available. Record the company's answers, methods, denominators and limitations separately from independent validation. No new research project, regulatory finding or independent certification is inferred.
