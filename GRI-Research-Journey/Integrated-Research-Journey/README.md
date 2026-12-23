@@ -1317,3 +1317,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 23, 2026 | Algorithmic capital, global management and humanity
 
 [Algorithmic capital, global management and the future of human participation](2026-12-23-algorithmic-capital-global-management-and-humanity.md) follows the merged mobility synthesis into global worker and consumer scale, SEC financial and executive-ownership reconciliation, conditional household wealth benefits, political legitimacy, internal AI agency versus platform management, stakeholder capital budgeting and cross-modal ground-to-air orchestration. Includes comparative institutions, auditable scenario arithmetic, societal incidence and falsifiable tests. No duplicate field or announcement record, no inferred intent; independent assurance pending.
+
+
+## December 23, 2026 | AI Paradox: human agency and shared value validation
+
+[Human agency and shared value validation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) operationalizes the existing eight dimensions with paired institutional and human outcomes, uncertainty-aware classifications, an endogenous human benchmark decomposition, field-ledger break-even sensitivity, prospective regression-to-the-mean and censoring controls, cross-sector counterexamples and scoped independent review gates. Extends PR #306 and #307; no new field receipts, model, theory registry, deployment or causal finding.

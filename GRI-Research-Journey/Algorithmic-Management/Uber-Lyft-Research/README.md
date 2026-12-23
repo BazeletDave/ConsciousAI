@@ -528,3 +528,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 23, 2026 | Corporate finance and global worker incidence
 
 [Algorithmic capital, global management and humanity](../../Integrated-Research-Journey/2026-12-23-algorithmic-capital-global-management-and-humanity.md) connects the December 23 field record to issuer-defined global scale (drivers and couriers), company and household financial boundaries, executive ownership, activity-conditioned family benefit, internal AI empowerment and driver agency. No global extrapolation, duplicate receipts or evening results; independent assurance pending.
+
+
+## December 23, 2026 | Testing human agency and distributional divergence
+
+[Integrated AI Paradox validation specification](../../Integrated-Research-Journey/2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) uses the existing December 23 ledger as a descriptive anchor, adds break-even sensitivity and prospective marginal-offer analysis (regression toward the mean, trip mix, demand, early logout and selection), and distinguishes safe matched human and automated references. No duplicated transactions, new evening result, causal attribution or legal determination.

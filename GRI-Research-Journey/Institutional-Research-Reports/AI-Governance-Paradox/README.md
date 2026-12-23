@@ -46,3 +46,8 @@ The original 22-page institutional report and its exhibits remain unchanged. Dav
 Both continuations use evidence-status distinctions and comparative institutional analysis; the sustainability note additionally outlines empirical measures and falsifiable propositions. Neither asserts that AI caused the reported Binance incident or that historical FTX valuation counterfactuals were realized assets.
 
 * [Empirical Validation Protocol: Custody, Intertemporal Justice and Resilience (30 October 2026)](EMPIRICAL-VALIDATION-PROTOCOL-2026-10-30.md) — evidence register, operational measures, source hierarchy and independent validation gates.
+
+
+## December 23, 2026 | Human agency and shared value validation
+
+[Integrated AI Paradox validation specification](../../Integrated-Research-Journey/2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) extends existing institutional measures and intertemporal justice protocols through paired human and organizational outcomes, comparative authority, distribution and contestability, falsifiable rival explanations and evidence gates. Existing frozen synthetic instruments are unchanged; no independent certification or new study asserted.
