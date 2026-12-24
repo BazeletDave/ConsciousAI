@@ -552,3 +552,7 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 23, 2026 | Keys AI Connect Case Study 001: infrastructure governance
 
 [Islamorada charging and geospatial governance](../../Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md) records the contributor screenshot baseline, Tesla fleet learning and privacy disclosures, NVIDIA training/inference distinction, external public financing precedents, and prospective resilience and data-governance questions. No new ride records, verified local award, deployment or independent assurance.
+
+## December 24, 2026 | Direct mobility holiday field closeout
+
+[Reconciled direct field record and adjacent Uber comparison](2026-12-24-keys-ai-connect-field-observation.md): one reported cash receipt of $240.00, 259 full-cycle odometer miles including an empty return, $15.01 fuel purchase and $224.99 receipts less fuel. Gross $0.9266 per recorded mile versus $0.7273 in the December 23 Uber session; the two-mile intervening odometer gap remains unallocated. Closing clock and hourly calculations are conditional; cost scenarios, noncommensurate time boundaries, selection and route differences are explicitly qualified. No client details, duplicated transactions, definitive profitability, matched experimental result or independent assurance.
