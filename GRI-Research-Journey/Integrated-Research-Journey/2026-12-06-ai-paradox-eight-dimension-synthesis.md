@@ -274,3 +274,21 @@ Platform terms, vendor policy, technical controls, corporate governance, statuto
 ## December 23, 2026 | Human agency and shared value validation
 
 [Methodological continuation](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md): candidate paired indicators for the eight existing dimensions, shared progress versus divergence classifications, evidence boundaries and non-compensatory safeguards. Distinguishes observed association, mechanism, intent and independently assured outcomes; cross-sector and contrary evidence retained. No new dimensions or composite certification index.
+
+## December 23, 2026 | One Stage Before and reflexive assurance
+
+Founder directed consolidation of the existing [generational institutional learning criteria](#generational-institutional-learning--candidate-assurance-milestones), [institutional succession test](2026-12-14-g20-institutional-accountability.md#institutional-succession-test--december-15-2026), and [purpose of the performance](faculty-public-scholarship-ai-paradox-crosswalk.md#the-purpose-of-the-performance-from-chessboard-to-civilization) crosswalk. These already cover the eight dimensions; do not create another score, dimension, experiment or research program.
+
+**GRI discussion formulation (founder directed, AI assisted synthesis):**
+
+> The continuity of the research must never depend upon the permanence of any particular machine, institution or individual.
+
+This is a normative design aspiration derived from [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md), not a claim that GRI has achieved independence from its legal, financial, human or technical dependencies. The point is to preserve authorized access, correction, dissent and legitimate succession across foreseeable transitions. Independence is accountable interdependence with demonstrable alternatives, not the elimination of all dependency.
+
+### Reflexive evidence boundary
+
+The same discipline used to assess external institutions applies to GRI. For each claim, record its scope, evidence owner, dated version, contrary evidence and independent review status. Automated checks can establish specified workflow results; a successful merge establishes repository integration; deployment checks can establish a reported release status; an externally observed service response can establish bounded availability at the observation time. None substitutes for independent scholarly appraisal, empirical reproduction, tested restoration or lawful stewardship. Repeated agreement between AI assistants using overlapping sources does not establish independence.
+
+**Concrete repository observation:** [PR 325](https://github.com/BazeletDave/ConsciousAI/pull/325) was confirmed merged at commit `07a5ddbac3e24395c8d98c52da2bdab033b6bda7`. The GitHub Actions push run query on December 23 returned four completed successful workflows: GRI Collection Publication Integrity, GRI Official Policy Monitor, Research rights and security checks, and GRI Research Quality Gate. This is version specific workflow metadata, not a fresh execution by GRI reviewers, proof of production availability, an exhaustive rights audit, independent academic review, or demonstrated institutional succession. No restoration or successor handover test was performed in this update.
+
+An authorized successor must be able not only to retrieve the research but also to reconstruct its provenance, identify a material disagreement, propose a documented correction and obtain legitimate review without relying on the original assistant. Apply the existing continuity acceptance criteria and preserve negative results. The capability to retain information does not establish authority to act on it. No change to original manuscripts, frozen assurance artifacts, permissions, infrastructure, research hypotheses or review mandates. The [academic integrity and rights policy](../Research-Governance/ConsciousAI-Research-Systems/ACADEMIC_INTEGRITY_AND_RIGHTS_POLICY.md) remains binding; no academic identifiers or restricted material included.
