@@ -1370,3 +1370,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 24, 2026 | Uber agentic institutional transformation and shared value
 
 [Source-qualified year-end extension](2026-12-24-uber-agentic-institutional-transformation.md) reconciles Uber's dated engineering, skills, security, benchmark and business workflow disclosures with the executive's new year-end account and stated exploration of potential external commercialization in 2027. Connects One Stage Before, the AI Paradox shared-value specification, the existing mobility field observations and Case Study 001. Later scale figures require direct source authentication; no launch, worker impact mechanism, duplicate field evidence, causal finding or independent assurance.
+
+
+## December 24, 2026 | Miami Cybercab passenger observation
+
+[Firsthand researcher-reported passenger evidence and institutional authority](2026-12-24-miami-cybercab-passenger-observation.md) records one qualitative Miami Cybercab ride report with seven minimized visual evidence entries, Tesla rider guidance, existing subscription dependencies and the NHTSA self-certification inquiry. Relates to One Stage Before, AI Paradox, mobility economics and Case Study 001. Ride date, fare, duration, operating/supervision mode and original media provenance remain unverified; no driver ledger transaction or independent performance assurance added.

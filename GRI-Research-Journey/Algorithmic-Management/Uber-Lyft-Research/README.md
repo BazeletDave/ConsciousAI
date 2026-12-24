@@ -561,3 +561,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 24, 2026 | Uber agentic institutional transformation
 
 [Documentary integration and evidence register](../../Integrated-Research-Journey/2026-12-24-uber-agentic-institutional-transformation.md) preserves the earlier corporate snapshots, identifies year-end metric verification gaps, examines agent-supported business workflow and possible enterprise-platform commercialization, and connects to the existing December 23 and 24 observations and Case Study 001. No new or duplicated transactions, matched experimental result, inferred driver pay mechanism or independent assurance.
+
+
+## December 24, 2026 | Miami Cybercab passenger observation: comparative context
+
+[One qualitative researcher-reported Cybercab passenger experience and seven visual evidence entries](../../Integrated-Research-Journey/2026-12-24-miami-cybercab-passenger-observation.md) advances institutional control and passenger experience comparisons relevant to Keys AI Connect Case Study 001. Fare, duration, trip date, actual operating mode and supervision are not established. No new driver receipt, full-cycle mileage, matched comparison, verified safety exposure, or independent assurance.
