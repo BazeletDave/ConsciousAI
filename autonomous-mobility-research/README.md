@@ -179,3 +179,8 @@ This section extends the Broward Turnpike observation above. The cited sources e
 - [Globalization, physical AI and resilient infrastructure](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md) — Distinguishes conditional ODD performance from all-demand safe access; integrates coastal infrastructure, public cost and distribution analysis.
 
 - [Islamorada charging and geospatial governance](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md) — local digital participation, covered charging infrastructure reporting, vehicle sensing and distinct training/inference architecture; site financing and operations unverified.
+
+
+## December 24, 2026 | Miami Cybercab cabin and passenger observation
+
+[Firsthand passenger report and visual evidence register](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-miami-cybercab-passenger-observation.md) documents seven supplied views, model-level rider controls and the distinction between physical ownership, operational permission, passenger agency and independent assurance. The reported experience is not a measured safety exposure or verified driverless trip; the private originals and identifiers remain excluded. Existing contractual research and the archived paper are preserved.
