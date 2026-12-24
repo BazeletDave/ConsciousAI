@@ -129,6 +129,24 @@ Primary text: Anjelina Belakovskaia, [*From Deep Blue to deep learning*](https:/
 
 This comparison connects the existing [AI Paradox capability and authority distinction](2026-12-15-ai-paradox-capability-authority.md), [historical governance synthesis](2026-10-21-algorithmic-governance-living-research.md), [eight dimension synthesis](2026-12-06-ai-paradox-eight-dimension-synthesis.md), and [institutional assurance framework](../Research-Governance/Tiger-Legacy/INSTITUTIONAL-ASSURANCE-FRAMEWORK-v1.md). The research formulation preserved on December 18 distinguishes successful performance against familiar tests from independently established reliability. It is a GRI discussion proposition, not a quotation attributed to Belakovskaia or the Deep Blue developers.
 
+#### The purpose of the performance: from chessboard to civilization
+
+The eleventh principle of [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md#the-twelve-principles-of-one-stage-before) states: “We must never confuse the perfection of the instrument with the purpose of the performance.” The manuscript's [freedom to interrupt the performance](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md#the-freedom-to-interrupt-the-performance) further locates continuity within adaptability, legitimacy and revocability. The chessboard is a useful contrast, not an empirical model of society.
+
+| Level | Governing question | Distinct criteria |
+| --- | --- | --- |
+| Chessboard | Can the system succeed under predetermined rules? | Defined objective, lawful moves, observable result within the task. |
+| Institution | Are its objectives and delegated decisions justified, accountable and correctable? | Provenance, independently evaluated outcomes, authorization, meaningful recourse and effective revocation. |
+| Civilization | Can future generations reconsider, amend or reject the objectives and rules they inherit? | Human dignity, freedom, meaningful alternatives, distribution of opportunity and institutional resilience; no single optimization metric captures these values. |
+
+An institution may improve a performance measure without improving the lives of those affected. Conversely, evidence of successful augmentation, equitable benefits, effective correction and sustained human agency would challenge a strong divergence claim. The [existing human agency and shared value validation record](2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md) supplies candidate paired indicators; retain its counterevidence, non-compensatory safeguards and scope limitations rather than creating a new index or hypothesis.
+
+**GRI discussion formulation, December 23, 2026 (founder directed, AI assisted interpretive synthesis):**
+
+> The ultimate responsibility of global leadership is not merely to teach humanity how to win within an intelligent system, but to preserve humanity’s authority to question, change and, when necessary, reject the rules of that system.
+
+This is a normative synthesis of the existing *One Stage Before* principles and the AI Paradox, not a quotation from Belakovskaia, a claim of priority, a new empirical result, or an amendment to the original twelve principles. The previously cited technical and faculty publications provide historical context, not validation of the GRI normative proposition. All interpretations remain open to independent criticism. Apply the [academic integrity and rights policy](../Research-Governance/ConsciousAI-Research-Systems/ACADEMIC_INTEGRITY_AND_RIGHTS_POLICY.md); no academic identifiers, restricted materials or implied institutional endorsement.
+
 #### Questions for scholarly dialogue
 
 1. How should educators distinguish improved AI assisted output from improvements in independent judgment, particularly when the learner encounters an unfamiliar problem?
