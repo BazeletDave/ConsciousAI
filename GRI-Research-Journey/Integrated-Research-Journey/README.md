@@ -1375,3 +1375,7 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 24, 2026 | Miami Cybercab passenger observation
 
 [Firsthand researcher-reported passenger evidence and institutional authority](2026-12-24-miami-cybercab-passenger-observation.md) records one qualitative Miami Cybercab ride report with seven minimized visual evidence entries, Tesla rider guidance, existing subscription dependencies and the NHTSA self-certification inquiry. Relates to One Stage Before, AI Paradox, mobility economics and Case Study 001. Ride date, fare, duration, operating/supervision mode and original media provenance remain unverified; no driver ledger transaction or independent performance assurance added.
+
+## December 24, 2026 | Mobility ownership, operational authority and independent remedy
+
+[Documentary comparison of ownership, subscription and service rights](2026-12-24-mobility-ownership-control-remedy.md) adds primary purchase agreement transfer and repurchase provisions, distinct private and commercial permissions, Florida ADS operator attribution and network insurance, current Lyft terms and Uber's described appeal channel. An authority ledger crosswalk separates use, transfer, monetization and independent remedy without duplicating the Miami ride, modifying the field protocol or asserting enforceability, commercial authorization or independent assurance. Review pending.

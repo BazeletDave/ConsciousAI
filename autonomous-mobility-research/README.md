@@ -184,3 +184,7 @@ This section extends the Broward Turnpike observation above. The cited sources e
 ## December 24, 2026 | Miami Cybercab cabin and passenger observation
 
 [Firsthand passenger report and visual evidence register](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-miami-cybercab-passenger-observation.md) documents seven supplied views, model-level rider controls and the distinction between physical ownership, operational permission, passenger agency and independent assurance. The reported experience is not a measured safety exposure or verified driverless trip; the private originals and identifiers remain excluded. Existing contractual research and the archived paper are preserved.
+
+## December 24, 2026 | Mobility ownership, control and remedy
+
+[Documentary authority comparison](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-mobility-ownership-control-remedy.md) differentiates asset title, actual operating permission, authorized commercial use, service access, independent remedy and Florida's statutory operator and insurance distinctions. No new ride, validated fleet cost or performance claim. Independent review pending.
