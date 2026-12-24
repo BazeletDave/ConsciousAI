@@ -556,3 +556,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 24, 2026 | Direct mobility holiday field closeout
 
 [Reconciled direct field record and adjacent Uber comparison](2026-12-24-keys-ai-connect-field-observation.md): one reported cash receipt of $240.00, 259 full-cycle odometer miles including an empty return, $15.01 fuel purchase and $224.99 receipts less fuel. Gross $0.9266 per recorded mile versus $0.7273 in the December 23 Uber session; the two-mile intervening odometer gap remains unallocated. Closing clock and hourly calculations are conditional; cost scenarios, noncommensurate time boundaries, selection and route differences are explicitly qualified. No client details, duplicated transactions, definitive profitability, matched experimental result or independent assurance.
+
+
+## December 24, 2026 | Uber agentic institutional transformation
+
+[Documentary integration and evidence register](../../Integrated-Research-Journey/2026-12-24-uber-agentic-institutional-transformation.md) preserves the earlier corporate snapshots, identifies year-end metric verification gaps, examines agent-supported business workflow and possible enterprise-platform commercialization, and connects to the existing December 23 and 24 observations and Case Study 001. No new or duplicated transactions, matched experimental result, inferred driver pay mechanism or independent assurance.

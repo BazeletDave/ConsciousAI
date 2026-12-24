@@ -1365,3 +1365,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 24, 2026 | Global mobility, trade and institutional authority working paper
 
 [The AI Paradox of Global Mobility: Uber, Rivian, BYD and the Limits of Territorial Governance](2026-12-24-ai-paradox-global-mobility-working-paper.md) consolidates the existing institutional development, capital, platform economics, legal and Florida mobility evidence into a standalone publication candidate. Includes the December 22 enrolled H.R. 8730 text and explicit enactment-status cutoff, comparative regulatory analysis, testable propositions and societal implications. Author revision, independent scholarly, legal and technical review and refreshed legal status are required before publication; no frozen evidence or assurance status changes.
+
+
+## December 24, 2026 | Uber agentic institutional transformation and shared value
+
+[Source-qualified year-end extension](2026-12-24-uber-agentic-institutional-transformation.md) reconciles Uber's dated engineering, skills, security, benchmark and business workflow disclosures with the executive's new year-end account and stated exploration of potential external commercialization in 2027. Connects One Stage Before, the AI Paradox shared-value specification, the existing mobility field observations and Case Study 001. Later scale figures require direct source authentication; no launch, worker impact mechanism, duplicate field evidence, causal finding or independent assurance.
