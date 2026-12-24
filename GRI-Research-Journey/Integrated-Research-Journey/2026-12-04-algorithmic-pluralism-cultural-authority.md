@@ -12,7 +12,7 @@ These positions overlap. Compare operational outcomes rather than infer leaders'
 
 ## Academic synthesis
 House et al. (2004), Culture, Leadership, and Organizations: The GLOBE Study of 62 Societies; Meyer (2014), The Culture Map; Kellogg, Valentine and Christin (2020), Algorithms at Work: The New Contested Terrain of Control, Academy of Management Annals 14(1), 366–410, doi:10.5465/annals.2018.0174; Orlikowski (1992), The Duality of Technology, Organization Science 3(3), 398–427. These are conceptual foundations; no claim of scholarly endorsement.
-Graduate learning in TAM 582 motivates questions about power distance, uncertainty avoidance, collectivism, trust, communication and disagreement. Do not publish classroom interview records, participant identifiers or attributed findings without research-use permission. Classroom interviews are not a representative national sample and do not establish AI outcomes.
+Published cross cultural leadership scholarship and graduate level academic foundations motivate questions about power distance, uncertainty avoidance, collectivism, trust, communication and disagreement. Do not publish classroom interview records, participant identifiers or attributed findings without research-use permission. Classroom interviews are not a representative national sample and do not establish AI outcomes.
 
 ## Operational crosswalk
 Compare stated objectives with observable decision rights, economic incentives, cultural accommodation, explanation, appeal, portability, delegation expiry and remediation. Distinguish development-tool use, runtime integration, infrastructure dependency and actual data transmission. Establish each relationship separately.
