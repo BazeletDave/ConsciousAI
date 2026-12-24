@@ -151,7 +151,7 @@ Field log extension (optional columns in future sessions, not historical backfil
 - USDA NIFA [precision agriculture innovation](https://www.nifa.usda.gov/about-nifa/blogs/usda-sbir-funded-innovation-advances-precision-agriculture), public funded example.
 
 ### Physical foundations and economic appraisal
-- ASU University City Exchange [Resilient American Futures academic road trip](https://universitycityexchange.asu.edu/academic-offerings/cgf-194), official curriculum context; [Ten Across course](https://10across.org/course/), CGF 110 listing. Preserve the distinctions between program offerings, founder participation and endorsement.
+- ASU University City Exchange [Ten Across educational program](https://10across.org/course/), public curriculum context. Preserve the distinctions between program offerings, founder participation and endorsement.
 - Monroe County [Resiliency and Keys Roads Plan](https://www.monroecounty-fl.gov/803/Resiliency) and [county roads vulnerability analysis](https://www.keysroadsplan.com/home), regional vulnerability and plans; not specific trip verification.
 - NOAA [high tide flooding](https://oceanservice.noaa.gov/facts/high-tide-flooding.html) and [Key West station 8724580](https://tidesandcurrents.noaa.gov/stationhome.html?id=8724580), local observation source when dates/time and geography permit.
 - NHTSA [Automated Driving Systems 2.0: A Vision for Safety](https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/13069a-ads2.0_090617_v9a_tag.pdf), voluntary 2017 ODD guidance; not safety certification.

@@ -14,6 +14,8 @@
 7. Do not present a self-reported reviewer attestation as verified independent review, or heuristic evidence scores as proof of factual accuracy.
 8. Any uncertainty about copyright, course licensing, academic rules, human-subject protections or authorization means **hold publication** and seek appropriate permission or institutional guidance.
 
+9. Public GRI materials must omit academic course numbers, section identifiers, individual enrollment and term schedules, grades for individual assignments, assessment details, and private academic correspondence. Use disciplinary context and citations to published scholarship instead. Public catalog availability does not override this publication minimization rule. Check proposed public changes and generated summaries for these identifiers and restricted material before release. Preserve legitimate bibliographic identifiers such as journal volumes, DOIs and publication dates.
+
 ## Mandatory release review
 Before merging research content into a public release, a designated human steward records: source and rights basis; permitted use; attribution; confidentiality/consent; academic-integrity check; institution-endorsement check; evidence status; and explicit publication authorization. Missing documentation means **not approved**.
 
