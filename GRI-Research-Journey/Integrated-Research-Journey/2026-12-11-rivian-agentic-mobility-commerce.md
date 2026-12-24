@@ -34,3 +34,18 @@ Assess authorization boundaries, revocation, erroneous transactions, model hando
 3. NIST, AI Risk Management Framework 1.0 (2023), DOI: 10.6028/NIST.AI.100-1 (methodological reference).
 
 Public source analysis only. No confidential GRI records, participant identifiers, or institutional endorsement claims. No deployed collector, signed ledger entry, or independent replication is asserted.
+
+
+## December 24, 2026 | Capital realization validation
+
+Follow-through from [merged PR 333](https://github.com/BazeletDave/ConsciousAI/pull/333). The March 18 [Rivian Form 8-K](https://www.sec.gov/Archives/edgar/data/1874178/000110465926031794/tm269292d1_8k.htm) documented the USD 300 million subscription subject to closing conditions; the March 31 [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000035/rivn-20260331.htm) still described it as expected. Rivian's September 30 [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm), under Uber Subscription Agreement and financing cash flows, reports that it received USD 300 million in May 2026 in exchange for approximately 20 million Class A shares, with the price determination based on USD 15.34 per share. It reports up to USD 950 million dependent on four remaining milestones and applicable conditions.
+
+| Investment stage | USD millions | Status |
+| --- | ---: | --- |
+| Initial subscription | 300 | Recipient's SEC filing reports received May 2026 |
+| Remaining conditional milestone investment | 950 | Up to stated amount; not realized in cited disclosure |
+| Maximum announced investment | 1,250 | 300 + 950; not cash on hand or additional funding |
+| Received share of maximum | 24% | 300 / 1,250 × 100 |
+
+This updates the earlier conditional initial-payment evidence status; SEC-hosted issuer filings are evidence of reported receipt, not an independent audit of transaction records. Do not treat remaining milestones as paid, financial closing as autonomous deployment, equity capital as vehicle purchase expenditure, or the initial announced R2 plan as confirmed driverless operation. Subsequent payments and achievement of milestone-specific quality conditions require further dated disclosures; verified vehicle deliveries, service authorization, safety exposure and workforce outcomes remain separate gates. Preserve the December event record and technology terminology. No new project, GRI field data, safety certification, independent assurance or causal employment finding.
+

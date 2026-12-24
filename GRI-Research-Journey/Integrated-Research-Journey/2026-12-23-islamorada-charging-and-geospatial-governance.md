@@ -168,3 +168,60 @@ Accessed December 23, 2026. Public documentary sources; no full copies embedded.
 - S36 Florida Keys Electric Cooperative, [PURPA determination certified resolution](https://www.fkec.com/wp-content/uploads/Determination-Resolution-PURPA-10_30_2023-Executed.pdf), October 30, 2023, pp.2–3, visually inspected scanned pages.
 
 **Assurance status:** This supplement remains source-qualified documentary evidence, not independent approval. No live leaderboard update, Islamorada Tesla award, signed local station agreement, station usage, field results, or grant expenditure verification. No further source collection schedule or procurement action initiated.
+
+
+## 9. December 24 | Documentary validation: service volume, wait times and period-aligned finance
+
+**Status:** Bounded extension following [PR 333](https://github.com/BazeletDave/ConsciousAI/pull/333), merge `56192adac8ecd7d4533a977248356f37abab7ae3`. This extracts aggregate historical Freebee reports previously identified as candidate Exhibit C evidence; no new GRI field observation, participant-level data, new grant, procurement contact, independent verification of underlying transactions or generalizable causal estimate.
+
+### Source and reconciliation
+
+Village RFP 26-03 [Exhibit C, December 2025 report, PDF p. 141](https://www.islamorada.fl.us/DocumentCenter/View/5325/RFP-26-03-with-Exhibits?bidId=#page=141) reproduces a monthly operating series January 2024 to December 2025. Transcribe the two count series once per month from that chart; do not add passengers to completed rides. Crosscheck the overlapping 23 months with [November report, PDF p. 136](https://www.islamorada.fl.us/DocumentCenter/View/5325/RFP-26-03-with-Exhibits?bidId=#page=136), and the December count against the December report's summary. These are overlapping operator reports distributed by the Village, not independent measurement of the underlying trips. Only aggregate factual counts are reproduced, not charts or passenger details.
+
+| Month | 2024 rides | 2024 passengers | 2025 rides | 2025 passengers |
+| --- | ---: | ---: | ---: | ---: |
+| Jan | 2407 | 3781 | 3305 | 4846 |
+| Feb | 2361 | 3541 | 3264 | 4947 |
+| Mar | 2507 | 3954 | 3478 | 5330 |
+| Apr | 2235 | 3428 | 3113 | 4415 |
+| May | 2373 | 3265 | 3478 | 4892 |
+| Jun | 2265 | 3301 | 3320 | 4550 |
+| Jul | 2429 | 3576 | 3590 | 5054 |
+| Aug | 2751 | 3913 | 3358 | 4630 |
+| Sep | 2875 | 4120 | 3072 | 3943 |
+| Oct | 3093 | 4369 | 3249 | 4297 |
+| Nov | 3358 | 4785 | 3093 | 4161 |
+| Dec | 3200 | 4533 | 3543 | 4741 |
+
+| Period or metric | Computed result |
+| --- | ---: |
+| Calendar 2024 completed rides / reported passengers | 31,854 / 46,566 |
+| Calendar 2025 completed rides / reported passengers | 39,863 / 55,806 |
+| Year-on-year completed ride growth | 25.14% |
+| Year-on-year passenger count growth | 19.84% |
+| Reported passengers per completed ride, 2024 / 2025 | 1.4619 / 1.3999 |
+| Fiscal year Oct 2024–Sep 2025 completed rides / reported passengers | 39,629 / 56,294 |
+
+Arithmetic: sum each monthly series separately; growth = (2025 total / 2024 total − 1) × 100; count per ride = passenger total / completed ride total. Fiscal-year denominator = October–December 2024 plus January–September 2025. Twelve months per calendar year and per fiscal period, no duplicated rows. Passenger counts are reported journeys, not unique people, passenger-miles or occupancy over distance. Year-on-year changes do not establish the effect of any grant, vehicle make, algorithm or policy; demand, service hours, coverage and other changes are unresolved.
+
+### Municipal fiscal reconciliation: projection is not realized expenditure
+
+Village [Resolution 25-09-86 FY2025–26 final budget, PDF p. 28 / printed p. 22](https://www.islamorada.fl.us/DocumentCenter/View/4824/25-09-86_FY25-26-Final-Budget_?bidId=#page=28), Transportation Fund line 103-1200-541-01, reports FY2024–25 Freebee budget USD 553,400 and September 30 projected balance USD 553,320; line 103-334-002 lists corresponding FDOT grant budget USD 276,700 and projected balance USD 276,660. FY2025–26 budget figures are USD 553,330 and USD 276,665 respectively; no fiscal 2026 actuals asserted. This budget preserves projections, not an audited final cash ledger or a new award. Use the aligned FY2024–25 denominator rather than calendar 2025 volumes for the following ratios.
+
+| FY2024–25 projected line item normalized by operator reported fiscal-year counts | USD |
+| --- | ---: |
+| Freebee projected expenditure | 553,320 |
+| FDOT projected grant revenue | 276,660 |
+| Difference (projected expense less projected grant revenue) | 276,660 |
+| Projected expenditure per completed ride (553,320 / 39,629) | 13.96 |
+| Projected expenditure per passenger journey (553,320 / 56,294) | 9.83 |
+| Projected state grant revenue per completed ride (276,660 / 39,629) | 6.98 |
+| Projected state grant revenue per passenger journey (276,660 / 56,294) | 4.91 |
+
+The difference is an arithmetic remainder, not a verified taxpayer cost or financing-source attribution. No final disbursement, contract invoice, settlement, total social resource cost, vehicle operating cost, fares or actual subsidy per ride established. Do not add these annual projected lines to the previously recorded G2M67 cumulative ceiling. Costs not captured by the vendor line, including incremental municipal electricity or administrative costs, and receipts/reimbursements must be separately reconciled; do not double count included expenses. The reported municipal service spans a historically free period and is not equivalent to private airport transfers or platform trips.
+
+### Access and contrary evidence
+
+September 2025 [operator summary, PDF p. 126](https://www.islamorada.fl.us/DocumentCenter/View/5325/RFP-26-03-with-Exhibits?bidId=#page=126) reports 3,072 completed rides, 305 in its 30+ minute waiting bin, and a 15.68 minute average request-to-pickup. December reports 3,543 rides, 783 in its 30+ bin and a 19.95 minute average. The five reported waiting-time bin counts sum exactly to the completed total in each month (September 1,113 + 694 + 461 + 499 + 305 = 3,072; December 908 + 615 + 509 + 728 + 783 = 3,543). The corresponding completed-ride 30+ share rises from 9.93% to 22.10%, a 12.17 percentage-point descriptive difference. It does not measure wait among failed/canceled requests, causality, service quality generally, or overall demand fulfillment. Increased volume can coexist with longer waits in selected periods; seasonality, service availability, request mix and data definitions remain possible explanations. Do not assume this relationship persists across all months.
+
+**Next acceptance gate:** retrieve executed contract, fiscal-year final expense/grant receipts and fare records, deduplicated total requests (including canceled/unserved), actual service hours, full documented costs and consistent accessibility measures. Recalculate period-aligned actual amounts and cost per ride only after reconciling definitions, accounting basis and source provenance. No same-period comparable Uber/Keys AI Connect service sample established. Keep evidence separate from frozen operator field ledgers and existing assurance classification; no independent review or new field replication completed.
