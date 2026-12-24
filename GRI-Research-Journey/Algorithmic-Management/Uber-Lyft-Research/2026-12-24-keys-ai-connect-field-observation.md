@@ -80,3 +80,44 @@ This observation extends [human agency and shared value validation](../../Integr
 Keep the [frozen December 16–23 validation packet](Validation/2026-12-23/README.md) and [prospective replication protocol](Validation/2026-12-23-replication-and-review/README.md) unchanged. Treat this as a separately dated descriptive observation, not a completed matched pilot. In subsequent naturally occurring sessions, prospectively capture matched time windows, trip opportunities including rejected/canceled, full duty and online clocks, occupied/pickup/empty/repositioning miles, breaks, contextual demand, fare components, actual attributable fuel and toll costs, and client acquisition and administration time. Record stopping rules and account for selection and censoring without inducing unsafe operation. Use stable anonymized evidence IDs, predeclared cost definitions and privately controlled client evidence. Verify the closing clock before using elapsed-hour calculations; verify receipt and platform evidence independently before increasing assurance status.
 
 Independent reviewer checklist: reconcile the one cash receipt and one fuel purchase against controlled evidence; confirm interval and intervening two-mile gap; establish clock and expense scope; recalculate formulas and sensitivity boundaries; inspect for duplicated transactions and personal information; assess confounding and contrary evidence. No new source collection, software/deployment change, cumulative earnings assertion, causal inference, legal determination or independent assurance is claimed.
+
+## 6. Post-merge robustness check | Channel choice is not channel superiority
+
+Date: December 24, 2026. This bounded retrospective sensitivity uses the already published [December 16–23 frozen validation inputs](Validation/2026-12-23/inputs.json) (blob `fcbefe6afddd68186be8dbcc1eab1a06653db881`) and [results](Validation/2026-12-23/results.json) (blob `b9ebd817cc7b674cd3601895ff649639e910cd39`), and the original December 24 record as merged in [PR 330](https://github.com/BazeletDave/ConsciousAI/pull/330), commit `6d385798fb24f5e0e1c129a94a63798ec1908c2c`, file blob `1c797e9941b2aad752d5118a3d9b6d7aa2ac8198`. The existing packet remains frozen and unchanged. This is not a new observation, new research project, prospective replication or independent review.
+
+### Inclusion and contrary evidence
+
+For this narrow recorded-mile diagnostic, include all frozen direct rows with both reported direct receipts and a reported odometer interval (December 16 and December 22), the single Uber-exclusive row (December 23), and the separately dated December 24 reported direct closeout. The retrospective rule limits denominator and receipt-attribution ambiguity rather than selecting favorable results. It is not preregistered, a matched sample or a basis for population inference.
+
+Exclude December 17 from this table because its opening mileage is a prior-close proxy, and December 19 because receipt timing and the recorded interval are incompletely aligned. Neither is deleted or treated as a failed outcome. December 20 has unclassified receipt composition; both December 21 records have mixed activity and/or partial allocation boundaries. The two-mile gap before December 24 is unallocated. No hours are pooled, and December 24's closing clock remains unconfirmed. No new Lyft-only interval exists in this comparison.
+
+| Existing evidence ID | Reported receipts (USD) | Recorded miles | Gross USD/recorded mile | Difference from Uber gross rate |
+|---|---:|---:|---:|---:|
+| GRI-KAC-2026-12-16-01 | 150.00 | 220 | 0.6818 | -6.26% |
+| GRI-KAC-2026-12-22-01 | 170.00 | 267 | 0.6367 | -12.46% |
+| GRI-ALM-2026-12-23-01 | 43.64 | 60 | 0.7273 | Reference |
+| GRI-KAC-2026-12-24-01 | 240.00 | 259 | 0.9266 | +27.40% |
+
+Per-mile ratios are computed as reported receipts divided by recorded miles. Relative differences use unrounded ratios: (direct rate / Uber gross rate - 1) × 100. The observed direct rates span 0.6367 to 0.9266 USD per recorded mile, an approximately 0.2899 USD spread. The single Uber gross observation falls inside this range: two direct observations are below it and one is above it. The same ordering holds if Uber's known 1.74 toll reimbursement is removed (41.90 / 60 = 0.6983); direct receipts are not comparably itemized. This retains inconvenient as well as favorable observations. Neither three direct sessions nor one Uber session constitutes a channel ranking, evidence of a causal gain from switching or an estimate of the distribution of earnings.
+
+### Common inclusive vehicle-cost hurdle
+
+The [original cost protocol](2026-12-01-cumulative-mobility-economics.md) and December 23 comparison use illustrative inclusive cost scenarios; retain 0.40 and 0.70 USD per recorded mile for this focused diagnostic. Report remaining modeled dollars per mile, not unequal session-level totals or hourly compensation. For each row, modeled residual per recorded mile = reported receipt rate minus assumed inclusive vehicle cost rate. For Uber, show both gross and known-reimbursement-excluded receipt boundaries; for direct, only the unitemized gross receipt boundary is available.
+
+| Evidence session and receipt boundary | At 0.40 USD/mile | At 0.70 USD/mile |
+|---|---:|---:|
+| Dec 16 direct, reported | 0.2818 | -0.0182 |
+| Dec 22 direct, reported | 0.2367 | -0.0633 |
+| Dec 23 Uber, gross | 0.3273 | 0.0273 |
+| Dec 23 Uber, excluding known toll reimbursement | 0.2983 | -0.0017 |
+| Dec 24 direct, reported | 0.5266 | 0.2266 |
+
+The sign reversal in the Uber 0.70 scenario demonstrates why even a small reimbursement matters near modeled break-even. At that assumed rate two reported direct intervals have negative modeled residuals, while the December 24 direct interval remains positive before all unallocated costs and labor compensation. This is not an assertion that any vehicle actually costs 0.70/mile, that net income is positive or negative, or that a particular wage or legal status applies. Do not deduct previously reported fuel purchases a second time. Full labor time, toll debits, capital allocations, overhead, demand and route mix remain unresolved.
+
+### Governance and eligibility for the next research gate
+
+The relevant institutional question is whether the human operator has a practical outside option, usable information and discretion to protect labor and household vehicle capital, not whether one channel is categorically optimal. The observed direct-service dispersion matters to the existing AI Paradox: channel access may increase agency while still permitting economically adverse trips. The December 23 stopping decision and December 24 direct booking establish an observed choice in this case, not causally proven changes in the allocation system or guaranteed access for other workers.
+
+Apply the [prospective replication and independent review protocol](Validation/2026-12-23-replication-and-review/README.md) without alteration to previously frozen data or selection rules. Record planned attempts before outcomes; compare only service/time/region/route conditions with meaningful common support, and preserve unmatched intervals and early exits rather than filling gaps or accepting unsafe work. Prioritize complete duty clocks, itemized expense evidence, full-cycle and occupied distance, client coordination time, and reported receipts; treat missing fields as missing. Evaluate outside-option availability and viability separately from modeled economics. If common support cannot be established, retain descriptive comparisons without a treatment-effect or universal channel superiority claim.
+
+Post-merge check: GitHub metadata confirmed PR 330 merged and all four push workflows at `6d385798fb24f5e0e1c129a94a63798ec1908c2c` completed successfully (Research Quality Gate, Official Policy Monitor, Collection Publication Integrity, Research rights and security checks). Successful repository checks establish workflow completion, not authentic financial records, independent academic assurance or validation of an algorithmic explanation. This supplement reproduces arithmetic on existing records and adds no transactions, private client details, cumulative receipts or definitive duration. Independent review remains pending.
