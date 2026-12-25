@@ -1389,3 +1389,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Institutional mobility distribution and financial governance
 
 [Institutional mobility distribution and financial governance](2026-12-25-institutional-mobility-distribution-and-financial-governance.md) compares documented Tesla commercial inquiry and consumer booking constraints with Waymo enterprise programs and Ramp receipt integration, Uber Central and Autonomous Solutions, and market specific fleet partnerships. Applies complementary asset theory and separates availability, actual service, expense matching and independent assurance. No new ride, contract, deployment or ledger change.
+
+
+## December 25, 2026 | Connected infrastructure, societal authority and human agency
+
+[Connected infrastructure, societal authority and human agency](2026-12-25-ai-paradox-connected-infrastructure-societal-authority.md) extends the existing AI Paradox framework from capability and mobility distribution to sensing, authorized data flows, delegated action, societal authority and human agency. Distinguishes Tesla issuer disclosures, regional BYD listings, congressional enrolled legislation and scoped connected product data rights from actual implementation. Applies existing H1 to H5 and the One Stage Before foundation; no new study, field evidence, espionage allegation or independent assurance.
