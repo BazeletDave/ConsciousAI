@@ -104,3 +104,5 @@ Do not make causal claims from descriptive case comparisons. For quantitative wo
 
 
 - [Natural capital, mobility emissions and public authority](../../Integrated-Research-Journey/2026-12-25-natural-capital-mobility-emissions-public-authority.md) further distinguishes tax, legally permissible private market value, conditional development, ecosystem services and fiscal exposure; sources official historical crash and municipal investment records and synthetic equal-distance emissions scenarios. Private property provenance, current title, entitlement and site-specific ecological effects remain unverified; no new field record or assurance.
+
+- [Coastal resilience, capital allocation, consent and risk incidence](../../Integrated-Research-Journey/2026-12-25-coastal-resilience-capital-consent-and-risk-incidence.md) adds the county's dated Stillwright Point risk and design decision, comparative capital/operating obligations, consent/affordability and insurance boundaries, and safeguards for prospective AI-supported decision making. No private property data or actual site-level effects, funding decision, project approval or independent assurance.

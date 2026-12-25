@@ -1,0 +1,260 @@
+{
+  "title": "Coastal resilience, capital allocation, consent and risk incidence",
+  "as_of": "2026-12-25",
+  "base_commit": "014adb58bb1512b8348b9584eadca24177e77f15",
+  "classification": "Bounded documentary and arithmetic extension; independent review pending",
+  "source_locks": [
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-natural-capital-mobility-emissions-public-authority.md",
+      "blob_sha": "d03ecfa8d769f64fa445a8aa7d75215e91039961"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-natural-capital-mobility-emissions-public-authority.json",
+      "blob_sha": "7944764c8c48b16e5382313f950206256b51cf15"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md",
+      "blob_sha": "f892863846f5a623360f1fc7f1af70d08affa7a5"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-autonomous-mobility-risk-fiscal-incidence.md",
+      "blob_sha": "427657e3c691cfb17d71198095dda5db6ad90fc7"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-political-economy-insurance-public-authority.md",
+      "blob_sha": "3cdf231e6e27c06c01153f51b239945e618cf6b1"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-18-ai-paradox-financial-sustainability-extension.md",
+      "blob_sha": "0951b1a68d922cb901c5d14f917cc03a751865c8"
+    },
+    {
+      "path": "GRI-Research-Journey/Institutional-Research-Reports/AI-Governance-Paradox/SUSTAINABILITY-RESILIENCE-INTERTEMPORAL-JUSTICE-EXTENSION.md",
+      "blob_sha": "e26bf0ae7895acd5f2a303f98b043eefde27e2cb"
+    },
+    {
+      "path": "GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md",
+      "blob_sha": "7ad27182af06b9b5223ad9732d47e6f76b8dff64"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-24-keys-ai-connect-field-observation.md",
+      "blob_sha": "424c67c1089885de56f69585f578f70a7d33c7e4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "C01",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/25532/CDBG-MIT-Stillwright-Application-09-10-2020#page=2",
+      "scope": "2020 CDBG-MIT application: about 170 homes, 1.5 miles, $21,054,047 request; road access, saltwater vehicle damage and no natural infrastructure included.",
+      "limit": "Application, not an award, current census, engineering performance or realized losses.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C02",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/37476#page=134",
+      "scope": "County roadway vulnerability assessment: Stillwright Point hotspot, Blackwater Lane, drainage, shoreline stabilization and mangroves.",
+      "limit": "Regional planning assessment, not current parcel delineation, project design or causal site attribution.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C03",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/38389/FY2026---Adopted-Operating-and-Capital-Budget-Book#page=23",
+      "scope": "Adopted FY2026 budget: Stillwright Point engineering/design nearly complete, $39 million project figure, 50% grant funding for design; termination upon completion of grant-funded design following resident request.",
+      "limit": "Budget statement is not final completion, construction authorization, amount spent or comparable project scope to 2020.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C04",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/38389/FY2026---Adopted-Operating-and-Capital-Budget-Book#page=489",
+      "scope": "CIP: separate Stillwright Mill & Pave project 318-27054; $1m FY26 and $1.6m FY27 programmed, $2.6m total.",
+      "limit": "Programmed capital is not disbursement, proof of completion or flood mitigation substitute.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C05",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/41185/MC_Winston-Waterways-Presentation-final-2102026?bidId=#page=42",
+      "scope": "Feb 10, 2026 Winston presentation: $14,859,975 state and $36,644,277 federal potential funding; early construction estimate $50.5m; 239 parcels; preliminary O&M $382,500 plus $64,776 administration annually.",
+      "limit": "Dated design-stage figures, not an executed award, assessment roll, guaranteed rate or actual expense.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C06",
+      "url": "https://monroecounty-fl.gov/1412/Winston-Waterways-Road-Elevation-Resilie",
+      "scope": "June 2026 county update: final-design estimate $51,076,085; potential grants about $51.5m subject to federal BCA; FDEM submission May 24; vote after bids; maintenance not covered by construction grants.",
+      "limit": "Status as described in dated source; subsequent approvals, final bids, project scope or assessments not established.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C07",
+      "url": "https://www.monroecounty-fl.gov/1413/Big-Coppitt-Road-Elevation-Resiliency-Ad",
+      "scope": "June 2026 county update: $85,867,616 estimated cost, $84.5m potential conditional grants; FDEM submission May 27.",
+      "limit": "Rounded potential grant cap, no actual shortfall, assessment, subsequent vote or final award established.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C08",
+      "url": "https://monroecounty-fl.gov/1401/MSBU-Neighborhood-Improvement-Program",
+      "scope": "Official neighborhood improvement program: property-owner support threshold, public hearings; living shoreline and drainage eligibility categories; potential grants and capital/annual operating assessments.",
+      "limit": "Program summary, not full ordinance or legal advice, not confirmation of any specific project eligibility.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C09",
+      "url": "https://monroecounty-fl.gov/FormCenter/Engineering-and-Roads-26/Preliminary-MSBU-Interest-Application-112",
+      "scope": "County preliminary interest form: threshold, possible repayment of county advance and hardship deferral.",
+      "limit": "Read-only source review; no application submitted, eligibility or deferral validated.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C10",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/41199/Monroe_County_Report_2026#page=13",
+      "scope": "County 2026 annual report: CRS Class 3, 35% reduction referenced for 10,977 NFIP policyholders in unincorporated county.",
+      "limit": "Dated report, not current policy-specific premium, future project-generated savings or all property coverage.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C11",
+      "url": "https://www.monroecounty-fl.gov/902/Flooding",
+      "scope": "County general flooding webpage states 25% discount.",
+      "limit": "Conflicting source vintages; confirm effective CRS status and policy eligibility before use.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C12",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema-nfip-community-rating-system-discount-faq-09-2024.pdf#page=2",
+      "scope": "FEMA CRS FAQ September 2024: Class 3 maximum 35% and coverage exclusions/limits.",
+      "limit": "Historical guidance; no individual premium calculation or guarantee.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C13",
+      "url": "https://www.gao.gov/products/gao-23-105977",
+      "scope": "GAO NFIP discussion of risk-based premiums and affordability.",
+      "limit": "National policy evidence, not a local damage or insurance quote.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C14",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_policy-206-23-001-bca-discount-rate-and-streamlined-approaches_april-24-2024.pdf#page=1",
+      "scope": "FEMA 2024 BCA policy cited 3.1% discount rate.",
+      "limit": "Historical policy reference; current applicable methodology or eligibility not determined.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C15",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_hma_guide_062024.pdf#page=149",
+      "scope": "FEMA 2024 HMA guide references 7% in its BCA discussion.",
+      "limit": "Historical material only; rates used as sensitivity assumptions, not current agency instructions.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C16",
+      "url": "https://www.floridajobs.org/community-development/community-planning/areas-of-critical-state-concern-program/city-of-key-west-and-the-florida-keys-areas/florida-keys-hurricane-evacuation",
+      "scope": "FloridaCommerce: 24-hour permanent resident evacuation planning objective.",
+      "limit": "A planning objective, not a measured clearance time or approval.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C17",
+      "url": "https://floridadep.gov/sites/default/files/Resilient%20Florida%20Program%20Implementation%20Scoring%20Criteria%20Guidance%202026%20web.pdf#page=10",
+      "scope": "DEP implementation scoring guidance: vulnerability and critical assets, multiple flood sources.",
+      "limit": "Program criteria, not an award or determination for this site.",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "C18",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "scope": "NIST AI RMF 1.0: Govern, Map, Measure, Manage; affected communities.",
+      "limit": "Voluntary framework, not legal authority, evidence of local AI deployment or an assurance certification.",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "calculations": {
+    "winston": {
+      "estimate_usd": 51076085,
+      "preliminary_annual_om_usd": 447276,
+      "parcels_dated": 239,
+      "equal_annual_om_usd": 1871.45,
+      "equal_monthly_om_usd": 155.95,
+      "february_potential_grant_usd": 51504252,
+      "capital_gap_sensitivity": [
+        {
+          "assumed_unfunded_share": 0,
+          "unfunded_usd": 0,
+          "simple_equal_one_time_usd_per_parcel": 0
+        },
+        {
+          "assumed_unfunded_share": 0.1,
+          "unfunded_usd": 5107608.5,
+          "simple_equal_one_time_usd_per_parcel": 21370.75
+        },
+        {
+          "assumed_unfunded_share": 0.2,
+          "unfunded_usd": 10215217,
+          "simple_equal_one_time_usd_per_parcel": 42741.49
+        }
+      ],
+      "annual_social_break_even": [
+        {
+          "years": 20,
+          "assumed_real_discount_rate": 0.031,
+          "annual_gross_benefit_usd": 3912210.4
+        },
+        {
+          "years": 20,
+          "assumed_real_discount_rate": 0.07,
+          "annual_gross_benefit_usd": 5268497.1
+        },
+        {
+          "years": 30,
+          "assumed_real_discount_rate": 0.031,
+          "annual_gross_benefit_usd": 3086936.78
+        },
+        {
+          "years": 30,
+          "assumed_real_discount_rate": 0.07,
+          "annual_gross_benefit_usd": 4563314
+        }
+      ]
+    },
+    "big_coppitt": {
+      "estimate_usd": 85867616,
+      "rounded_potential_grants_usd": 84500000,
+      "illustrative_difference_usd": 1367616
+    },
+    "illustrative_crs": [
+      {
+        "hypothetical_eligible_premium_usd": 2000,
+        "maximum_class3_discount_usd": 700
+      },
+      {
+        "hypothetical_eligible_premium_usd": 4000,
+        "maximum_class3_discount_usd": 1400
+      },
+      {
+        "hypothetical_eligible_premium_usd": 6000,
+        "maximum_class3_discount_usd": 2100
+      }
+    ]
+  },
+  "assumptions": [
+    "Mixed date sensitivity uses June Winston design estimate and February preliminary annual O&M and parcel count; not a forecast or actual assessment.",
+    "Constant real annual avoided social losses and costs, upfront capex, 20 or 30 years, no salvage, no inflation, no financing costs or cost growth; 3.1% and 7% illustrative not current BCA eligibility rates.",
+    "Uniform equal allocation purely arithmetic; no assessment roll, financing, exemptions, benefit apportionment or hardship determinations.",
+    "CRS percentages hypothetical on eligible premium components only, not incremental benefit of project."
+  ],
+  "missing": [
+    "Current project award/contract/actual expenditure and construction acceptance",
+    "Current governing ordinance, assessment roll, voting outcome and property-specific legal eligibility",
+    "Current CRS class/effective date and policy-level eligible premium",
+    "Independent parcel survey and environmental baseline, counterfactual hydrology and avoided losses",
+    "Current route-specific continuity, accessible alternatives, actual operator cost and household burden",
+    "Evidence any county decision used AI"
+  ],
+  "guardrails": [
+    "No new field activity or project",
+    "No private property images, parcel ID, owner/trust, private customer or valuation details",
+    "No site eligibility or rights, title, valuation, allegation, legal determination, procurement or funding recommendation",
+    "No assurance upgrade or agency AI deployment claim"
+  ]
+}
