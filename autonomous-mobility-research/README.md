@@ -188,3 +188,8 @@ This section extends the Broward Turnpike observation above. The cited sources e
 ## December 24, 2026 | Mobility ownership, control and remedy
 
 [Documentary authority comparison](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-mobility-ownership-control-remedy.md) differentiates asset title, actual operating permission, authorized commercial use, service access, independent remedy and Florida's statutory operator and insurance distinctions. No new ride, validated fleet cost or performance claim. Independent review pending.
+
+
+## December 25, 2026 | Cybercab and institutional mobility adoption
+
+[Cybercab institutional mobility and responsibility](../GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-cybercab-institutional-mobility-adoption.md) distinguishes factory capacity, realized production, commercial fleet authorization, institutional service procurement, insurance and regulatory responsibility, and rival providers. Six December 25 resubmissions were byte-identical to six earlier photos; preserve the one reported experience and seven original visual entries. No new ride, receipts, proven universal adoption or independent assurance.

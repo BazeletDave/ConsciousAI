@@ -566,3 +566,8 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 24, 2026 | Miami Cybercab passenger observation: comparative context
 
 [One qualitative researcher-reported Cybercab passenger experience and seven visual evidence entries](../../Integrated-Research-Journey/2026-12-24-miami-cybercab-passenger-observation.md) advances institutional control and passenger experience comparisons relevant to Keys AI Connect Case Study 001. Fare, duration, trip date, actual operating mode and supervision are not established. No new driver receipt, full-cycle mileage, matched comparison, verified safety exposure, or independent assurance.
+
+
+## December 25, 2026 | Case Study 001: institutional mobility adoption
+
+[Cybercab institutional mobility and responsibility](../../Integrated-Research-Journey/2026-12-25-cybercab-institutional-mobility-adoption.md) distinguishes factory capacity, realized production, commercial fleet authorization, institutional service procurement, insurance and regulatory responsibility, and rival providers. Six December 25 resubmissions were byte-identical to six earlier photos; preserve the one reported experience and seven original visual entries. No new ride, receipts, proven universal adoption or independent assurance.
