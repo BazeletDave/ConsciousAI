@@ -1,0 +1,361 @@
+{
+  "title": "Autonomous mobility: safety dividend, fiscal incidence and public capacity",
+  "as_of": "2026-12-25",
+  "base_commit": "3553c0ec096ed0261178bde8dbb7fa2086b6f568",
+  "source_locks": [
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/README.md",
+      "blob_sha": "4eb529c26c60318052a6c12fd774b2ec0922f94a"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-political-economy-insurance-public-authority.md",
+      "blob_sha": "3cdf231e6e27c06c01153f51b239945e618cf6b1"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-political-economy-insurance-public-authority.json",
+      "blob_sha": "437d4f46b54fca43e25c91db051a552a7ab55877"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-institutional-dependency-sovereignty-liability.md",
+      "blob_sha": "7f7a7cd885f91d6b3e5cadaaa37850b144a1e152"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md",
+      "blob_sha": "f892863846f5a623360f1fc7f1af70d08affa7a5"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-human-agency-and-shared-value-validation.md",
+      "blob_sha": "9fc96a76452b7e7286d6429576111fa1892c7d9f"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-mobility-labor-capital-safety-transition.md",
+      "blob_sha": "1fc36ff6c57189d5a03c813cca08a3afcaa0be6b"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md",
+      "blob_sha": "77c6272b6f2bf7d4a8294effcc59ee0a9cc4b90f"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-12-autonomous-mobility-economics.md",
+      "blob_sha": "a701fd3c8d9062c1cd471aeff1f1c05c7de05f48"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/README.md",
+      "blob_sha": "f748d947f99e191ee78b49aeac3c23e4c37128a4"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-24-keys-ai-connect-field-observation.md",
+      "blob_sha": "424c67c1089885de56f69585f578f70a7d33c7e4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "F01",
+      "issuer": "Swiss Re",
+      "title": "220 million autonomous miles, 10 December 2026",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "limit": "Public summary of reinsurer-led analysis; full whitepaper link leads to registration form, not reviewed, raw benchmark unavailable"
+    },
+    {
+      "id": "F02",
+      "issuer": "Waymo",
+      "title": "Swiss Re collaboration, 10 December 2026",
+      "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "limit": "Partner account, exposure dates, regional weighting and claim definitions; not independent replication"
+    },
+    {
+      "id": "F03",
+      "issuer": "Waymo",
+      "title": "Swiss Re study, 19 December 2024",
+      "url": "https://waymo.com/blog/2024/12/new-swiss-re-study-waymo/",
+      "limit": "Earlier cumulative exposure and claim counts; no addition to 2026 cumulative sample"
+    },
+    {
+      "id": "F04",
+      "issuer": "NHTSA",
+      "title": "Standing General Order on Crash Reporting",
+      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+      "limit": "Public reporting limitations and changed 2025 rules; no normalized ranking"
+    },
+    {
+      "id": "F05",
+      "issuer": "FHWA",
+      "title": "FY2024 FE-9 highway trust fund attribution",
+      "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/highway_statistics_2024_fe9.pdf",
+      "limit": "Table FE-9 sheet 2; Florida attributed federal receipts, not state collections or allocation"
+    },
+    {
+      "id": "F06",
+      "issuer": "CBO",
+      "title": "June 2026 Highway Trust Fund baseline, p. 2",
+      "url": "https://www.cbo.gov/system/files/2026-06/51300-2026-06-highwaytrustfund.pdf",
+      "limit": "Actual FY2025 account receipts/outlays, projection conditional on baseline assumptions"
+    },
+    {
+      "id": "F07",
+      "issuer": "CBO",
+      "title": "Highway Trust Fund status, June 16 2026",
+      "url": "https://www.cbo.gov/publication/62409",
+      "limit": "Financing outlook; conditional future exhaustion, not causally assigned to EVs or AVs"
+    },
+    {
+      "id": "F08",
+      "issuer": "Florida DOR",
+      "title": "2026 fuel tax rate TIP 25B05-05, Exhibit B",
+      "url": "https://www.floridarevenue.com/taxes/tips/Documents/TIP_25B05-05.pdf",
+      "limit": "Monroe rate applicable to gasoline, including inspection fee; no allocation assertion"
+    },
+    {
+      "id": "F09",
+      "issuer": "IRS",
+      "title": "Publication 510, December 2025",
+      "url": "https://www.irs.gov/publications/p510",
+      "limit": "Gasoline excise rate; taxable events and exceptions"
+    },
+    {
+      "id": "F10",
+      "issuer": "Singapore Ministry of Transport",
+      "title": "Parliamentary reply, March 3 2026",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/criteria-for-implementation-timeline-of-distance-based-charging-under-erp-2-0/",
+      "limit": "No immediate plans for distance-based charging; intended assessment of workforce effects"
+    },
+    {
+      "id": "F11",
+      "issuer": "Singapore Ministry of Transport",
+      "title": "Parliamentary reply, November 6 2023",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-safeguarding-personal-data-under-next-generation-erp-system/",
+      "limit": "Dated administrative statement about use and protection"
+    },
+    {
+      "id": "F12",
+      "issuer": "Singapore LTA",
+      "title": "ERP 2 current FAQ",
+      "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/ERP/erp-2-0.html",
+      "limit": "Current text retrieved December 25 distinguishes aggregate planning and identifiable enforcement, with statutory access; no actual access audit"
+    },
+    {
+      "id": "F13",
+      "issuer": "China transport ministry Q&A (Tibet Autonomous Region government republication)",
+      "title": "September 2026 Road Law consultation draft explanation",
+      "url": "https://www.xizang.gov.cn/xwzx_406/bmkx/202609/t20260908_557147.html",
+      "limit": "Chinese text reprinted on government portal; proposed funding arrangements, not established enactment or realized outlay"
+    },
+    {
+      "id": "F14",
+      "issuer": "BLS",
+      "title": "Taxi drivers, shuttle drivers and chauffeurs occupational outlook",
+      "url": "https://www.bls.gov/ooh/transportation-and-material-moving/taxi-drivers-and-chauffeurs.htm",
+      "limit": "2025 employment and wage bases differ; 2025–35 projections are forecasts"
+    },
+    {
+      "id": "F15",
+      "issuer": "BLS",
+      "title": "May 2025 OEWS technical notes",
+      "url": "https://www.bls.gov/oes/current/oes_tec.htm",
+      "limit": "Wage and salary survey excludes self-employed workers and is not net rideshare earnings"
+    },
+    {
+      "id": "F16",
+      "issuer": "FTA",
+      "title": "Demand-responsive service requirements",
+      "url": "https://www.transit.dot.gov/what-are-requirements-demand-responsive-service",
+      "limit": "Scope of applicable transit partnership service equivalence requirements; not blanket determination for private providers"
+    },
+    {
+      "id": "F17",
+      "issuer": "Monroe County",
+      "title": "Special Needs Registry",
+      "url": "https://www.monroecounty-fl.gov/148/Special-Needs-Registry",
+      "limit": "Public planning and communication procedures; not actual capacity or authorization for GRI"
+    },
+    {
+      "id": "F18",
+      "issuer": "Monroe County",
+      "title": "2022 Comprehensive Emergency Management Plan, Annex II",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/13905/Emergency-Management-Comprehensive-Emergency-Preparedness-CEMP-2022-PDF?bidId=#page=141",
+      "limit": "Historical planning documentation of US 1 evacuation bus system; current incident directives supersede"
+    }
+  ],
+  "documentary_observations": {
+    "swiss_re_2026": {
+      "source_ids": [
+        "F01",
+        "F02"
+      ],
+      "miles": 220700000,
+      "exposure_start": "2019-01-01",
+      "exposure_end": "2026-03-31",
+      "regions": [
+        "Atlanta",
+        "Austin",
+        "Los Angeles",
+        "Phoenix",
+        "San Francisco Bay Area"
+      ],
+      "property_damage_claim_frequency_reduction_pct": 93.7,
+      "bodily_injury_claim_frequency_reduction_pct": 95.2,
+      "limitation": "Public summary and partner account; cumulative sample, ZIP-based insured comparison, no underlying claims, severity distributions, full methodology or independent GRI replication; not national or Tesla evidence"
+    },
+    "swiss_re_2024": {
+      "source_ids": [
+        "F03"
+      ],
+      "miles": 25300000,
+      "property_damage_claims": 9,
+      "bodily_injury_claims": 2,
+      "expected_human_property_damage": 78,
+      "expected_human_bodily_injury": 26,
+      "limitation": "Earlier cumulative snapshot, not additive with later study; claim counts not adjudicated fault"
+    },
+    "federal_receipts_florida_2024": {
+      "source_ids": [
+        "F05"
+      ],
+      "usd": 2436864000,
+      "limit": "FHWA estimates federal HTF receipts attributable to users, not money received by Florida"
+    },
+    "cbo": {
+      "source_ids": [
+        "F06",
+        "F07"
+      ],
+      "highway_receipts_2025_m": 38889,
+      "transit_receipts_2025_m": 5314,
+      "highway_outlays_2025_m": 58582,
+      "transit_outlays_2025_m": 16234,
+      "combined_receipts_2025_m": 44203,
+      "combined_outlays_2025_m": 74816,
+      "outlays_less_receipts_excluding_interest_and_transfers_m": 30613,
+      "limit": "Receipts excluding interest; gap not balance drawdown, taxes forgone or AV-caused"
+    },
+    "florida_monroe_gasoline_tax_fee_per_gallon": {
+      "source_ids": [
+        "F08"
+      ],
+      "value": 0.44025
+    },
+    "federal_gasoline_excise_per_gallon": {
+      "source_ids": [
+        "F09"
+      ],
+      "value": 0.184
+    },
+    "bls": {
+      "source_ids": [
+        "F14",
+        "F15"
+      ],
+      "employment_2025": 455700,
+      "employment_projected_2035": 497100,
+      "projected_growth_rounded_pct": 9,
+      "median_wage_2025_usd": 37960,
+      "annual_openings_projected": 55900,
+      "limit": "Employment projection and wage survey differ; wage excludes self-employed, openings include replacement, not new jobs or rideshare take-home"
+    }
+  },
+  "risk_scenarios": {
+    "classification": "Synthetic arithmetic, no local or provider estimates; r relative frequency per total mile, k equal-service total VMT multiplier, s relative mean incurred severity",
+    "rows": [
+      {
+        "label": "Equal exposure, equal severity",
+        "r": 1,
+        "k": 1,
+        "s": 1,
+        "relative_claim_count": 1,
+        "relative_claim_cost": 1,
+        "severity_break_even": 1
+      },
+      {
+        "label": "Frequency halves; extra vehicle miles",
+        "r": 0.5,
+        "k": 1.25,
+        "s": 1,
+        "relative_claim_count": 0.625,
+        "relative_claim_cost": 0.625,
+        "severity_break_even": 1.6
+      },
+      {
+        "label": "Frequency halves; extra miles and doubled severity",
+        "r": 0.5,
+        "k": 1.25,
+        "s": 2,
+        "relative_claim_count": 0.625,
+        "relative_claim_cost": 1.25,
+        "severity_break_even": 1.6
+      },
+      {
+        "label": "Frequency 20% lower; half again as many miles",
+        "r": 0.8,
+        "k": 1.5,
+        "s": 1,
+        "relative_claim_count": 1.2000000000000002,
+        "relative_claim_cost": 1.2000000000000002,
+        "severity_break_even": 0.8333333333333333
+      },
+      {
+        "label": "Frequency half; extra miles offset by smaller severity",
+        "r": 0.5,
+        "k": 1.5,
+        "s": 0.75,
+        "relative_claim_count": 0.75,
+        "relative_claim_cost": 0.5625,
+        "severity_break_even": 1.3333333333333333
+      }
+    ]
+  },
+  "fiscal_scenarios": {
+    "classification": "Hypothetical million gasoline miles replaced by EV service; illustrative arithmetic only; not actual tax loss, proposed/ enacted fee or full fiscal incidence",
+    "rows": [
+      {
+        "gasoline_baseline_total_miles": 1000000,
+        "mpg": 25,
+        "ev_total_miles_multiplier": 1,
+        "charging_billable_fraction": 0.6,
+        "gasoline_gallons": 40000,
+        "florida_combined_tax_fee_usd": 17610,
+        "federal_excise_usd": 7360,
+        "selected_gross_combined_tax_fee_usd": 24970,
+        "equivalent_all_ev_vehicle_mile_cents": 2.497,
+        "equivalent_billable_ev_vehicle_mile_cents": 4.161666666666666
+      },
+      {
+        "gasoline_baseline_total_miles": 1000000,
+        "mpg": 25,
+        "ev_total_miles_multiplier": 1.25,
+        "charging_billable_fraction": 0.6,
+        "gasoline_gallons": 40000,
+        "florida_combined_tax_fee_usd": 17610,
+        "federal_excise_usd": 7360,
+        "selected_gross_combined_tax_fee_usd": 24970,
+        "equivalent_all_ev_vehicle_mile_cents": 1.9975999999999998,
+        "equivalent_billable_ev_vehicle_mile_cents": 3.329333333333333
+      },
+      {
+        "gasoline_baseline_total_miles": 1000000,
+        "mpg": 40,
+        "ev_total_miles_multiplier": 1,
+        "charging_billable_fraction": 0.6,
+        "gasoline_gallons": 25000,
+        "florida_combined_tax_fee_usd": 11006.25,
+        "federal_excise_usd": 4600,
+        "selected_gross_combined_tax_fee_usd": 15606.25,
+        "equivalent_all_ev_vehicle_mile_cents": 1.560625,
+        "equivalent_billable_ev_vehicle_mile_cents": 2.6010416666666667
+      },
+      {
+        "gasoline_baseline_total_miles": 1000000,
+        "mpg": 40,
+        "ev_total_miles_multiplier": 1.25,
+        "charging_billable_fraction": 0.6,
+        "gasoline_gallons": 25000,
+        "florida_combined_tax_fee_usd": 11006.25,
+        "federal_excise_usd": 4600,
+        "selected_gross_combined_tax_fee_usd": 15606.25,
+        "equivalent_all_ev_vehicle_mile_cents": 1.2485,
+        "equivalent_billable_ev_vehicle_mile_cents": 2.080833333333333
+      }
+    ]
+  },
+  "field_records_added": 0,
+  "independent_assurance": "pending"
+}
