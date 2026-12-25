@@ -1403,3 +1403,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Community lifelines and verified service continuity
 
 [Community lifelines and verified service continuity](2026-12-25-community-lifelines-verified-service-continuity.md) and its [source-locked evidence crosswalk](2026-12-25-community-lifelines-verified-service-continuity.json) audit four existing mobility episodes without creating new field records. Distinguishes physical reopening, functional service restoration, human choice, ecological function and verified digital readiness. Reconciles bounded arithmetic, explicitly incomplete denominators and recovery clocks; primary FEMA, NIST and FHWA methods are planning context. No independent assurance or production changes.
+
+
+## December 25, 2026 | Institutional dependency, sovereignty and liability
+
+[Institutional dependency, sovereignty and the allocation of liability](2026-12-25-institutional-dependency-sovereignty-liability.md) and its [structured review crosswalk](2026-12-25-institutional-dependency-sovereignty-liability.json) operationalize seven decision rights across six bounded existing documentary applications and seven unexecuted tabletop scenarios. Separates legal authority, supplier control, actual insurance, data jurisdiction, functional substitution, effective recovery and remedy. Primary US, Florida, Brazilian, Israeli (indexed scope), EU and NIST sources; no new field evidence, actual tests, contract, adjudication or independent assurance.

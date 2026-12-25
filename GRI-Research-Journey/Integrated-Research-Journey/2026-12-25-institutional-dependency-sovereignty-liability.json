@@ -1,0 +1,391 @@
+{
+  "schema": "gri-institutional-dependency-review-crosswalk-v1",
+  "as_of": "2026-12-25",
+  "source_commit": "444b6b7fba7983c43765ffd3c20621ac5c57c3ea",
+  "status": "research candidate; independent review pending",
+  "scope": "Existing documentary case boundaries and proposed tabletop questions only; no execution, field data, contracts or liability determinations.",
+  "null_semantics": "No established outcome in this bounded review; not failure, zero or an adverse inference.",
+  "sources": {
+    "continuity": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md",
+      "blob_sha": "f892863846f5a623360f1fc7f1af70d08affa7a5"
+    },
+    "connected": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-ai-paradox-connected-infrastructure-societal-authority.md",
+      "blob_sha": "2c748f2508bbbcc6968341ac15d4ffdd296ca13b"
+    },
+    "adoption": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-cybercab-institutional-mobility-adoption.md",
+      "blob_sha": "19b7d2376d9a972ad9e6117cbfba32b114232397"
+    },
+    "dependency": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-20-third-party-dependency-independent-assurance.md",
+      "blob_sha": "4f6aebcf27a553ee39cdea2de991dd20d31745ce"
+    },
+    "normalization": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-10-normalization-algorithmic-authority-societal-dependency.md",
+      "blob_sha": "7718902bc58ff99fc6b7df7a068dd51c9e4560cb"
+    },
+    "comparative": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-united-states-comparative-intelligence.md",
+      "blob_sha": "510b785ecc1df2d8395b4e972f88c08f07d91471"
+    },
+    "sovereign_agent": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-27-sovereign-agentic-ledger-working-paper.md",
+      "blob_sha": "30dd86e79fec4b8edcd5a2de99d3c30b04928b0e"
+    },
+    "ownership": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-mobility-ownership-control-remedy.md",
+      "blob_sha": "9fa7c3d92788b795254eee5cd933906e2ef70dc3"
+    },
+    "distribution": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-institutional-mobility-distribution-and-financial-governance.md",
+      "blob_sha": "1df04edb6bb697049c033cc22a7c9330a5a58090"
+    },
+    "charging": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md",
+      "blob_sha": "2448f0d92f7b41f321494aea8eac75641a516a77"
+    },
+    "brazil_israel": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-10-27-brazil-israel-comparative-institutional-intelligence.md",
+      "blob_sha": "fc1f071cd9b7ee6aa03080ca1638fb4d3316ae47"
+    },
+    "nvidia": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-23-nvidia-leadership-ai-infrastructure-governance.md",
+      "blob_sha": "59d0e6882d3ca4916d9f685281b9fa60cc27a8fe"
+    }
+  },
+  "authorities": [
+    {
+      "id": "US-FL-OP",
+      "url": "https://www.flsenate.gov/laws/statutes/2026/316.85",
+      "scope": "Engaged ADS deemed operator for Chapter 316 subject to scope and context."
+    },
+    {
+      "id": "US-FL-INS",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.749",
+      "scope": "Qualifying autonomous network/ride phase requires minimum primary liability insurance and additional coverage; owner/network/combination may satisfy."
+    },
+    {
+      "id": "US-FL-REG",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/319.145",
+      "scope": "Registered autonomous vehicles: applicable certification, compliance capability, and appropriate minimal risk condition."
+    },
+    {
+      "id": "US-FED-DEFECT",
+      "url": "https://uscode.house.gov/us/usc/119-118/t49/s30118/",
+      "scope": "Applicable manufacturer notification obligations for safety defects and noncompliance."
+    },
+    {
+      "id": "US-FED-REMEDY",
+      "url": "https://uscode.house.gov/us/usc/119-124/t49/s30120/",
+      "scope": "Applicable manufacturer remedy obligations, subject to statutory conditions."
+    },
+    {
+      "id": "US-NHTSA-SGO",
+      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+      "scope": "Reporting by named ADS/Level 2 ADAS entities for qualifying incidents; not civil liability determination."
+    },
+    {
+      "id": "US-BIS",
+      "url": "https://www.bis.gov/connected-vehicles",
+      "scope": "Scoped covered connected-vehicle transactions and phased origin/jurisdiction/ownership/control restrictions; authorizations and exceptions."
+    },
+    {
+      "id": "US-DOJ",
+      "url": "https://www.justice.gov/nsd/data-security",
+      "scope": "Data Security Program addresses covered transactions giving specified actors access to U.S. government-related or bulk sensitive data, including geolocation; scope/exemptions require factual review."
+    },
+    {
+      "id": "BR-ANPD",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024",
+      "scope": "Resolution 19/2024 international transfer mechanics; legal basis and permitted mechanism subject to scope."
+    },
+    {
+      "id": "IL-PPA",
+      "url": "https://www.gov.il/he/pages/information_transfer",
+      "scope": "Official indexed Hebrew summary of conditions for transfer outside Israel; direct full page unavailable; local-language legal review pending."
+    },
+    {
+      "id": "EU-DATA",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+      "scope": "Articles 23–25 concern covered data-processing service switching; scope, exceptions and technical duties vary; not general automobile interoperability."
+    },
+    {
+      "id": "NIST-CSF",
+      "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+      "scope": "GV.RR and GV.SC supplier roles, due diligence, contracts, response and post-relationship plans; methodological comparator, not law."
+    },
+    {
+      "id": "NIST-SCRM",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-161r1-upd1.pdf",
+      "scope": "Supply chain lifecycle risk management and supplier visibility; guidance, not certification."
+    }
+  ],
+  "controls": [
+    {
+      "id": "D1",
+      "name": "Authorize and constrain",
+      "evidence": "Applicable statute/permission, identified accountable institution, signed scope or mandate, operational design domain and permitted users.",
+      "test": "Verify scope against applicable version and confirm an authorized reviewer can independently distinguish a permitted service from an unsupported one."
+    },
+    {
+      "id": "D2",
+      "name": "Observe and verify",
+      "evidence": "Data category, purpose, legitimate access, retention and processing/transfer jurisdiction; versioned safety and performance records available through authorized channels.",
+      "test": "Reconcile a minimized event record to independent evidence; verify audit rights are practicable without disclosing private data or bypassing controls."
+    },
+    {
+      "id": "D3",
+      "name": "Suspend and restore safely",
+      "evidence": "Named actor with lawful intervention right; safety case, incident command coordination, recovery criteria, affected service population and authorized fallback.",
+      "test": "In a controlled tabletop or approved sandbox only, distinguish suspending unsafe dispatch from safely serving remaining users; independently verify recovery of the defined function."
+    },
+    {
+      "id": "D4",
+      "name": "Transfer and substitute",
+      "evidence": "Applicable signed subscription/licensing, title or service rights, exportable records, transition obligations, available compatible alternative and shared dependencies.",
+      "test": "Demonstrate a permitted, minimized export and actual functional replacement under agreed scope; export alone is not a completed switch."
+    },
+    {
+      "id": "D5",
+      "name": "Allocate cost and indemnity",
+      "evidence": "Signed commercial contract, actual coverage and endorsements by activity phase, exclusions, retained costs, counterparty capacity and claims channels.",
+      "test": "Reconcile a hypothetical loss category to coverage, obligation and any residual bearer; require factual claims/adjudication evidence before assigning actual liability."
+    },
+    {
+      "id": "D6",
+      "name": "Give effective recourse",
+      "evidence": "Accessible complaint channel, responsible reviewer, independent escalation, time to substantive correction or verified disposition and remedy scope.",
+      "test": "Document authorized simulation or actual resolved case with consent; distinguish acknowledgement, settlement, physical restoration and remedy."
+    },
+    {
+      "id": "D7",
+      "name": "Protect public and ecological functions",
+      "evidence": "Road and emergency authorities, service accessibility/capacity, ecological protection constraints, affected community input, lawful land-use and environmental baselines.",
+      "test": "Check the alternative against common physical failure domains, applicable safety limitations and independently evidenced public/ecological function; no site claim."
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "source_keys": [
+        "adoption",
+        "ownership"
+      ],
+      "boundary": "Published private Cybercab offer terms; single Miami observation remains separate",
+      "observed_or_documented": "Published terms describe subscription, account, connectivity and restricted transfer/commercial use; no executed individual or fleet contract inspected.",
+      "unresolved": "Actual commercial terms, independently exercised permitted transfer, replacement capacity, accepted policy and actual claims or remedy.",
+      "controls": [
+        "D1",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    },
+    {
+      "id": "C2",
+      "source_keys": [
+        "distribution"
+      ],
+      "boundary": "Published Waymo/Uber/other distribution roles and financial integration",
+      "observed_or_documented": "Prior documentary evidence identifies different advertised dispatch, fleet, ADS and receipt functions; availability differs from completion.",
+      "unresolved": "Signed current role allocation, independent export, effective alternative, actual liability and redress.",
+      "controls": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    },
+    {
+      "id": "C3",
+      "source_keys": [
+        "continuity"
+      ],
+      "boundary": "Prior November 17 corridor closure and December 17 mobility weather episode",
+      "observed_or_documented": "Localized closure/reopening reporting and separate researcher checkpoints; no verified function restoration clock in audit.",
+      "unresolved": "Eligible service population, authorized independent fallback capacity, accessible service outcomes, ecological impact and remedy.",
+      "controls": [
+        "D3",
+        "D4",
+        "D6",
+        "D7"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    },
+    {
+      "id": "C4",
+      "source_keys": [
+        "continuity",
+        "charging"
+      ],
+      "boundary": "December 23 operator stop, December 24 direct transfer, Islamorada charging inquiry",
+      "observed_or_documented": "Reported direct booking channel and operator choice; charging vote and technical disclosures are not site operation or fleet availability.",
+      "unresolved": "Common road, electricity, network and payment dependencies; alternative capacity, actual commercial fleet authorization, access and funding terms.",
+      "controls": [
+        "D1",
+        "D3",
+        "D4",
+        "D5",
+        "D7"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    },
+    {
+      "id": "C5",
+      "source_keys": [
+        "comparative",
+        "brazil_israel"
+      ],
+      "boundary": "Brazil BR01 and Israel ISR04 public compute evidence",
+      "observed_or_documented": "Brazil procurement preparation; Israel reported signed compute service agreement with redundancy arrangement, not independently tested.",
+      "unresolved": "Actual delivery and usable allocation, export/transition rights, software/hardware access, lawful data transfer, tested replacement and retained cost.",
+      "controls": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    },
+    {
+      "id": "C6",
+      "source_keys": [
+        "continuity",
+        "dependency"
+      ],
+      "boundary": "ConsciousAI documented readiness design and historical external service dependency comparison",
+      "observed_or_documented": "Local dataset presence/parsing and separate freshness diagnostic; prior work identifies supplier risk.",
+      "unresolved": "Actual independent switch, independently verified latest deployment and function continuity during a new outage; no new live probe.",
+      "controls": [
+        "D2",
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "independently_verified_exercise": null,
+      "actual_liability_determination": null,
+      "exit_test_result": null
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S1",
+      "trigger": "Hypothetical provider account withdrawal or prolonged subscription interruption",
+      "controls": [
+        "D1",
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "actor_roles": "Service operator; acquiring institution; independent support/reviewer",
+      "success_evidence": "Authorized export and viable replacement booking and passenger service within predefined function-specific tolerances; verified remedy channel.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S2",
+      "trigger": "Hypothetical localized road closure or severe weather outside operating domain",
+      "controls": [
+        "D1",
+        "D3",
+        "D4",
+        "D7"
+      ],
+      "actor_roles": "Public road/emergency authorities; operator; procurer and relevant local partners",
+      "success_evidence": "Official restrictions honored; safe service suspension; feasible accessible alternative or documented inability, not dispatch through hazard; distinct restoration clocks.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S3",
+      "trigger": "Hypothetical safety-related defect or mandatory recall",
+      "controls": [
+        "D1",
+        "D2",
+        "D3",
+        "D5",
+        "D6"
+      ],
+      "actor_roles": "Manufacturer; operator; regulator; insurer and procurer as applicable",
+      "success_evidence": "Lawful notification, defect remedy as required, verified service boundary and eligibility; retained costs and claims handled through proper process.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S4",
+      "trigger": "Hypothetical cross-border data processing restriction or change in supplier jurisdiction",
+      "controls": [
+        "D1",
+        "D2",
+        "D4",
+        "D6"
+      ],
+      "actor_roles": "Data controller/processor and counsel; regulator where applicable; procurement owner",
+      "success_evidence": "Map actual data categories, parties, purpose, location and access; verify lawful basis and applicable restrictions; independently verify permissible continuity, deletion or retention.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S5",
+      "trigger": "Hypothetical compute allocation loss or unavailable upstream component",
+      "controls": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "actor_roles": "Compute customer; provider; relevant upstream suppliers and infrastructure owners",
+      "success_evidence": "Task-specific compatible capacity under documented rights, independently tested continuity and costs; account for shared accelerator, energy, software and hosting dependencies.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S6",
+      "trigger": "Hypothetical payment, insurance or claim dispute after service interruption",
+      "controls": [
+        "D2",
+        "D5",
+        "D6"
+      ],
+      "actor_roles": "Contracting parties; insurer; authorized reviewer or adjudicator",
+      "success_evidence": "Actual coverage and agreement reconciliation, accessible escalation and separately documented claim disposition; no automatic assignment of civil fault.",
+      "execution_status": "not executed",
+      "outcome": null
+    },
+    {
+      "id": "S7",
+      "trigger": "Hypothetical coastal infrastructure or charging facility interruption",
+      "controls": [
+        "D1",
+        "D3",
+        "D4",
+        "D5",
+        "D7"
+      ],
+      "actor_roles": "Site/utility operators; public authorities; service procurer and community stakeholders as applicable",
+      "success_evidence": "Verified alternate energy/service capacity and accessible function, physical/environmental safeguards and documented rights; no assumed installation or emergency authorization.",
+      "execution_status": "not executed",
+      "outcome": null
+    }
+  ]
+}
