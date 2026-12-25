@@ -1,0 +1,712 @@
+{
+  "title": "Political economy, insurance and public authority",
+  "as_of": "2026-12-25",
+  "status": "documentary extension; independent review pending",
+  "base_commit": "d22bbcb96e52d18fe002731af99b6fe1f5252ac2",
+  "existing_source_locks": [
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/README.md",
+      "blob_sha": "a4b11a29cf0314d4659b78d5764f388779ef71cd"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-institutional-dependency-sovereignty-liability.md",
+      "blob_sha": "7f7a7cd885f91d6b3e5cadaaa37850b144a1e152"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-societal-costs-rights-and-enterprise-transition.md",
+      "blob_sha": "d2664fe0223498c1702f7f254910796b1ae23b64"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-12-autonomous-mobility-economics.md",
+      "blob_sha": "a701fd3c8d9062c1cd471aeff1f1c05c7de05f48"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md",
+      "blob_sha": "2448f0d92f7b41f321494aea8eac75641a516a77"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-24-ai-paradox-global-mobility-working-paper.md",
+      "blob_sha": "39d0dbcc7a7d70be8a3f9774f6683b467db57c65"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-16-singapore-institutional-evidence.md",
+      "blob_sha": "89ba369fce1872d932349ea27035cc296b9be010"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-16-singapore-financial-governance-evidence.md",
+      "blob_sha": "5a3ece42f7924a9eb4a57f786c6c147aef2b54c3"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-18-energy-compute-education-development.md",
+      "blob_sha": "becc816f5bbfa6c66fbf98aebd7ed09eac391520"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/thunderbird-academic-foundations-and-research-provenance.md",
+      "blob_sha": "e75d6d0ed3aebeecf0eb4dcb7ffe07c128fc48ef"
+    },
+    {
+      "path": "GRI-Research-Journey/Global-Leadership/Apple-China-Institutional-Leadership/README.md",
+      "blob_sha": "b8cde79038f22bee8a56b7159465906c23b70e85"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management-Institutional-Leadership/Uber-Engineering-AI-Paradox-Operational-Management-2026.md",
+      "blob_sha": "e6eaa943dbd6ecfa4bcd243cdb4450d1a7fd7f77"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/README.md",
+      "blob_sha": "6689a53953ce927a6b0e927b619a11dcdb1b85fe"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-23-nvidia-leadership-ai-infrastructure-governance.md",
+      "blob_sha": "59d0e6882d3ca4916d9f685281b9fa60cc27a8fe"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md",
+      "blob_sha": "f892863846f5a623360f1fc7f1af70d08affa7a5"
+    }
+  ],
+  "source_register": [
+    {
+      "id": "S01",
+      "issuer": "NHTSA",
+      "title": "2019 crash cost study summary",
+      "url": "https://www.nhtsa.gov/press-releases/traffic-crashes-cost-america-billions-2019",
+      "scope": "2019 estimated costs; already recorded in GRI; not current annual estimate"
+    },
+    {
+      "id": "S02",
+      "issuer": "NAIC",
+      "title": "2025 P&C market share report",
+      "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf#page=6",
+      "scope": "Private passenger auto; reporting territory includes US states, territories, Canada and aggregate other alien; filing snapshot 2026-03-18"
+    },
+    {
+      "id": "S03",
+      "issuer": "SEC / Uber",
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+      "scope": "Consolidated insurance reserve and mobility insurance expense; stock and flow distinct"
+    },
+    {
+      "id": "S04",
+      "issuer": "Florida Senate",
+      "title": "2026 Florida Statutes §318.21",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/318.21",
+      "scope": "Civil penalty distribution; statutory deductions and exceptions"
+    },
+    {
+      "id": "S05",
+      "issuer": "Monroe County Clerk",
+      "title": "FY2025 ACFR",
+      "url": "https://officialrecords.monroe-clerk.com/uploads/documents/FY_25_ACFR.pdf",
+      "scope": "Fine and Forfeiture Fund; fund-specific revenues, not traffic-only or entire county"
+    },
+    {
+      "id": "S06",
+      "issuer": "SEC / Tesla",
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "scope": "Regulatory credit sales; not grants"
+    },
+    {
+      "id": "S07",
+      "issuer": "China Ministry of Justice",
+      "title": "Compulsory motor vehicle accident liability insurance regulation",
+      "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1248",
+      "scope": "Article 2; Chinese text; translation scope limited"
+    },
+    {
+      "id": "S08",
+      "issuer": "China MIIT et al.",
+      "title": "2023 intelligent connected vehicle access and road pilot notice",
+      "url": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2023/art_4a67648dc58e483bab554f97045a8579.html",
+      "scope": "Pilot conditions; no blanket authorization"
+    },
+    {
+      "id": "S09",
+      "issuer": "China tax authority",
+      "title": "NEV purchase tax announcement",
+      "url": "https://zhejiang.chinatax.gov.cn/art/2023/6/21/art_8409_83583.html",
+      "scope": "2026–27 tax relief; already recorded; beneficiary and measure distinct"
+    },
+    {
+      "id": "S10",
+      "issuer": "SEC / Uber",
+      "title": "2019 S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm",
+      "scope": "Historical funding, secondary tender, leadership and board"
+    },
+    {
+      "id": "S11",
+      "issuer": "SEC / Uber",
+      "title": "2026 proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm",
+      "scope": "Nominees, bios, governance roles; dated"
+    },
+    {
+      "id": "S12",
+      "issuer": "SEC / Uber",
+      "title": "2026 Form 8-K voting results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000314/e26243_uber-8k.htm",
+      "scope": "May 4 election result; dated board snapshot"
+    },
+    {
+      "id": "S13",
+      "issuer": "LDA",
+      "title": "Uber Q3 2026 disclosure",
+      "url": "https://lda.gov/filings/public/filing/47f3e131-6f98-4842-8ec9-284c673130b0/print/",
+      "scope": "Registrant expense; disclosure, not policy effect"
+    },
+    {
+      "id": "S14",
+      "issuer": "LDA",
+      "title": "Forbes Tate Q3 2026 disclosure",
+      "url": "https://lda.gov/filings/public/filing/3c1d2c82-408e-4928-b5f1-a41f2827efd5/print/",
+      "scope": "Firm income; may overlap client expense"
+    },
+    {
+      "id": "S15",
+      "issuer": "LDA",
+      "title": "theGROUP DC Q3 2026 disclosure",
+      "url": "https://lda.gov/filings/public/filing/9864f01e-f8a0-4080-8852-5fb452d0a724/print/",
+      "scope": "Firm income; may overlap client expense"
+    },
+    {
+      "id": "S16",
+      "issuer": "Craft Ventures",
+      "title": "David Sacks biography",
+      "url": "https://www.craftventures.com/team/david-sacks",
+      "scope": "Self disclosed historical investment; no current holding established"
+    },
+    {
+      "id": "S17",
+      "issuer": "White House",
+      "title": "PCAST appointments, March 25 2026",
+      "url": "https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/",
+      "scope": "Official advisory appointment, not operational authority over firms"
+    },
+    {
+      "id": "S18",
+      "issuer": "US Senate Finance Committee",
+      "title": "September 2024 inquiry into Affinity Partners",
+      "url": "https://www.finance.senate.gov/ranking-members-news/wyden-investigation-of-kushner-firm-continues-new-letter-outlines-affinity-partners-fee-structure-lack-of-return-to-investors-questionable-deals-with-foreign-governments/",
+      "scope": "Committee chair's account of disclosures; inquiry, not adjudication or audited fund statements"
+    },
+    {
+      "id": "S19",
+      "issuer": "OpenAI",
+      "title": "Uber employee ChatGPT Work rollout, October 22 2026",
+      "url": "https://openai.com/index/uber-chatgpt-work-rollout/",
+      "scope": "Issuer announcement of availability; not telemetry access or active usage"
+    },
+    {
+      "id": "S20",
+      "issuer": "OpenAI",
+      "title": "Uber customer case, May 6 2026",
+      "url": "https://openai.com/index/uber/",
+      "scope": "Issuer description; no independent outcome or pricing engine causality"
+    },
+    {
+      "id": "S21",
+      "issuer": "Uber / NVIDIA",
+      "title": "Autonomous vehicle partnership announcement, March 16 2026",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/NVIDIA-to-Launch-L4-Software-Driven-Robotaxis-on-Uber-Across-28-Cities-by-2028/",
+      "scope": "Future deployment target; not actual service"
+    },
+    {
+      "id": "S22",
+      "issuer": "NVIDIA",
+      "title": "TSMC Arizona Blackwell wafer, October 17 2025",
+      "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/",
+      "scope": "Corporate milestone; no vehicle-specific chip attribution"
+    },
+    {
+      "id": "S23",
+      "issuer": "NIST / Commerce",
+      "title": "CHIPS award to TSMC Arizona, November 15 2024",
+      "url": "https://www.nist.gov/news-events/news/2024/11/biden-harris-administration-announces-chips-incentives-award-tsmc-arizona",
+      "scope": "Award ceiling, not disbursement; predecessor administration"
+    },
+    {
+      "id": "S24",
+      "issuer": "White House",
+      "title": "US AI Action Plan, July 2025",
+      "url": "https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/",
+      "scope": "Policy agenda, not appropriation"
+    },
+    {
+      "id": "S25",
+      "issuer": "Singapore PMO",
+      "title": "Lawrence Wong May Day Rally 2026",
+      "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-may-day-rally-2026/",
+      "scope": "Leadership priorities; not outcome measurement"
+    },
+    {
+      "id": "S26",
+      "issuer": "Smart Nation Singapore",
+      "title": "National AI Strategy",
+      "url": "https://www.smartnation.gov.sg/initiatives/national-ai-strategy/",
+      "scope": "National AI Council and strategy"
+    },
+    {
+      "id": "S27",
+      "issuer": "Singapore MDDI",
+      "title": "AI R&D plan funding, January 24 2026",
+      "url": "https://www.mddi.gov.sg/newsroom/singapore-invests-over-s-1-billion-in-national-ai-research-and-development-plan-to-strengthen-ai-research-capabilities-and-our-position-as-global-ai-hub/",
+      "scope": "Multi-year announced public AI research investment, not realized expenditure"
+    },
+    {
+      "id": "S28",
+      "issuer": "Singapore NRF",
+      "title": "RIE2030 press release",
+      "url": "https://www.nrf.gov.sg/files/RIE2030_Press_Release.pdf",
+      "scope": "Multi-year broad research and innovation plan, not all AI"
+    },
+    {
+      "id": "S29",
+      "issuer": "China State Council",
+      "title": "AI Plus guideline, August 2025",
+      "url": "https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html",
+      "scope": "Policy direction, not measured outcomes"
+    },
+    {
+      "id": "S30",
+      "issuer": "China State Council",
+      "title": "Xi Jinping WAIC keynote, July 17 2026",
+      "url": "https://english.www.gov.cn/news/202607/17/content_WS6a5a1172c6d00ca5f9a0c46b.html",
+      "scope": "Leadership statement, not actual compliance"
+    },
+    {
+      "id": "S31",
+      "issuer": "China State Council portal / Xinhua",
+      "title": "MIIT report on national AI fund, September 8 2025",
+      "url": "https://english.www.gov.cn/news/202509/08/content_WS68bec24ac6d0868f4e8f566f.html",
+      "scope": "Reported fund launch and face value, not fiscal disbursement"
+    }
+  ],
+  "relationship_edges": [
+    {
+      "id": "E01",
+      "from": "Saudi Public Investment Fund",
+      "to": "Uber",
+      "relationship": "primary securities investment",
+      "period": "2016 (2019 disclosure)",
+      "quantity": "USD 3.5 billion",
+      "source_ids": [
+        "S10"
+      ],
+      "limit": "Historical purchase; not current voting control"
+    },
+    {
+      "id": "E02",
+      "from": "SoftBank affiliate SB Cayman",
+      "to": "Uber",
+      "relationship": "primary share purchase",
+      "period": "2018",
+      "quantity": "USD 1.046 billion",
+      "source_ids": [
+        "S10"
+      ],
+      "limit": "Historical primary capital"
+    },
+    {
+      "id": "E03",
+      "from": "SoftBank-led investors",
+      "to": "existing Uber stockholders",
+      "relationship": "secondary tender",
+      "period": "2018",
+      "quantity": "USD 6.6 billion",
+      "source_ids": [
+        "S10"
+      ],
+      "limit": "Shareholder proceeds, not new Uber funding"
+    },
+    {
+      "id": "E04",
+      "from": "Turqi Alnowaiser",
+      "to": "Uber",
+      "relationship": "director elected; concurrent PIF office per proxy",
+      "period": "May 2026",
+      "quantity": null,
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "limit": "Board membership does not establish unilateral control"
+    },
+    {
+      "id": "E05",
+      "from": "David Sacks",
+      "to": "Uber",
+      "relationship": "historical investor (self disclosed)",
+      "period": "Undated early investment",
+      "quantity": null,
+      "source_ids": [
+        "S16"
+      ],
+      "limit": "No current stake, allocation or influence established"
+    },
+    {
+      "id": "E06",
+      "from": "Trump administration",
+      "to": "David Sacks",
+      "relationship": "PCAST co-chair appointment",
+      "period": "March 2026",
+      "quantity": null,
+      "source_ids": [
+        "S17"
+      ],
+      "limit": "Advisory role; not control of Uber or government procurements"
+    },
+    {
+      "id": "E07",
+      "from": "Trump administration",
+      "to": "Jensen Huang",
+      "relationship": "PCAST appointment",
+      "period": "March 2026",
+      "quantity": null,
+      "source_ids": [
+        "S17"
+      ],
+      "limit": "Advisory membership; no inference of a particular policy outcome"
+    },
+    {
+      "id": "E08",
+      "from": "Saudi Public Investment Fund",
+      "to": "Affinity Partners",
+      "relationship": "reported fund capital commitment",
+      "period": "September 2024 committee account",
+      "quantity": "USD 2 billion",
+      "source_ids": [
+        "S18"
+      ],
+      "limit": "Attributed to committee inquiry; no Uber-to-Affinity transfer or misconduct finding"
+    },
+    {
+      "id": "E09",
+      "from": "Uber",
+      "to": "federal lobbying activity",
+      "relationship": "reported registrant expense",
+      "period": "Q3 2026",
+      "quantity": "USD 840,000",
+      "source_ids": [
+        "S13"
+      ],
+      "limit": "Reported spending; no specific policy result"
+    },
+    {
+      "id": "E10",
+      "from": "Forbes Tate",
+      "to": "Uber",
+      "relationship": "reported client lobbying income",
+      "period": "Q3 2026",
+      "quantity": "USD 80,000",
+      "source_ids": [
+        "S14"
+      ],
+      "limit": "Possible overlap with client totals; do not add"
+    },
+    {
+      "id": "E11",
+      "from": "theGROUP DC",
+      "to": "Uber",
+      "relationship": "reported client lobbying income",
+      "period": "Q3 2026",
+      "quantity": "USD 80,000",
+      "source_ids": [
+        "S15"
+      ],
+      "limit": "Possible overlap with client totals; do not add"
+    },
+    {
+      "id": "E12",
+      "from": "OpenAI",
+      "to": "Uber",
+      "relationship": "announced employee product availability",
+      "period": "October 2026",
+      "quantity": "More than 30,000 employees eligible per issuer",
+      "source_ids": [
+        "S19"
+      ],
+      "limit": "Not active usage, rider data access or driver pay control"
+    },
+    {
+      "id": "E13",
+      "from": "OpenAI",
+      "to": "Uber",
+      "relationship": "issuer-described rider and driver features",
+      "period": "May 2026",
+      "quantity": null,
+      "source_ids": [
+        "S20"
+      ],
+      "limit": "No independent effectiveness or pricing mechanism established"
+    },
+    {
+      "id": "E14",
+      "from": "NVIDIA",
+      "to": "Uber",
+      "relationship": "announced AV partnership expansion",
+      "period": "March 2026",
+      "quantity": "Target 28 cities by 2028",
+      "source_ids": [
+        "S21"
+      ],
+      "limit": "Future target, not proven availability"
+    },
+    {
+      "id": "E15",
+      "from": "TSMC",
+      "to": "NVIDIA",
+      "relationship": "reported Blackwell wafer fabrication milestone",
+      "period": "October 2025",
+      "quantity": null,
+      "source_ids": [
+        "S22"
+      ],
+      "limit": "No evidence of specific Cybercab or Uber chip configuration"
+    },
+    {
+      "id": "E16",
+      "from": "US Commerce / NIST",
+      "to": "TSMC Arizona",
+      "relationship": "CHIPS incentive award",
+      "period": "November 2024",
+      "quantity": "Up to USD 6.6 billion",
+      "source_ids": [
+        "S23"
+      ],
+      "limit": "Award ceiling, not realized public outlay"
+    },
+    {
+      "id": "E17",
+      "from": "China",
+      "to": "qualifying vehicle owner or manager",
+      "relationship": "compulsory insurance requirement",
+      "period": "Regulation Article 2",
+      "quantity": null,
+      "source_ids": [
+        "S07"
+      ],
+      "limit": "Subject to jurisdiction and law; no determination of fault in a crash"
+    },
+    {
+      "id": "E18",
+      "from": "Florida",
+      "to": "civil penalty recipients",
+      "relationship": "statutory allocation",
+      "period": "2026 statute",
+      "quantity": null,
+      "source_ids": [
+        "S04"
+      ],
+      "limit": "General rule with deductions and exceptions; not motive for individual enforcement"
+    },
+    {
+      "id": "E19",
+      "from": "Saudi Public Investment Fund",
+      "to": "Uber Freight Holding",
+      "relationship": "preferred share investment",
+      "period": "July 2021; FY2025 disclosure",
+      "quantity": "4% fully diluted at sale",
+      "source_ids": [
+        "S03"
+      ],
+      "limit": "Subsidiary-specific ownership at transaction date, not current parent voting rights"
+    }
+  ],
+  "accounting_register": [
+    {
+      "id": "A01",
+      "metric": "US crash economic cost",
+      "period": "2019",
+      "currency": "USD",
+      "value": 340000000000,
+      "measurement": "modeled annual economic loss",
+      "source_id": "S01",
+      "limit": "Already recorded; not current-year cost"
+    },
+    {
+      "id": "A02",
+      "metric": "US crash societal harm including quality of life",
+      "period": "2019",
+      "currency": "USD",
+      "value": 1400000000000,
+      "measurement": "approximate modeled total harm",
+      "source_id": "S01",
+      "limit": "Nearly this amount; includes broader harm; not added to economic costs"
+    },
+    {
+      "id": "A03",
+      "metric": "Private passenger auto direct premiums written",
+      "period": "2025",
+      "currency": "USD",
+      "value": 371041999429,
+      "measurement": "premium flow",
+      "source_id": "S02",
+      "limit": "Reporting territory broader than US; not claims or profit"
+    },
+    {
+      "id": "A04",
+      "metric": "Private passenger auto direct premiums earned",
+      "period": "2025",
+      "currency": "USD",
+      "value": 369592133646,
+      "measurement": "premium flow",
+      "source_id": "S02",
+      "limit": "Different recognition basis; not added to written premiums"
+    },
+    {
+      "id": "A05",
+      "metric": "Uber consolidated current insurance reserves",
+      "period": "2025-12-31",
+      "currency": "USD",
+      "value": 3387000000,
+      "measurement": "balance sheet liability stock",
+      "source_id": "S03",
+      "limit": "Not paid claims or US-only auto insurance"
+    },
+    {
+      "id": "A06",
+      "metric": "Uber consolidated noncurrent insurance reserves",
+      "period": "2025-12-31",
+      "currency": "USD",
+      "value": 9076000000,
+      "measurement": "balance sheet liability stock",
+      "source_id": "S03",
+      "limit": "Same scope as A05; may sum A05+A06"
+    },
+    {
+      "id": "A07",
+      "metric": "Uber consolidated prior-year current insurance reserves",
+      "period": "2024-12-31",
+      "currency": "USD",
+      "value": 2754000000,
+      "measurement": "balance sheet liability stock",
+      "source_id": "S03",
+      "limit": "May sum A07+A08 only"
+    },
+    {
+      "id": "A08",
+      "metric": "Uber consolidated prior-year noncurrent insurance reserves",
+      "period": "2024-12-31",
+      "currency": "USD",
+      "value": 7042000000,
+      "measurement": "balance sheet liability stock",
+      "source_id": "S03",
+      "limit": "Different period from A05/A06"
+    },
+    {
+      "id": "A09",
+      "metric": "Uber mobility insurance expense increase",
+      "period": "FY2025 vs FY2024",
+      "currency": "USD",
+      "value": 851000000,
+      "measurement": "year-on-year expense change",
+      "source_id": "S03",
+      "limit": "Not total expense or change in reserves"
+    },
+    {
+      "id": "A10",
+      "metric": "Monroe County Fine and Forfeiture Fund taxes",
+      "period": "FY2025",
+      "currency": "USD",
+      "value": 76755900,
+      "measurement": "actual fund revenue",
+      "source_id": "S05",
+      "limit": "Fund-specific, not county-wide"
+    },
+    {
+      "id": "A11",
+      "metric": "Monroe County Fine and Forfeiture Fund fines and forfeitures",
+      "period": "FY2025",
+      "currency": "USD",
+      "value": 125161,
+      "measurement": "actual fund revenue",
+      "source_id": "S05",
+      "limit": "Broad category; not traffic-only"
+    },
+    {
+      "id": "A12",
+      "metric": "Monroe County Fine and Forfeiture Fund total revenues",
+      "period": "FY2025",
+      "currency": "USD",
+      "value": 92400575,
+      "measurement": "actual fund revenue total",
+      "source_id": "S05",
+      "limit": "Denominator only; includes A10 and A11"
+    },
+    {
+      "id": "A13",
+      "metric": "Tesla automotive regulatory credit sales",
+      "period": "FY2025",
+      "currency": "USD",
+      "value": 1993000000,
+      "measurement": "issuer revenue",
+      "source_id": "S06",
+      "limit": "Not a government grant"
+    },
+    {
+      "id": "A14",
+      "metric": "Tesla automotive regulatory credit sales",
+      "period": "FY2024",
+      "currency": "USD",
+      "value": 2763000000,
+      "measurement": "issuer revenue",
+      "source_id": "S06",
+      "limit": "Prior-year comparator"
+    },
+    {
+      "id": "A15",
+      "metric": "TSMC Arizona direct CHIPS funding award",
+      "period": "2024-11-15",
+      "currency": "USD",
+      "value": 6600000000,
+      "measurement": "maximum award",
+      "source_id": "S23",
+      "limit": "Not actual disbursement"
+    },
+    {
+      "id": "A16",
+      "metric": "Singapore planned public AI R&D investment",
+      "period": "2025–2030",
+      "currency": "SGD",
+      "value": 1000000000,
+      "measurement": "announced floor (over)",
+      "source_id": "S27",
+      "limit": "Not realized expenditure or total public spending"
+    },
+    {
+      "id": "A17",
+      "metric": "Singapore RIE2030 total plan",
+      "period": "five years",
+      "currency": "SGD",
+      "value": 37000000000,
+      "measurement": "all R&D plan",
+      "source_id": "S28",
+      "limit": "AI component may overlap; do not add"
+    },
+    {
+      "id": "A18",
+      "metric": "China national AI industry investment fund",
+      "period": "2025 reported launch",
+      "currency": "CNY",
+      "value": 60000000000,
+      "measurement": "reported fund face value",
+      "source_id": "S31",
+      "limit": "Not annual budget or realized spending"
+    }
+  ],
+  "derived_calculations": {
+    "uber_total_2025_usd": 12463000000,
+    "uber_total_2024_usd": 9796000000,
+    "uber_change_usd": 2667000000,
+    "uber_change_pct": 27.22539812168232,
+    "monroe_fines_share_pct": 0.13545478477812503,
+    "monroe_tax_share_pct": 83.06863891269074,
+    "tesla_credit_revenue_delta_usd": -770000000
+  },
+  "aggregation_rule": "Only same-scope current plus noncurrent insurance reserves at the same date; compare across years, and calculate specified fund shares. No aggregate across crash harm, premiums, reserves, funding awards, revenues, commitments or countries. No summation across client and lobbyist disclosures.",
+  "excluded": "Private contacts and ambiguous identities; no assertion of control by transitive connection, unlawful conduct, lobbying results, or realized autonomy outcomes.",
+  "field_records_added": 0
+}

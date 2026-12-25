@@ -586,3 +586,5 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 
 
 [Institutional dependency, sovereignty and liability](../../Integrated-Research-Journey/2026-12-25-institutional-dependency-sovereignty-liability.md) adds a scoped decision-rights review across documented mobility arrangements and continuity episodes. Separates actual control, insurance, functional substitution and recourse; proposed scenarios remain unexecuted and no new trips or receipts are counted.
+
+[Political economy, insurance and public authority](../../Integrated-Research-Journey/2026-12-25-political-economy-insurance-public-authority.md) connects the existing mobility and Keys lifeline evidence to documented capital, insurance exposure, Monroe County fund accounting, public policy and AI supply chain relationships. Prospective matched measurements only; no new rides or receipts, inferred causal pricing mechanism, verified local deployment or independent assurance.
