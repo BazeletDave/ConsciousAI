@@ -1384,3 +1384,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Cybercab and institutional mobility adoption
 
 [Cybercab institutional mobility and responsibility](2026-12-25-cybercab-institutional-mobility-adoption.md) distinguishes factory capacity, realized production, commercial fleet authorization, institutional service procurement, insurance and regulatory responsibility, and rival providers. Six December 25 resubmissions were byte-identical to six earlier photos; preserve the one reported experience and seven original visual entries. No new ride, receipts, proven universal adoption or independent assurance.
+
+
+## December 25, 2026 | Institutional mobility distribution and financial governance
+
+[Institutional mobility distribution and financial governance](2026-12-25-institutional-mobility-distribution-and-financial-governance.md) compares documented Tesla commercial inquiry and consumer booking constraints with Waymo enterprise programs and Ramp receipt integration, Uber Central and Autonomous Solutions, and market specific fleet partnerships. Applies complementary asset theory and separates availability, actual service, expense matching and independent assurance. No new ride, contract, deployment or ledger change.
