@@ -1,0 +1,380 @@
+{
+  "title": "Land use, mobility and public service obligations",
+  "date": "2026-12-25",
+  "status": "documentary comparison and reproducible scenarios; independent review pending",
+  "repository_base": "7ec17321e6f4e0e6b025d283e4bf858ca293f41a",
+  "scope": "Bounded extension of existing GRI coastal resilience, AI paradox, public authority and Keys AI Connect research; no new field observations, private records or independent assurance.",
+  "sources": [
+    {
+      "id": "D01",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/37380/2022-012-File?bidId=#page=36",
+      "scope": "2022 applicant filing; 64,080 sq ft commercial proposal, 86 affordable units",
+      "limitation": "Applicant's proposal, superseded in scale by subsequent staff documentation; not final permit."
+    },
+    {
+      "id": "D02",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/37956/2022-012-Major-CUP-SR",
+      "scope": "May 13 2025 official staff report, BOCC resolution 171-2025, 49,340 retail, 350 institutional, 86 workforce units, 1,638 projected daily segment 21 trips and 2,184 on segment 22; preliminary concurrency mitigation and occupancy gates",
+      "limitation": "Staff report describes approvals at dated stages; final building permits, certificates, payment and actual traffic/occupancy unverified."
+    },
+    {
+      "id": "D03",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/37380/2022-012-File?bidId=#page=3",
+      "scope": "March 11 2025 applicant consultant memo and payment schedule: 16 daily trips, $18,104 year 1, growing approximately 2%, 5% discount, 12 years, $177,295.80 fee",
+      "limitation": "Model/proposal not realized payment, actual mode shift, service expansion or current legal obligation."
+    },
+    {
+      "id": "D04",
+      "url": "https://www.islamorada.fl.us/384/Ridesharing-Services",
+      "scope": "Village account of 2018 service, 2021 health/retail destinations, state grant assistance through 2027, July 2026 $2 fare and wheelchair-accessible service",
+      "limitation": "Service description does not independently establish realized performance, net savings or autonomy."
+    },
+    {
+      "id": "D05",
+      "url": "https://www.islamorada.fl.us/DocumentCenter/View/5325/RFP-26-03-with-Exhibits?bidId=#page=81",
+      "scope": "FDOT G2M67 grant amendment: $553,330 annual prior cost, 50% reimbursement, year 3 and term through December 31 2027",
+      "limitation": "Authorization and reimbursement conditions, not actual total drawn nor a charger construction subsidy."
+    },
+    {
+      "id": "D06",
+      "url": "https://www.islamorada.fl.us/DocumentCenter/View/5645/26-06-60_Freebee-On-Demand-Rideshare-RFP-26-03__?bidId=",
+      "scope": "Council selection resolution and accompanying agreement text; $665,000 annual gross ceiling, 51 scheduled vehicle hours/day except four holidays, fee and authorized advertising credits",
+      "limitation": "Do not treat ceiling as payment or infer realized passenger hours, advertising, rider count, or later execution beyond inspected packet and official service page."
+    },
+    {
+      "id": "D07",
+      "url": "https://www.islamorada.fl.us/DocumentCenter/View/3962/24-05-42-Approving-Purchase-and-Sale-Agreement-of-Island-Christian-Church-Property_?bidId=",
+      "scope": "Resolution 24-05-42 May 9 2024 authorizes Village purchase agreement and budget amendment $3,995,000; LOI 34,815 sq ft land, 15,972 sq ft building",
+      "limitation": "Municipal acquisition authority; not Publix acquisition or confirmed current use/value, not independent title or closing verification."
+    },
+    {
+      "id": "D08",
+      "url": "https://www.islamorada.fl.us/DocumentCenter/View/4899/Administrative-Appeal-of-Dwelling-Unit-Determination-for-82935-82925-and-82929-Overseas-Hwy#page=48",
+      "scope": "Historical comprehensive plan housing inventory lists Pelican Palms mobile home park 35 units",
+      "limitation": "Historical inventory excerpt included in separate appeal; not final title, lawful entitlement, occupancy, date of displacement or site linkage."
+    },
+    {
+      "id": "D09",
+      "url": "https://www.mastcapital.com/portfolio/the-islands-of-islamorada",
+      "scope": "Investor disclosure: 22 villas, eight hotel suites, $40m financing package for acquisition and select capital works, EV charging capabilities",
+      "limitation": "Company description; not price, actual debt draw, unit sale, or historical title/land-use confirmation."
+    },
+    {
+      "id": "D10",
+      "url": "https://islamorada.org/13657710",
+      "scope": "Local association describes former Pelican Palms conversion and villa marketing",
+      "limitation": "Interested secondary historical lead only; not admitted as independently established conversion, displacement, approvals or sales evidence."
+    },
+    {
+      "id": "D11",
+      "url": "https://www.monroecounty-fl.gov/ArchiveCenter/ViewFile/Item/4839#page=2",
+      "scope": "Sept 27 2023 Planning Commission minutes, Coco Palms 46 total affordable units including 24 additional multifamily, unanimous approval motion",
+      "limitation": "Dated approval motion and applicant testimony, not current completion, relocation outcomes, costs or leases."
+    },
+    {
+      "id": "D12",
+      "url": "https://www.monroecounty-fl.gov/DocumentCenter/View/42418/2025027SRDRC-w-Attachments",
+      "scope": "July 2026 staff report and code attachment re Ocean Reef existing overlay (2023), proposed extension to three nonresidential areas, risk/service provisions, staff recommendations",
+      "limitation": "Proposal, no final enactment of amendment or specific development permit verified; code excerpt dated July 8 2026, current law requires confirmation."
+    },
+    {
+      "id": "D13",
+      "url": "https://www.monroecounty-fl.gov/rogo",
+      "scope": "July 2026 county allocation pool closed; 657 new allocations authorized as reported, code amendments underway, July 2027 next period anticipated",
+      "limitation": "County scope, proposed timing, not actual awarded units or applicability to individual project or municipality."
+    },
+    {
+      "id": "D14",
+      "url": "https://docmgmt.miamibeachfl.gov/WebLink/edoc/301327/LTC%20101-2025%20North%20Beach%20Quality%20and%20Park%20View%20Canal%20University%20of%20Miami%20Phase%20II%20Report.pdf?dbid=0&repo=CityClerk#page=100",
+      "scope": "University of Miami report in city records: March 2024 approved master plan described 20 priority projects $95m",
+      "limitation": "Priority plan, not amount spent, actual protection or current complete portfolio."
+    },
+    {
+      "id": "D15",
+      "url": "https://www.miamibeachfl.gov/projects/palm-and-hibiscus-islands-right-of-way-improvements/",
+      "scope": "City lists $48,015,405 project budget and infrastructure/pumps/roadraising, conflicting status labels",
+      "limitation": "Budget not actual cash outlay; page has conflicting completion and construction labels."
+    },
+    {
+      "id": "D16",
+      "url": "https://www.miamibeachfl.gov/projects/west-avenue-neighborhood-improvements-project-phase-ii/",
+      "scope": "West Avenue Phase II segmented construction and infrastructure, access and parking mitigations",
+      "limitation": "Phase-specific webpage, not completion, flood elimination or proof of land value change."
+    },
+    {
+      "id": "D17",
+      "url": "https://docmgmt.miamibeachfl.gov/WebLink/edoc/313115/LTC%20353-2025%20Additional%20Grant%20Award%20for%20West%20Avenue%20Neighborhood%20Adaption%20%28Phase%20III%29.pdf?dbid=0&repo=CityClerk#page=1",
+      "scope": "Aug 26 2025 city manager award notice, $10m prior plus $8,218,544 additional construction-phase state grants",
+      "limitation": "Award notice not expenditure or performance; Phase III not Phase II or full project cost."
+    },
+    {
+      "id": "D18",
+      "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2025/250909min.pdf",
+      "scope": "June 3 2025 R-540-25 authorizes 99-year ground lease with Liberty Square Phase Five affiliate of RUDG; 408 affordable units <=80% AMI; $48,734,375 estimated aggregate receipts",
+      "limitation": "Authorization and modeled nominal lease receipts over 99 years, not upfront revenue or realized present value."
+    },
+    {
+      "id": "D19",
+      "url": "https://www.miamidade.gov/resources/housing/documents/affordable-housing-resources/mda-liberty-square.pdf#page=3",
+      "scope": "2016 master agreement documentation; estimated $307,216,350 development cost, 75-year ground leases",
+      "limitation": "Original planning scope, not current project cost or actual payments."
+    },
+    {
+      "id": "D20",
+      "url": "https://wwwx.miamidade.gov/global/release.page?Mduid_release=rel1769630319087631",
+      "scope": "County 2026 Phase V/elderly groundbreaking announcement, 408 family units",
+      "limitation": "Announcement not occupied units or outcome."
+    },
+    {
+      "id": "D21",
+      "url": "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+      "scope": "Issuer announcement closed $600m construction financing, 105 luxury residences, West Palm Beach",
+      "limitation": "Debt financing not price, total construction cost, profit or local public subsidy."
+    },
+    {
+      "id": "D22",
+      "url": "https://www.relatedross.com/our-company/leadership/stephen-m-ross",
+      "scope": "Issuer leadership description, separate Related Ross launch 2024 and West Palm Beach focus",
+      "limitation": "Not evidence RUDG, Related Group, Related Companies and Related Ross are interchangeable, or of any cross-control/beneficiary relationship."
+    },
+    {
+      "id": "D23",
+      "url": "https://monroecounty-fl.gov/m/newsflash/home/detail/1874",
+      "scope": "Sept 15 2026 FY2027 finalized $690.2m aggregate budget; 84k residents/160k functional population references; public safety funding",
+      "limitation": "Government reported aggregates not people served per day, call counts, program marginal cost or tax-only funding."
+    },
+    {
+      "id": "D24",
+      "url": "https://monroecounty-fl.gov/DocumentCenter/View/39138/FY2026-Adopted-Budget-Summary#page=22",
+      "scope": "FY26 adopted emergency services lines: air transport $10,788,448, Fire and Rescue Central $20,557,162",
+      "limitation": "Distinct appropriations not actual costs or whole EMS system, cannot add to county aggregate."
+    },
+    {
+      "id": "D25",
+      "url": "https://www.islamorada.fl.us/DocumentCenter/View/5750/26-07-68_MCSO-Police-Services_?bidId=",
+      "scope": "FY2027 police services agreement amendment: $3,825,298 base contract, separately billable items and reconciliation",
+      "limitation": "Contract amount not realized expense or estimated crash-response saving."
+    },
+    {
+      "id": "D26",
+      "url": "https://www.monroecounty-fl.gov/m/faq?cat=39",
+      "scope": "County EMS funding FAQ: property tax plus transport user fees",
+      "limitation": "Service scope and payer mechanisms, not realized reimbursement or marginal expense."
+    },
+    {
+      "id": "D27",
+      "url": "https://www.fkec.com/faqs_category/rate-schedule/",
+      "scope": "Local coop published General Service Demand Code 3: $5.65/kW above 35kW, energy and equity components plus variable wholesale, stated no resale condition",
+      "limitation": "Illustrative tariff component only; assigned tariff, billing demand, charging/resale permission, load and site-specific conditions require utility confirmation."
+    },
+    {
+      "id": "D28",
+      "url": "https://afdc.energy.gov/fuels/electricity-infrastructure-maintenance-and-operation",
+      "scope": "DOE AFDC charging operations and maintenance guidance, demand costs and uptime",
+      "limitation": "General guidance, not local station estimate."
+    },
+    {
+      "id": "D29",
+      "url": "https://www.floridapsc.com/pscfiles/library/filings/2025/15148-2025/15148-2025.pdf#page=23",
+      "scope": "Keys Energy separately metered EV charging rate effective Jan 1 2026, demand charge zero subject to conditions",
+      "limitation": "Different utility territory and classification; not applicable to Islamorada assumption."
+    },
+    {
+      "id": "D30",
+      "url": "https://www.miamidade.gov/resources/legal-ads/county/procurement/2026/2026-09-24-public-notice-liberty-square.pdf#page=1",
+      "scope": "Sept 2026 Phase Six proposed 336 affordable units, $138,713,353 approx total cost and expected voucher amounts",
+      "limitation": "Proposal and contingent future subsidy, not phase V or actual occupancy/expense."
+    }
+  ],
+  "prior_work": [
+    "2026-12-25-coastal-resilience-capital-consent-and-risk-incidence.md",
+    "2026-12-25-natural-capital-mobility-emissions-public-authority.md",
+    "2026-12-23-islamorada-charging-and-geospatial-governance.md",
+    "2026-12-25-community-lifelines-verified-service-continuity.md",
+    "2026-12-25-autonomous-mobility-risk-fiscal-incidence.md"
+  ],
+  "calculations": {
+    "cemex": {
+      "sources": [
+        "D02",
+        "D03"
+      ],
+      "classification": "consultant proposed model, not paid or verified impact",
+      "year_one_usd": 18104,
+      "growth_assumption": 0.02,
+      "discount": 0.05,
+      "years": 12,
+      "proposed_pv_usd": 177295.8,
+      "reproduced_pv_usd": 177295.8,
+      "flat_nominal_payment_pv_usd": 160460.31,
+      "discount_sensitivity": [
+        {
+          "discount": 0.03,
+          "pv_usd": 200014.3
+        },
+        {
+          "discount": 0.05,
+          "pv_usd": 177295.8
+        },
+        {
+          "discount": 0.07,
+          "pv_usd": 158187.49
+        }
+      ],
+      "daily_modeled_excess_trips": 16,
+      "fee_per_unit_of_daily_trip_capacity_usd": 11080.99,
+      "mode_shift_scenarios": [
+        {
+          "eligible_corridor_share": 0.8,
+          "displaced_vehicle_trips_per_eligible_boarding": 0.75,
+          "additional_vehicle_trips": 2,
+          "required_boardings_per_day": 30
+        },
+        {
+          "eligible_corridor_share": 0.5,
+          "displaced_vehicle_trips_per_eligible_boarding": 0.5,
+          "additional_vehicle_trips": 4,
+          "required_boardings_per_day": 80
+        },
+        {
+          "eligible_corridor_share": 0.25,
+          "displaced_vehicle_trips_per_eligible_boarding": 0.4,
+          "additional_vehicle_trips": 6,
+          "required_boardings_per_day": 220
+        }
+      ]
+    },
+    "freebee": {
+      "sources": [
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "annual_previous_cost_basis_usd": 553330,
+      "annual_half_basis_usd": 276665,
+      "three_year_nominal_scale_usd": 1659990,
+      "annual_ceiling_usd": 665000,
+      "scheduled_hours_day": 51,
+      "assumed_service_days": 361,
+      "ceiling_per_scheduled_vehicle_hour_usd": 36.12,
+      "illustrative_fare_scenarios": [
+        {
+          "annual_paid_boardings_assumed": 30000,
+          "gross_fare_usd": 60000,
+          "ceiling_less_gross_fares_before_grant_usd": 605000
+        },
+        {
+          "annual_paid_boardings_assumed": 55000,
+          "gross_fare_usd": 110000,
+          "ceiling_less_gross_fares_before_grant_usd": 555000
+        },
+        {
+          "annual_paid_boardings_assumed": 80000,
+          "gross_fare_usd": 160000,
+          "ceiling_less_gross_fares_before_grant_usd": 505000
+        }
+      ],
+      "caution": "Prior cost basis and grant conditions differ from new agreement; scheduled hours include non passenger activities; all boarding scenarios hypothetical, assume full fare retention, no ad credits or refund/collection loss; no actual invoice."
+    },
+    "charging": {
+      "sources": [
+        "D27",
+        "D28",
+        "D29"
+      ],
+      "assumptions": "Four 150 kW ports, illustrative Code 3 component only; tariff applicability and permission not established.",
+      "formula": "max(peak_kW - 35, 0) * 5.65",
+      "cases": [
+        {
+          "assumed_billed_peak_kw": 150,
+          "demand_component_usd_month": 649.75,
+          "demand_component_usd_per_kwh": [
+            {
+              "metered_kwh_month": 6000,
+              "usd_per_kwh": 0.10829
+            },
+            {
+              "metered_kwh_month": 12000,
+              "usd_per_kwh": 0.05415
+            },
+            {
+              "metered_kwh_month": 24000,
+              "usd_per_kwh": 0.02707
+            }
+          ]
+        },
+        {
+          "assumed_billed_peak_kw": 300,
+          "demand_component_usd_month": 1497.25,
+          "demand_component_usd_per_kwh": [
+            {
+              "metered_kwh_month": 6000,
+              "usd_per_kwh": 0.24954
+            },
+            {
+              "metered_kwh_month": 12000,
+              "usd_per_kwh": 0.12477
+            },
+            {
+              "metered_kwh_month": 24000,
+              "usd_per_kwh": 0.06239
+            }
+          ]
+        },
+        {
+          "assumed_billed_peak_kw": 600,
+          "demand_component_usd_month": 3192.25,
+          "demand_component_usd_per_kwh": [
+            {
+              "metered_kwh_month": 6000,
+              "usd_per_kwh": 0.53204
+            },
+            {
+              "metered_kwh_month": 12000,
+              "usd_per_kwh": 0.26602
+            },
+            {
+              "metered_kwh_month": 24000,
+              "usd_per_kwh": 0.13301
+            }
+          ]
+        }
+      ]
+    },
+    "public_service": {
+      "sources": [
+        "D23",
+        "D24",
+        "D25",
+        "D26"
+      ],
+      "functional_to_resident_ratio": 1.9048,
+      "note": "Ratio of county reported populations, not daily service use or causal funding metric."
+    },
+    "miami_beach": {
+      "sources": [
+        "D14",
+        "D15",
+        "D16",
+        "D17"
+      ],
+      "phase_iii_notified_awards_usd": 18218544,
+      "note": "Awards, not outlay; Phase III only."
+    }
+  },
+  "assurance": {
+    "state": "not independently assured",
+    "limits": [
+      "No current parcel title or entitlement analysis, appraisal, actual payments, completed units, flood performance, causal attribution, or private family records.",
+      "No proof of institutional control from shared brand, capital, or contracts.",
+      "No current charging station award, assigned utility tariff, or AV operational authorization.",
+      "No private patient, passenger, driver, resident, or client identifiers."
+    ],
+    "review_requirements": [
+      "Check original executed instruments, permit conditions, payment documentation and current amendments.",
+      "Reconcile unit delivery, actual occupancy, rent and restrictions, traffic counts, and contract invoices against reporting dates.",
+      "Review assumptions and validate matched comparison design, service catchment, budgets and mutual aid.",
+      "Separate public records, reported assertions, calculations, hypotheses, and missing evidence."
+    ]
+  }
+}
