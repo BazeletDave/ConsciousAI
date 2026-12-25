@@ -580,3 +580,6 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 25, 2026 | Coastal resilience, external labor comparator and human agency
 
 [Comparative evidence and existing field reconciliation instrument](../../Integrated-Research-Journey/2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md) links Pittsburgh operator testimony (secondary reporting with company response), Dutch wearable privacy interim relief, independent evaluation capacity, the reported external Cybercab delivery and regional natural/physical infrastructure dependencies to existing Case Study 001. No new field session, earnings or mileage, site intervention, comparable causal result or independent assurance.
+
+
+[Community lifelines and verified service continuity](../../Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md) compares the existing November 17 corridor episode and December 17, 23 and 24 field records without adding rides or receipts. Preserves distinct time and distance boundaries, unmeasured service denominators and the operator's stop decision. See the linked source-locked crosswalk; independent review pending.
