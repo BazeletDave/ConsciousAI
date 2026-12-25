@@ -1,0 +1,23 @@
+# Agent authority, tokenized finance and Cardano
+Date: 2026-12-25. Status: candidate research extension; independent review pending.
+
+## Scope and provenance
+Extend existing GRI research, not a new project. Crosswalk to [global synthesis](../2026-Global-Research-Synthesis/README.md), [academic synthesis](../../autonomous-mobility-research/Academic-Synthesis-2026-12-10.md), and the [human leadership crosswalk](2026-12-25-human-leadership-integrative-crosswalk.md). One Stage Before supplies philosophical context; AI Paradox supplies the analytical framework. Financial methods studied with Dr. Lena Booth inform the proposed valuation lens, not a claim of faculty endorsement or a specific scholarly derivation. Earlier chronology requires separate primary-record verification.
+
+## Primary evidence register
+- NIST, 2026-02-17, [AI Agent Standards Initiative](https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure): standards initiative, not a binding mandate.
+- NIST, 2026-10-27, [Design Tenets](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems): proposed distinct identities, constrained delegation, revocable credentials, signed mandates, deterministic policy and independent evidence. No cryptocurrency requirement.
+- DTCC, 2026-10-28, [launch announcement](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live) and [service hub](https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub): operator reports production tokenization of eligible DTC-held securities under limited SEC no-action scope. Independent transaction verification and original SEC letter review pending. No Cardano integration established. Adjacent announcement dates do not demonstrate coordination.
+- Cardano, [native tokens](https://docs.cardano.org/native-tokens/learn/) and [fee structure](https://docs.cardano.org/about-cardano/explore-more/fee-structure): protocol documentation identifies ADA as principal fee currency and reward asset. Documentation is not evidence of agent adoption or investment returns.
+
+## Analytical model
+Separate identity credentials, delegated authorization, tokenized security entitlements, settlement assets, and native network currencies. They are not interchangeable. Hypothesis H1: regulated agent transactions increase demand for verifiable authority. H2: interoperable ledger infrastructure captures some of that demand. H3: Cardano captures a measurable share and generates incremental ADA demand. H1 does not entail H2 or H3. Compare conventional PKI/OAuth, permissioned ledgers, Ethereum and Solana; evaluate interoperability, privacy, revocation latency, legal finality, operational resilience, cost and institutional adoption. Never store personal identity data on an immutable public ledger without appropriate privacy analysis.
+
+## Eight dimensions
+Capability: deterministic enforcement separate from reasoning. Economics: fee demand, velocity, supply, substitution and cost. Institutions: accountable operators and settlement rules. Education: credential literacy. Time: expiry, revocation and historical verification. Knowledge: evidence quality and provenance. Sovereignty: jurisdiction, control and data residency. Legitimacy: accountable human authorization and independent review.
+
+## Validation and counterevidence
+Measure actual institutional integrations, verified agent transactions, attributable fees, incremental ADA demand, costs, circulating supply and competing architectures. Compare pre/post adoption with matched controls where feasible; avoid attributing market price movements to AI without identification. A conventional identity system satisfying regulatory requirements without a public chain weakens H2; adoption on competing networks or negligible incremental ADA demand weakens H3. Fee volume is not tokenholder cash flow; do not treat ADA as equity or extrapolate historical highs into fair value. No price target or investment recommendation.
+
+## Assurance gate
+Review original SEC no-action letter and applicable legal obligations; verify Cardano-specific agent identity implementations, production integrations and independently reproducible usage data; document source dates and limitations; review overlap with existing repository before promotion. No claim of mandatory ADA, faculty endorsement, causal validation, or independent assurance. Targeted repository search found DTCC and Lena Booth references and no Cardano result; search coverage is not exhaustive. No prior reviewed artifacts changed.
