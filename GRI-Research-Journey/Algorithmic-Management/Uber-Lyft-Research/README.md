@@ -576,3 +576,7 @@ Researcher confirmed December 4 session totals with additional screenshots: $284
 ## December 25, 2026 | Institutional mobility distribution and financial governance
 
 [Institutional mobility distribution and financial governance](../../Integrated-Research-Journey/2026-12-25-institutional-mobility-distribution-and-financial-governance.md) compares documented Tesla commercial inquiry and consumer booking constraints with Waymo enterprise programs and Ramp receipt integration, Uber Central and Autonomous Solutions, and market specific fleet partnerships. Applies complementary asset theory and separates availability, actual service, expense matching and independent assurance. No new ride, contract, deployment or ledger change.
+
+## December 25, 2026 | Coastal resilience, external labor comparator and human agency
+
+[Comparative evidence and existing field reconciliation instrument](../../Integrated-Research-Journey/2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md) links Pittsburgh operator testimony (secondary reporting with company response), Dutch wearable privacy interim relief, independent evaluation capacity, the reported external Cybercab delivery and regional natural/physical infrastructure dependencies to existing Case Study 001. No new field session, earnings or mileage, site intervention, comparable causal result or independent assurance.

@@ -1394,3 +1394,7 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Connected infrastructure, societal authority and human agency
 
 [Connected infrastructure, societal authority and human agency](2026-12-25-ai-paradox-connected-infrastructure-societal-authority.md) extends the existing AI Paradox framework from capability and mobility distribution to sensing, authorized data flows, delegated action, societal authority and human agency. Distinguishes Tesla issuer disclosures, regional BYD listings, congressional enrolled legislation and scoped connected product data rights from actual implementation. Applies existing H1 to H5 and the One Stage Before foundation; no new study, field evidence, espionage allegation or independent assurance.
+
+## December 25, 2026 | Human agency, coastal resilience and assurance capacity
+
+[Human agency, coastal resilience and the capacity to govern](2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md) reconciles nine distinct documentary leads from ten submitted news visuals, updating E13 and the Cybercab delivery stage while preserving ISR04. Connects the Cove scenario, natural and physical infrastructure, Keys AI Connect, external ridehail testimony, wearable privacy, independent evaluator capacity and global comparative governance. Distinguishes normative leadership, primary rulings, company disclosures, contested claims and actual outcomes. No new research program, field entries or independent assurance.
