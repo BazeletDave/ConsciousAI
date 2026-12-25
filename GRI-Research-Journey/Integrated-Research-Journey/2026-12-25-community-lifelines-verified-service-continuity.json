@@ -1,0 +1,138 @@
+{
+  "schema": "gri-continuity-evidence-crosswalk-v1",
+  "as_of": "2026-12-25",
+  "source_commit": "08f8261a178444c8474a5ee4abdf1302d2ca85c7",
+  "classification": "derived research candidate; independent review pending",
+  "purpose": "Retrospective evidence availability crosswalk, not new events, a service performance dataset, a signed assurance ledger or dashboard input.",
+  "null_semantics": "Not established in the cited record; no zero imputation. A null recovery clock also covers non-incident observations where no restoration episode is identified.",
+  "population_note": "Four selected nonrandom episodes, unequal scope; no complete eligible unique request denominator. Do not pool or score.",
+  "sources": {
+    "coastal": {
+      "path": "GRI-Research-Journey/Institutional-Research-Reports/AI-Governance-Paradox/SUSTAINABILITY-RESILIENCE-INTERTEMPORAL-JUSTICE-EXTENSION.md",
+      "blob_sha": "be987d3bb678d01529d86e435e2e19c134d6600f"
+    },
+    "dec17": {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-17-keys-ai-connect-field-observation.md",
+      "blob_sha": "b93dd8dd2b2711db05f8c0e0caf345389c53b2e4"
+    },
+    "dec23": {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-23-uber-exclusive-field-observation.md",
+      "blob_sha": "25906fb846121e5693e3adad3498ff3877bc7c7c"
+    },
+    "dec24": {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-24-keys-ai-connect-field-observation.md",
+      "blob_sha": "424c67c1089885de56f69585f578f70a7d33c7e4"
+    },
+    "health": {
+      "path": "GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/OPERATIONAL_HEALTH.md",
+      "blob_sha": "c7ff96c58c0910268d841bf2161ec827de6e81a3"
+    },
+    "principal": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-08-principal-operational-resilience-evidence.md",
+      "blob_sha": "58ee71f8618a34322312bb4334ab9502a6b27596"
+    },
+    "changi": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-10-changi-institutional-resilience-comparator.md",
+      "blob_sha": "d43c95a88921ee546ffc10a9d76fe161b12083d5"
+    },
+    "synthesis": {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md",
+      "blob_sha": "68ce37da47556a51fab9516d45f3fc03841e2690"
+    }
+  },
+  "cases": [
+    {
+      "id": "KEYS-2026-11-17",
+      "source": "coastal",
+      "existing_evidence_id": null,
+      "scope": "localized roadway closure",
+      "provenance": "prior record of official alert, reported reopening and researcher observation",
+      "service_outcome": "road reopening reported same day; downstream restoration not measured",
+      "completed_services": null,
+      "offer_aggregate": null,
+      "eligible_unique_request_count": null,
+      "verified_recovery_minutes": null,
+      "alternatives": "emergency air transport reported; capacity and community availability unmeasured",
+      "recourse": "not measured",
+      "ecological_outcome": "not measured",
+      "metrics": {}
+    },
+    {
+      "id": "KEYS-2026-12-17",
+      "source": "dec17",
+      "existing_evidence_id": "GRI-KAC-2026-12-17-01",
+      "scope": "single operator, regional weather and transport disruption",
+      "provenance": "researcher checkpoints and previously sourced regional warnings",
+      "service_outcome": "arrival and close reported; population access and restoration not established",
+      "completed_services": null,
+      "offer_aggregate": null,
+      "eligible_unique_request_count": null,
+      "verified_recovery_minutes": null,
+      "alternatives": "diversion reported; effectiveness not measured",
+      "recourse": "not measured",
+      "ecological_outcome": "not measured",
+      "metrics": {
+        "arrival_odometer_suffix": 6037,
+        "closing_odometer_suffix": 6074,
+        "prior_session_closing_odometer_suffix": 5833,
+        "return_checkpoint_miles": 37,
+        "return_checkpoint_minutes": 136,
+        "return_checkpoint_elapsed_mph": 16.32,
+        "prior_close_distance_proxy_miles": 241,
+        "reported_delay_lower_bound_minutes": 120,
+        "reported_delay_bound": "strictly greater; self-report; no matched baseline"
+      }
+    },
+    {
+      "id": "UBER-2026-12-23",
+      "source": "dec23",
+      "existing_evidence_id": "GRI-ALM-2026-12-23-01",
+      "scope": "one intentionally terminated Uber session",
+      "provenance": "prior record of platform summary and researcher odometer reports",
+      "service_outcome": "four trips reported completed; driver deliberately stopped",
+      "completed_services": 4,
+      "offer_aggregate": 6,
+      "eligible_unique_request_count": null,
+      "verified_recovery_minutes": null,
+      "alternatives": "operator exercised stop decision; no verified alternative coverage",
+      "recourse": "not measured",
+      "ecological_outcome": "not measured",
+      "metrics": {
+        "recorded_vehicle_miles": 60,
+        "reported_completed_trip_miles": 34.51,
+        "recorded_distance_residual_miles": 25.49,
+        "recorded_distance_residual_percent": 42.48,
+        "platform_online_seconds": 7800,
+        "reported_completed_trip_seconds": 4211,
+        "session_time_residual_seconds": 3589,
+        "session_time_residual_percent": 46.01
+      }
+    },
+    {
+      "id": "KEYS-2026-12-24",
+      "source": "dec24",
+      "existing_evidence_id": "GRI-KAC-2026-12-24-01",
+      "scope": "one direct prearranged transfer cycle",
+      "provenance": "researcher reported service, odometer, payment and cash purchase",
+      "service_outcome": "one direct transfer reported; empty return reported",
+      "completed_services": 1,
+      "offer_aggregate": null,
+      "eligible_unique_request_count": null,
+      "verified_recovery_minutes": null,
+      "alternatives": "direct coordination observed; shared road dependencies remain",
+      "recourse": "not measured",
+      "ecological_outcome": "not measured",
+      "metrics": {
+        "opening_odometer_suffix": 7522,
+        "closing_odometer_suffix": 7781,
+        "recorded_vehicle_miles": 259,
+        "precise_empty_return_miles": null,
+        "confirmed_elapsed_minutes": null,
+        "reported_receipts_usd": 240,
+        "reported_fuel_purchase_usd": 15.01,
+        "cash_receipts_less_fuel_purchase_usd": 224.99,
+        "reported_receipts_per_recorded_mile_usd": 0.9266
+      }
+    }
+  ]
+}

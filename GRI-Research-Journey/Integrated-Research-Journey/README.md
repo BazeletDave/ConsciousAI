@@ -1398,3 +1398,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Human agency, coastal resilience and assurance capacity
 
 [Human agency, coastal resilience and the capacity to govern](2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md) reconciles nine distinct documentary leads from ten submitted news visuals, updating E13 and the Cybercab delivery stage while preserving ISR04. Connects the Cove scenario, natural and physical infrastructure, Keys AI Connect, external ridehail testimony, wearable privacy, independent evaluator capacity and global comparative governance. Distinguishes normative leadership, primary rulings, company disclosures, contested claims and actual outcomes. No new research program, field entries or independent assurance.
+
+
+## December 25, 2026 | Community lifelines and verified service continuity
+
+[Community lifelines and verified service continuity](2026-12-25-community-lifelines-verified-service-continuity.md) and its [source-locked evidence crosswalk](2026-12-25-community-lifelines-verified-service-continuity.json) audit four existing mobility episodes without creating new field records. Distinguishes physical reopening, functional service restoration, human choice, ecological function and verified digital readiness. Reconciles bounded arithmetic, explicitly incomplete denominators and recovery clocks; primary FEMA, NIST and FHWA methods are planning context. No independent assurance or production changes.
