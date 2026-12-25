@@ -1,0 +1,343 @@
+{
+  "title": "Natural capital, mobility emissions and public authority: an Upper Keys resilience extension",
+  "as_of": "2026-12-25",
+  "base_commit": "0482bf23e272861afb8caece5ba06de0432c02da",
+  "classification": "Bounded documentary extension, source inspected; independent review pending",
+  "source_locks": [
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-ai-paradox-human-agency-coastal-resilience-and-assurance.md",
+      "blob_sha": "68ce37da47556a51fab9516d45f3fc03841e2690"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-islamorada-charging-and-geospatial-governance.md",
+      "blob_sha": "2448f0d92f7b41f321494aea8eac75641a516a77"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-community-lifelines-verified-service-continuity.md",
+      "blob_sha": "f892863846f5a623360f1fc7f1af70d08affa7a5"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-political-economy-insurance-public-authority.md",
+      "blob_sha": "3cdf231e6e27c06c01153f51b239945e618cf6b1"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-11-23-nvidia-leadership-ai-infrastructure-governance.md",
+      "blob_sha": "59d0e6882d3ca4916d9f685281b9fa60cc27a8fe"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/Digital-Bretton-Woods/2026-10-22-digital-bretton-woods-institutional-recovery.md",
+      "blob_sha": "47b0455671da229d90d4f48fd85f1690a299de51"
+    },
+    {
+      "path": "GRI-Research-Journey/Institutional-Research-Reports/AI-Governance-Paradox/SUSTAINABILITY-RESILIENCE-INTERTEMPORAL-JUSTICE-EXTENSION.md",
+      "blob_sha": "4c31fc37de8e83c96b1c273a8748a8065261c18b"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-11-03-official-flood-evidence-reconciliation.md",
+      "blob_sha": "0dc17e861ffd16f54b96a4a8fafcd5309ca9ea49"
+    },
+    {
+      "path": "GRI-Research-Journey/Algorithmic-Management/Uber-Lyft-Research/2026-12-24-keys-ai-connect-field-observation.md",
+      "blob_sha": "424c67c1089885de56f69585f578f70a7d33c7e4"
+    },
+    {
+      "path": "GRI-Research-Journey/Research-Governance/Tiger-Legacy/README.md",
+      "blob_sha": "27b6bd42cbfe317d737f779b793cffb8f140250f"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/README.md",
+      "blob_sha": "30d550756db09b1f69dca3de52e681c56569e778"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-23-ai-paradox-globalization-physical-ai-and-resilient-infrastructure.md",
+      "blob_sha": "77c6272b6f2bf7d4a8294effcc59ee0a9cc4b90f"
+    },
+    {
+      "path": "GRI-Research-Journey/Integrated-Research-Journey/2026-12-25-autonomous-mobility-risk-fiscal-incidence.md",
+      "blob_sha": "427657e3c691cfb17d71198095dda5db6ad90fc7"
+    }
+  ],
+  "sources": [
+    {
+      "id": "M01",
+      "title": "Monroe County Property Appraiser",
+      "url": "https://www.mcpafl.org/",
+      "scope": "Official public record portal; current parcel record, title and value classification not obtained.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M02",
+      "title": "Florida Department of Revenue, taxpayers",
+      "url": "https://floridarevenue.com/Property/Pages/Taxpayers.aspx",
+      "scope": "Distinguishes just, assessed and taxable values; no parcel-specific determination.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M03",
+      "title": "Monroe County, ROGO/NROGO System",
+      "url": "https://www.monroecounty-fl.gov/186/ROGONROGO-System",
+      "scope": "Growth allocation protects natural resources and hurricane evacuation; 657 new allocations authorized; current rule changes do not establish this parcel's eligibility.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M04",
+      "title": "Florida DEP, Mangroves",
+      "url": "https://floridadep.gov/water/submerged-lands-environmental-resources-coordination/content/mangroves",
+      "scope": "Mangrove Trimming and Preservation Act and permit pathways; not a permit or jurisdictional determination.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M05",
+      "title": "US Army Corps of Engineers, Florida regulatory program",
+      "url": "https://www.sad.usace.army.mil/Missions/Regulatory/Florida/",
+      "scope": "Section 404 jurisdiction and litigation update; confirm current applicable authority before any work.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M06",
+      "title": "Monroe County, Acquisition of Conservation Land",
+      "url": "https://www.monroecounty-fl.gov/1267/Acquisition-of-Conservation-Land",
+      "scope": "Conservation land acquisition program; no eligible property or offered compensation established.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M07",
+      "title": "Monroe County, Density Reduction Program",
+      "url": "https://www.monroecounty-fl.gov/1270/Density-Reduction-Program",
+      "scope": "Distinct program directed at lands without significant habitat and with TDR; do not infer eligibility or transferable rights from ownership.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M08",
+      "title": "Narayan et al., 2025 arXiv version, The spatially variable effects of mangroves on flood depths and losses from storm surges in Florida",
+      "url": "https://arxiv.org/abs/2506.09078",
+      "scope": "Model estimates spatially variable storm protection; preprint inspected, final journal full text unavailable; not a Keys site-specific valuation.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M09",
+      "title": "City of Miami Beach, Venetian Islands Change Order No. 3 memorandum, Jan 13 2016",
+      "url": "https://docmgmt.miamibeachfl.gov/WebLink/edoc/227715/R7C-Execute%20CO%203%20ROW%20Infrastructure%20Improvements%20-%20Venetian%20Islands.pdf?dbid=0&repo=CityClerk#page=6",
+      "scope": "Staff recommended $13,483,651 change order including $12,125,260 pump stations. Proposed/appropriated funding is not actual disbursement or realized protection.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M10",
+      "title": "City of Miami Beach, Capital Improvement Projects",
+      "url": "https://www.miamibeachfl.gov/city-hall/cip/",
+      "scope": "Documents city infrastructure investment priorities; does not quantify avoided incidents.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M11",
+      "title": "FLHSMV, Traffic Crash Facts 2023, pages 50 and 65",
+      "url": "https://www.flhsmv.gov/pdf/crashreports/crash_facts_2023_ada.pdf",
+      "scope": "Visually checked county rows on PDF pages 50 and 65; historical annual counts, not segment data or 2026 figures.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M12",
+      "title": "US EPA, Greenhouse Gas Emissions from a Typical Passenger Vehicle",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle",
+      "scope": "8.887 kg CO2 per gallon gasoline combustion; EV no tailpipe exhaust CO2.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M13",
+      "title": "US EPA, eGRID 2023 rev. 2 summary data",
+      "url": "https://www.epa.gov/egrid/summary-data",
+      "scope": "FRCC subregion average generation output CO2 rate 782.262 lb/MWh; not a marginal or charging-hour mix.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M14",
+      "title": "Bass Pro Shops, Cheeca Lodge announcement, June 23 2026",
+      "url": "https://about.basspro.com/wp-content/uploads/2026/06/BASS-PRO-SHOPS-ACQUIRES-HISTORIC-CHEECA-LODGE.pdf",
+      "scope": "Announced acquisition agreement and intended hospitality strategy. No transaction price.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M15",
+      "title": "JLL, July 13 2026 Cheeca Lodge sale announcement",
+      "url": "https://www.jll.com/en-us/newsroom/jll-arranges-the-sale-of-the-iconic-cheeca-lodge-and-spa",
+      "scope": "Transaction intermediary reports sale of developed 27-acre 254-room resort; no price provided; commercial comparison only, not raw wetland comparable.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M16",
+      "title": "ALDI, Key Largo recruitment listing",
+      "url": "https://careers.aldi.us/employment/key-largo-florida-united-states-store-associate-jobs/61/45944/6252001-4155751-4164762-4160795/4",
+      "scope": "Issuer identifies local store location; no opening date, prior occupancy, site approval, parcel relationship, traffic effects or drainage evidence.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M17",
+      "title": "NVIDIA FY2026 Form 10-K, Competition",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm?pubDate=20260831",
+      "scope": "Issuer identifies AMD, Intel, Huawei, internal accelerator and automotive SoC competition, including Tesla; reliance on external manufacturing and memory suppliers. No antitrust finding.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M18",
+      "title": "IMF, Articles of Agreement",
+      "url": "https://www.imf.org/en/publications/ft/aa/index",
+      "scope": "Adopted July 22 1944 at Bretton Woods; international monetary cooperation; analogy, not claim AI treaty exists.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M19",
+      "title": "UN, Global Digital Compact",
+      "url": "https://www.un.org/global-digital-compact/en",
+      "scope": "2024 intergovernmental digital cooperation framework.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M20",
+      "title": "UN, AI Panel and Dialogue terms",
+      "url": "https://www.un.org/global-digital-compact/en/ai",
+      "scope": "UNGA resolution 79/325, Aug 26 2025, sets scientific panel and global dialogue; no global AI enforcement authority established.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M21",
+      "title": "TGL, SoFi Center",
+      "url": "https://tglgolf.com/articles/2025/09/tgl-sofi-center-explained",
+      "scope": "Palm Beach Gardens venue; public illustration of sport and digital infrastructure, not corporate valuation.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M22",
+      "title": "TaylorMade Golf, Sun Day Red announcement, Feb 12 2024",
+      "url": "https://www.taylormadegolf.com/clubhouse/914138-taylormadegolf-and-tiger-woods-announce-historic-new-apparel-and-footwear-brand-sun-day-red.html?lang=en_MX",
+      "scope": "Woods and TaylorMade brand launch; not revenue, profitability or valuation evidence.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M23",
+      "title": "PopStroke, About",
+      "url": "https://popstroke.com/about/",
+      "scope": "Company identifies Tiger Woods as investor; no implication of endorsement, affiliation with GRI or comparative conduct.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "M24",
+      "title": "Florida DEP, Mangrove FAQ",
+      "url": "https://floridadep.gov/water/submerged-lands-environmental-resources-coordination/content/mangrove-frequently-asked",
+      "scope": "Removal and trimming are distinct; exemptions and mitigation are conditional.",
+      "checked": "2026-12-25"
+    }
+  ],
+  "private_evidence": {
+    "description": "Contributor-supplied historic survey, thematic habitat maps and property-record imagery; independently authenticated current title/roll, area, entitlements and wetland jurisdiction not obtained.",
+    "public_handling": "No images, names, parcel IDs, fiduciary arrangements, exact survey references, private valuation or personal relationships included. Existing site terminology retained as a research label, not official designation."
+  },
+  "crash_baseline": {
+    "geography": "Monroe County, all roads; statewide report, not parcel vicinity",
+    "source": "M11",
+    "counts": [
+      {
+        "year": 2021,
+        "total_crashes": 1434,
+        "total_fatalities": 20,
+        "total_injured": 920,
+        "alcohol_confirmed_crashes": 38,
+        "alcohol_confirmed_fatalities": 1,
+        "alcohol_confirmed_injured": 16
+      },
+      {
+        "year": 2022,
+        "total_crashes": 1408,
+        "total_fatalities": 12,
+        "total_injured": 837,
+        "alcohol_confirmed_crashes": 46,
+        "alcohol_confirmed_fatalities": 4,
+        "alcohol_confirmed_injured": 18
+      },
+      {
+        "year": 2023,
+        "total_crashes": 1401,
+        "total_fatalities": 18,
+        "total_injured": 925,
+        "alcohol_confirmed_crashes": 28,
+        "alcohol_confirmed_fatalities": 2,
+        "alcohol_confirmed_injured": 8
+      }
+    ],
+    "notes": "Alcohol confirmed is the report's category, not all alcohol-involved cases, DUI arrests or citations; drug-and-alcohol separately tabulated. No corridor crash rate without VMT."
+  },
+  "energy_sensitivity": {
+    "classification": "Synthetic equal-distance comparison, not a measured trip or economic forecast",
+    "parameters": {
+      "gasoline_kg_co2_per_gallon": 8.887,
+      "gasoline_usd_per_gallon": 3.449,
+      "frcc_2023_co2_lb_per_mwh": 782.262,
+      "lb_to_kg": 0.45359237,
+      "illustrative_grid_delivery_efficiency": 0.95,
+      "ev_wall_kwh_per_mile": 0.3,
+      "ev_usd_per_kwh": [
+        0.15,
+        0.4
+      ],
+      "distance_miles": 259,
+      "mpg": [
+        25,
+        40
+      ]
+    },
+    "frcc_generation_kg_co2_per_kwh": 0.354828,
+    "scenarios": [
+      {
+        "mode": "gasoline",
+        "mpg": 25,
+        "distance_miles": 259,
+        "gallons": 10.36,
+        "energy_cost_usd": 35.73,
+        "tailpipe_co2_kg": 92.07,
+        "grid_co2_kg": null
+      },
+      {
+        "mode": "gasoline",
+        "mpg": 40,
+        "distance_miles": 259,
+        "gallons": 6.475,
+        "energy_cost_usd": 22.33,
+        "tailpipe_co2_kg": 57.54,
+        "grid_co2_kg": null
+      },
+      {
+        "mode": "EV",
+        "usd_per_wall_kwh": 0.15,
+        "distance_miles": 259,
+        "wall_kwh": 77.7,
+        "generation_kwh": 81.7895,
+        "energy_cost_usd": 11.65,
+        "tailpipe_co2_kg": 0,
+        "grid_co2_kg": 29.02
+      },
+      {
+        "mode": "EV",
+        "usd_per_wall_kwh": 0.4,
+        "distance_miles": 259,
+        "wall_kwh": 77.7,
+        "generation_kwh": 81.7895,
+        "energy_cost_usd": 31.08,
+        "tailpipe_co2_kg": 0,
+        "grid_co2_kg": 29.02
+      }
+    ],
+    "excludes": "Fuel refining and upstream gas supply, infrastructure and vehicle manufacture, electricity marginal mix, battery replacement, non-exhaust pollutants, depreciation, insurance, tolls and labor. 5% electricity delivery loss and efficiency values are assumptions. Fuel price from prior field record but not confirmed as current general price."
+  },
+  "review_gates": [
+    "Current parcel and title verification by authorized custodian; local zoning, habitat/wetland delineation, TDR/ROGO and permit analysis by qualified professionals",
+    "Independent coastal engineer model paired flood and water-quality conditions, uncertainty and distribution of effects",
+    "Validated segment-specific crash and exposure data; crash causation not assumed",
+    "Metered full-cycle fleet energy and matched routes; no duplicate fuel cash deduction",
+    "Public budget appropriation, obligations, paid invoices and measured performance distinguished; public sources only",
+    "Conflicts of interest declared and independent appraiser/assurance reviewer appointed before property-specific conclusions or financing",
+    "Privacy, accessibility, data minimization, public appeal and emergency override reviewed; public reporting only at aggregated level"
+  ],
+  "no_new_field_observations": true,
+  "no_appraisal": true,
+  "no_site_entitlement": true,
+  "no_independent_assurance": true
+}

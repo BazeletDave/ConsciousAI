@@ -1416,3 +1416,8 @@ The [existing Quest research extension](../Algorithmic-Management/Uber-Lyft-Rese
 ## December 25, 2026 | Autonomous mobility, risk and fiscal incidence
 
 [Autonomous mobility: safety dividend, fiscal incidence and public capacity](2026-12-25-autonomous-mobility-risk-fiscal-incidence.md) and the [source-locked scenario register](2026-12-25-autonomous-mobility-risk-fiscal-incidence.json) add Swiss Re's December 2026 Waymo third-party liability frequency comparator (full paper access limited), dated federal and Monroe fuel finance, Singapore ERP policy and identifiable-data distinction, Chinese Road Law consultation, BLS contrary labor outlook, FTA accessibility, and existing Keys continuity evidence. Reproducible hypothetical loss-frequency/severity and tax-equivalence sensitivities rather than predictions; no national extrapolation, local rollout, new trips, tax proposal or independent assurance.
+
+
+## December 25, 2026 | Natural capital, mobility emissions and public authority
+
+[Upper Keys natural capital, mobility emissions and public authority](2026-12-25-natural-capital-mobility-emissions-public-authority.md) and [source-locked evidence and scenario register](2026-12-25-natural-capital-mobility-emissions-public-authority.json) extend the existing Mangrove Cove concept, coastal resilience and risk/fiscal work through official land-use and tax guidance, verified historical county crash tables, a public stormwater capital comparator, source-qualified resort investment, equal-distance energy and CO2 sensitivity, and international AI governance. Private parcel and family records are not published; no appraisal, title or entitlements established, new trips, environmental finding or independent assurance.
