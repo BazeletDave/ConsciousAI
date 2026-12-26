@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-26",
+  "status": "descriptive extension; independent review pending",
+  "scope": "Existing Study 001, Keys AI Connect Case Study 001, AI Paradox; no new field session or assurance",
+  "provenance": {
+    "batch_file_count": 9,
+    "unique_byte_sequences_within_batch": 9,
+    "source": "founder supplied screenshots, visual inspection and restricted SHA-256 comparison",
+    "time_note": "display clocks; presumed Eastern, capture timestamps not independently established",
+    "raw_media_public": false,
+    "aggregate_creator_disclosure": "founder confirmed separately on December 26; no direct consent instrument audited",
+    "comment_sample": {
+      "screenshots": 5,
+      "additional_comment_in_metric_screenshot": 1,
+      "distinct_substantive_complete_units_within_batch": 10,
+      "distinct_verified_people": null,
+      "repeated_categorical_rejection_removed": 1,
+      "repeated_unrelated_solicitation_excluded": true,
+      "truncated_context_excluded": true,
+      "founder_reply_excluded_from_consumer_units": true,
+      "unique_across_days": null,
+      "representative": false
+    }
+  },
+  "facebook": {
+    "observations": [
+      {
+        "case_id": "Cybercab",
+        "date": "2026-12-25",
+        "display_local_time": "17:14",
+        "age_hours_displayed": 3,
+        "views_rounded": 16500,
+        "reactions": 121,
+        "comments": 56,
+        "shares": 3,
+        "source": "prior baseline"
+      },
+      {
+        "case_id": "Cybercab",
+        "date": "2026-12-25",
+        "display_local_time": "17:20",
+        "age_hours_displayed": null,
+        "views_rounded": 20700,
+        "reactions": 126,
+        "comments": 62,
+        "shares": 5,
+        "source": "prior comparative observation"
+      },
+      {
+        "case_id": "Cybercab",
+        "date": "2026-12-26",
+        "display_local_time": "06:21",
+        "age_hours_displayed": 16,
+        "views_rounded": 34400,
+        "reactions": 191,
+        "comments": 107,
+        "shares": 8,
+        "source": "DEC26-F1"
+      },
+      {
+        "case_id": "FB-2026-12-10-traffic",
+        "date": "2026-12-26",
+        "display_local_time": "06:21",
+        "age_hours_displayed": null,
+        "views_rounded": 70400,
+        "reactions": 88,
+        "comments": 39,
+        "shares": 23,
+        "source": "DEC26-F2; unchanged from prior benchmark"
+      },
+      {
+        "case_id": "FB-2026-12-12-G20",
+        "date": "2026-12-26",
+        "display_local_time": "06:21",
+        "age_hours_displayed": null,
+        "views_rounded": 17600,
+        "reactions": 13,
+        "comments": null,
+        "shares": 1,
+        "source": "DEC26-F3; unchanged from prior benchmark"
+      }
+    ],
+    "derived": {
+      "cybercab_from_1720": {
+        "elapsed_display_minutes": 781,
+        "views_change_approx": 13700,
+        "views_change_percent": 66.18,
+        "reactions_change": 65,
+        "comments_change": 45,
+        "shares_change": 3,
+        "interactions_change": 113,
+        "displayed_views_change_per_hour_approx": 1052
+      },
+      "cybercab_from_1714": {
+        "elapsed_display_minutes": 787,
+        "views_change_approx": 17900,
+        "interactions_change": 126
+      },
+      "cybercab_current_interactions": 306,
+      "cybercab_current_interactions_per_view_pct": 0.89,
+      "dec10_interactions": 150,
+      "dec10_interactions_per_view_pct": 0.213,
+      "ratio_of_interactions_per_view": 4.17,
+      "three_post_snapshot": {
+        "views_rounded_sum": 122400,
+        "reactions": 292,
+        "comments_lower_bound": 146,
+        "shares": 32,
+        "visible_interactions_lower_bound": 470,
+        "unique_reach": null
+      },
+      "prior_g20_milestones_matched_to_post_ids": false,
+      "paid_vs_organic": null
+    }
+  },
+  "instagram": {
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "baseline": "B1",
+        "followers": 818,
+        "following": 919,
+        "posts": 96
+      },
+      {
+        "date": "2026-12-23",
+        "baseline": "B5 pre-referral",
+        "followers": 820,
+        "following": 921,
+        "posts": 96
+      },
+      {
+        "date": "2026-12-25",
+        "baseline": "prior 17:20 observation",
+        "followers": 883,
+        "following": 974,
+        "posts": 102
+      },
+      {
+        "date": "2026-12-26",
+        "baseline": "DEC26-I1 display 06:22",
+        "followers": 905,
+        "following": 998,
+        "posts": 104
+      }
+    ],
+    "derived": [
+      {
+        "baseline": "B1",
+        "net_followers": 87,
+        "percent": 10.64
+      },
+      {
+        "baseline": "B5 pre-referral",
+        "net_followers": 85,
+        "percent": 10.37
+      },
+      {
+        "baseline": "prior 17:20 observation",
+        "net_followers": 22,
+        "percent": 2.49
+      }
+    ],
+    "directly_attributed_follows": null,
+    "causal_referral_uplift": null
+  },
+  "scenarios": {
+    "subscription": {
+      "type": "nominal illustrative; no forecast",
+      "reported_purchase": 29990,
+      "reported_monthly": 299,
+      "first_free_months": 1,
+      "annual_paid_months": 12,
+      "annual_run_rate": 3588,
+      "five_year_calendar_paid_months": 59,
+      "five_year_subscription": 17641,
+      "five_year_purchase_plus_subscription": 47631,
+      "ten_year_calendar_paid_months": 119,
+      "ten_year_subscription": 35581,
+      "ten_year_purchase_plus_subscription": 65571,
+      "fully_paid_five_year_subscription": 17940,
+      "fully_paid_ten_year_subscription": 35880,
+      "source_urls": [
+        "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+        "https://www.tesla.com/configurator/api/v4/terms?locale=en_US&model=cc&saleType=Sale",
+        "https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale"
+      ],
+      "excluded": "financing, taxes, registration, transportation fees, physical operating expenses, insurance, discounts and residual value; price may change"
+    },
+    "recovery": {
+      "type": "hypothetical sensitivity only; no measured quantities",
+      "annual_cohort_recoveries_assumed": 100000,
+      "conventional_unit_cost_assumed": 500,
+      "autonomous_unit_cost_assumed": 100,
+      "eligible_fraction_scenarios": [
+        {
+          "eligible_fraction": 0,
+          "gross_cost_difference": 0
+        },
+        {
+          "eligible_fraction": 0.1,
+          "gross_cost_difference": 4000000
+        },
+        {
+          "eligible_fraction": 0.5,
+          "gross_cost_difference": 20000000
+        }
+      ],
+      "formula": "N * e * (C - A)",
+      "excluded": "incremental implementation, exception, legal, cyber, safety, insurance, remediation and other nonincluded costs",
+      "implementation_established": false
+    }
+  }
+}
