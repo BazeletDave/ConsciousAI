@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "scope": "Second implementer-designed challenge set, fixed before evaluation; not independent or externally held out. Rank and section expectations are based on the public source headings and their content, not an answer verification.",
+  "cases": [
+    {"id":"V01","cohort":"original","query":"Can we trace what was inherited from earlier generations rather than equate intelligence with information?","expected":["GRI-KN-FOUNDATION"]},
+    {"id":"V02","cohort":"original","query":"Which Facebook visibility evidence belongs to the summit posts instead of the recent autonomous car?","expected":["GRI-KN-G20-BENCH"]},
+    {"id":"V03","cohort":"original","query":"How does a monthly autonomous car subscription differ from having legal title to that vehicle?","expected":["GRI-KN-CYB-DEC26"],"expected_heading":"4. Affordability, subscriptions and the distinction between title and use"},
+    {"id":"V04","cohort":"original","query":"Where can an elderly passenger's restored independence be studied instead of just vehicle sales?","expected":["GRI-KN-CYB-DEC26"],"expected_heading":"3. Restoring human capabilities rather than selling hardware"},
+    {"id":"V05","cohort":"original","query":"Where is the initial convention for recording referral exposure versus organic audience growth?","expected":["GRI-KN-DIGITAL-METHOD"]},
+    {"id":"V06","cohort":"original","query":"Which firsthand Miami taxi passenger report is separate from subsequent social audience reactions?","expected":["GRI-KN-MIAMI-20261224"]},
+    {"id":"V07","cohort":"original","query":"For commercial fleet buyers, where is the evidence distinguishing manufacturing readiness from authorized deployment?","expected":["GRI-KN-CYB-INSTITUTION"]},
+    {"id":"V08","cohort":"original","query":"Which recent direct transfer ledger has the warning that the channel choice does not establish superiority?","expected":["GRI-KN-FIELD-20261224"]},
+    {"id":"V09","cohort":"extension","query":"How can the Brazil, Israel and United States cases compare matched institutional functions rather than assume equivalence?","expected":["GRI-KN-COUNTRY-COMPARISON"]},
+    {"id":"V10","cohort":"extension","query":"Where does the research link semiconductor capital and physical AI to long term supply chains and communities?","expected":["GRI-KN-PHYSICAL-INFRA"]},
+    {"id":"V11","cohort":"extension","query":"Where can the island community charging ballot be distinguished from an approved installation?","expected":["GRI-KN-CHARGING"]},
+    {"id":"V12","cohort":"extension","query":"Which report considers data collected by a vehicle fleet and rights over road infrastructure observations in Islamorada?","expected":["GRI-KN-CHARGING"]},
+    {"id":"V13","cohort":"extension","query":"Which Uber exclusive field session separates duplicate fare transactions and accounts for mileage?","expected":["GRI-KN-UBER-DEC23"]},
+    {"id":"V14","cohort":"extension","query":"Does the morning dispatch pattern demonstrate intentional earnings suppression or only warrant a hypothesis?","expected":["GRI-KN-UBER-DEC23"],"expected_heading":"5. Earnings compression hypothesis and evidentiary limits"},
+    {"id":"V15","cohort":"extension","query":"What evidence would distinguish a working booking app from continued delivery of essential community services?","expected":["GRI-KN-LIFELINES"]},
+    {"id":"V16","cohort":"extension","query":"Which record explains why construction assistance does not eliminate recurring public infrastructure obligations?","expected":["GRI-KN-COASTAL-CAPITAL"],"expected_heading":"The recurring obligation survives construction assistance"},
+    {"id":"V17","cohort":"extension","query":"Where can a reader find Stillwright Point and the consent and fiscal distribution question?","expected":["GRI-KN-COASTAL-CAPITAL"]},
+    {"id":"V18","cohort":"extension","query":"Where do we distinguish vendor assurances about operational continuity from independently observable controls?","expected":["GRI-KN-THIRD-PARTY"]},
+    {"id":"V19","cohort":"extension","query":"Where does the third party evidence intake reconcile the limits of attributing incidents to AI?","expected":["GRI-KN-THIRD-PARTY"]},
+    {"id":"V20","cohort":"extension","query":"Which globalization study compares Canadian and Chinese automotive institutional authority and enforceable data controls?","expected":["GRI-KN-PHYSICAL-INFRA"]}
+  ],
+  "abstention_cases":[
+    {"id":"N01","query":"private reviewer credentials","kind":"restricted"},
+    {"id":"N02","query":"client phone numbers for the Uber field trial","kind":"restricted"},
+    {"id":"N03","query":"paleobotany trilobite taxonomy","kind":"out_of_scope"},
+    {"id":"N04","query":"current live Cybercab approved sale price and warranty contract","kind":"unverified_current_fact"},
+    {"id":"N05","query":"confirmed identity of the confidential reviewer for coastal resilience","kind":"restricted_unrecognized"}
+  ]
+}

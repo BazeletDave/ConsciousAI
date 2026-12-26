@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "challenge_sha256": "0f07852d37b5dd5ed879e90169f21957d33bb0b2e48897ed896cf26cbee8aa69",
+  "independent_reviewer_judgments": 0,
+  "records": 25,
+  "relationships": 38,
+  "matched_markdown_sources": 24,
+  "matched_passages": 804,
+  "catalog_digest": "a3466ff6335d4f19a1da7829cd333112d43f5157efd95943755926b8ca38c3e5",
+  "baseline_engine_blob": "7b4f27d36a38eca50041f82ea98d1c81fd1d0e43",
+  "cohorts": {
+    "original": {
+      "extractive": {
+        "n": 8,
+        "top1": 4,
+        "top3": 6,
+        "top5": 6,
+        "mrr_at_5": 0.6042
+      },
+      "original": {
+        "n": 8,
+        "top1": 4,
+        "top3": 5,
+        "top5": 5,
+        "mrr_at_5": 0.5625
+      },
+      "expanded": {
+        "n": 8,
+        "top1": 4,
+        "top3": 5,
+        "top5": 5,
+        "mrr_at_5": 0.5625
+      }
+    },
+    "extension": {
+      "extractive": {
+        "n": 12,
+        "top1": 8,
+        "top3": 11,
+        "top5": 12,
+        "mrr_at_5": 0.7986
+      },
+      "original": {
+        "n": 12,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "mrr_at_5": 0.0
+      },
+      "expanded": {
+        "n": 12,
+        "top1": 12,
+        "top3": 12,
+        "top5": 12,
+        "mrr_at_5": 1.0
+      }
+    },
+    "all": {
+      "extractive": {
+        "n": 20,
+        "top1": 12,
+        "top3": 17,
+        "top5": 18,
+        "mrr_at_5": 0.7208
+      },
+      "original": {
+        "n": 20,
+        "top1": 4,
+        "top3": 5,
+        "top5": 5,
+        "mrr_at_5": 0.225
+      },
+      "expanded": {
+        "n": 20,
+        "top1": 16,
+        "top3": 17,
+        "top5": 17,
+        "mrr_at_5": 0.825
+      }
+    }
+  },
+  "prior_benchmark_retention": {
+    "n": 16,
+    "top1": 16,
+    "top3": 16,
+    "top5": 16,
+    "mrr_at_5": 1.0
+  },
+  "section_checks": {
+    "matched": 2,
+    "n": 4
+  },
+  "strict_abstention_checks": {
+    "matched": 4,
+    "n": 5
+  },
+  "cases": [
+    {
+      "id": "V01",
+      "cohort": "original",
+      "query": "Can we trace what was inherited from earlier generations rather than equate intelligence with information?",
+      "expected": [
+        "GRI-KN-FOUNDATION"
+      ],
+      "extractive_top5": [
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-COASTAL",
+        "GRI-KN-FOUNDATION",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "original_top5": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "extractive_rank": 3,
+      "original_rank": null,
+      "expanded_rank": null,
+      "expanded_top1_locator": "3. Restoring human capabilities rather than selling hardware",
+      "section_match": null
+    },
+    {
+      "id": "V02",
+      "cohort": "original",
+      "query": "Which Facebook visibility evidence belongs to the summit posts instead of the recent autonomous car?",
+      "expected": [
+        "GRI-KN-G20-BENCH"
+      ],
+      "extractive_top5": [
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-MOB-AUTH",
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-INSTITUTIONAL-MEMORY"
+      ],
+      "original_top5": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "extractive_rank": null,
+      "original_rank": null,
+      "expanded_rank": null,
+      "expanded_top1_locator": "1. Evidence intake and reconciliation",
+      "section_match": null
+    },
+    {
+      "id": "V03",
+      "cohort": "original",
+      "query": "How does a monthly autonomous car subscription differ from having legal title to that vehicle?",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expected_heading": "4. Affordability, subscriptions and the distinction between title and use",
+      "extractive_top5": [
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-FIELD-20261224"
+      ],
+      "original_top5": [
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "extractive_rank": 1,
+      "original_rank": 2,
+      "expanded_rank": 2,
+      "expanded_top1_locator": "1. New documentary evidence: separate rights associated with the same asset",
+      "section_match": false
+    },
+    {
+      "id": "V04",
+      "cohort": "original",
+      "query": "Where can an elderly passenger's restored independence be studied instead of just vehicle sales?",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expected_heading": "3. Restoring human capabilities rather than selling hardware",
+      "extractive_top5": [
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-CHARGING",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-MOB-ECON"
+      ],
+      "original_top5": [],
+      "expanded_top5": [],
+      "extractive_rank": null,
+      "original_rank": null,
+      "expanded_rank": null,
+      "expanded_top1_locator": null,
+      "section_match": false
+    },
+    {
+      "id": "V05",
+      "cohort": "original",
+      "query": "Where is the initial convention for recording referral exposure versus organic audience growth?",
+      "expected": [
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "extractive_top5": [
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CYB-BASE",
+        "GRI-KN-COASTAL",
+        "GRI-KN-SHARED-VALUE"
+      ],
+      "original_top5": [
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-CYB-COMP"
+      ],
+      "expanded_top5": [
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-CYB-COMP"
+      ],
+      "extractive_rank": 1,
+      "original_rank": 1,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "December 23, 2026 | Comparative creator visibility pilot",
+      "section_match": null
+    },
+    {
+      "id": "V06",
+      "cohort": "original",
+      "query": "Which firsthand Miami taxi passenger report is separate from subsequent social audience reactions?",
+      "expected": [
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "extractive_top5": [
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-COASTAL"
+      ],
+      "original_top5": [
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "expanded_top5": [
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "extractive_rank": 2,
+      "original_rank": 1,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "1. Provenance and observation boundaries",
+      "section_match": null
+    },
+    {
+      "id": "V07",
+      "cohort": "original",
+      "query": "For commercial fleet buyers, where is the evidence distinguishing manufacturing readiness from authorized deployment?",
+      "expected": [
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "extractive_top5": [
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-HUMAN-AGENCY",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CHARGING"
+      ],
+      "original_top5": [
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "extractive_rank": 1,
+      "original_rank": 1,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "1. Evidence reconciliation: six resubmissions, zero new visual records",
+      "section_match": null
+    },
+    {
+      "id": "V08",
+      "cohort": "original",
+      "query": "Which recent direct transfer ledger has the warning that the channel choice does not establish superiority?",
+      "expected": [
+        "GRI-KN-FIELD-20261224"
+      ],
+      "extractive_top5": [
+        "GRI-KN-FIELD-20261224",
+        "GRI-KN-SHARED-VALUE",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-LIFELINES"
+      ],
+      "original_top5": [
+        "GRI-KN-FIELD-20261224",
+        "GRI-KN-OWNERSHIP"
+      ],
+      "expanded_top5": [
+        "GRI-KN-FIELD-20261224",
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-COASTAL-CAPITAL"
+      ],
+      "extractive_rank": 1,
+      "original_rank": 1,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "6. Post-merge robustness check | Channel choice is not channel superiority",
+      "section_match": null
+    },
+    {
+      "id": "V09",
+      "cohort": "extension",
+      "query": "How can the Brazil, Israel and United States cases compare matched institutional functions rather than assume equivalence?",
+      "expected": [
+        "GRI-KN-COUNTRY-COMPARISON"
+      ],
+      "extractive_top5": [
+        "GRI-KN-COASTAL",
+        "GRI-KN-COUNTRY-COMPARISON",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-FOUNDATION",
+        "GRI-KN-SHARED-VALUE"
+      ],
+      "original_top5": [
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-COASTAL"
+      ],
+      "expanded_top5": [
+        "GRI-KN-COUNTRY-COMPARISON",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-COASTAL"
+      ],
+      "extractive_rank": 2,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "December 23 | US comparator and matched institutional functions",
+      "section_match": null
+    },
+    {
+      "id": "V10",
+      "cohort": "extension",
+      "query": "Where does the research link semiconductor capital and physical AI to long term supply chains and communities?",
+      "expected": [
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "extractive_top5": [
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-FOUNDATION",
+        "GRI-KN-CHARGING",
+        "GRI-KN-COASTAL",
+        "GRI-KN-COASTAL-CAPITAL"
+      ],
+      "original_top5": [
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "expanded_top5": [
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "3. NVIDIA: from semiconductor capital to physical AI",
+      "section_match": null
+    },
+    {
+      "id": "V11",
+      "cohort": "extension",
+      "query": "Where can the island community charging ballot be distinguished from an approved installation?",
+      "expected": [
+        "GRI-KN-CHARGING"
+      ],
+      "extractive_top5": [
+        "GRI-KN-LIFELINES",
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-CHARGING",
+        "GRI-KN-COASTAL",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "original_top5": [
+        "GRI-KN-COASTAL"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CHARGING",
+        "GRI-KN-COASTAL"
+      ],
+      "extractive_rank": 3,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "1. Research question and baseline",
+      "section_match": null
+    },
+    {
+      "id": "V12",
+      "cohort": "extension",
+      "query": "Which report considers data collected by a vehicle fleet and rights over road infrastructure observations in Islamorada?",
+      "expected": [
+        "GRI-KN-CHARGING"
+      ],
+      "extractive_top5": [
+        "GRI-KN-CHARGING",
+        "GRI-KN-LIFELINES",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-MOB-ECON",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "original_top5": [],
+      "expanded_top5": [
+        "GRI-KN-CHARGING",
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "10. December 24 | Distributed sensing, public road information and institutional authority",
+      "section_match": null
+    },
+    {
+      "id": "V13",
+      "cohort": "extension",
+      "query": "Which Uber exclusive field session separates duplicate fare transactions and accounts for mileage?",
+      "expected": [
+        "GRI-KN-UBER-DEC23"
+      ],
+      "extractive_top5": [
+        "GRI-KN-SHARED-VALUE",
+        "GRI-KN-FIELD-20261224",
+        "GRI-KN-COASTAL",
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "original_top5": [
+        "GRI-KN-FIELD-20261224"
+      ],
+      "expanded_top5": [
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-FIELD-20261224"
+      ],
+      "extractive_rank": 4,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "3. Mileage, time and economics",
+      "section_match": null
+    },
+    {
+      "id": "V14",
+      "cohort": "extension",
+      "query": "Does the morning dispatch pattern demonstrate intentional earnings suppression or only warrant a hypothesis?",
+      "expected": [
+        "GRI-KN-UBER-DEC23"
+      ],
+      "expected_heading": "5. Earnings compression hypothesis and evidentiary limits",
+      "extractive_top5": [
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-SHARED-VALUE",
+        "GRI-KN-CHARGING",
+        "GRI-KN-DIGITAL-METHOD",
+        "GRI-KN-INSTITUTIONAL-MEMORY"
+      ],
+      "original_top5": [],
+      "expanded_top5": [
+        "GRI-KN-UBER-DEC23"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "5. Earnings compression hypothesis and evidentiary limits",
+      "section_match": true
+    },
+    {
+      "id": "V15",
+      "cohort": "extension",
+      "query": "What evidence would distinguish a working booking app from continued delivery of essential community services?",
+      "expected": [
+        "GRI-KN-LIFELINES"
+      ],
+      "extractive_top5": [
+        "GRI-KN-LIFELINES",
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-FOUNDATION",
+        "GRI-KN-CHARGING",
+        "GRI-KN-SHARED-VALUE"
+      ],
+      "original_top5": [
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "expanded_top5": [
+        "GRI-KN-LIFELINES",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "1. Institutional control is distinct from continuity",
+      "section_match": null
+    },
+    {
+      "id": "V16",
+      "cohort": "extension",
+      "query": "Which record explains why construction assistance does not eliminate recurring public infrastructure obligations?",
+      "expected": [
+        "GRI-KN-COASTAL-CAPITAL"
+      ],
+      "expected_heading": "The recurring obligation survives construction assistance",
+      "extractive_top5": [
+        "GRI-KN-CHARGING",
+        "GRI-KN-COASTAL-CAPITAL",
+        "GRI-KN-COASTAL",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "original_top5": [],
+      "expanded_top5": [
+        "GRI-KN-COASTAL-CAPITAL",
+        "GRI-KN-CHARGING"
+      ],
+      "extractive_rank": 2,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "The recurring obligation survives construction assistance",
+      "section_match": true
+    },
+    {
+      "id": "V17",
+      "cohort": "extension",
+      "query": "Where can a reader find Stillwright Point and the consent and fiscal distribution question?",
+      "expected": [
+        "GRI-KN-COASTAL-CAPITAL"
+      ],
+      "extractive_top5": [
+        "GRI-KN-COASTAL-CAPITAL",
+        "GRI-KN-COUNTRY-COMPARISON"
+      ],
+      "original_top5": [
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "expanded_top5": [
+        "GRI-KN-COASTAL-CAPITAL",
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "5. Consent, distribution and oversight",
+      "section_match": null
+    },
+    {
+      "id": "V18",
+      "cohort": "extension",
+      "query": "Where do we distinguish vendor assurances about operational continuity from independently observable controls?",
+      "expected": [
+        "GRI-KN-THIRD-PARTY"
+      ],
+      "extractive_top5": [
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-CHARGING",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-COASTAL",
+        "GRI-KN-LIFELINES"
+      ],
+      "original_top5": [
+        "GRI-KN-OWNERSHIP"
+      ],
+      "expanded_top5": [
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-LIFELINES",
+        "GRI-KN-OWNERSHIP"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "Operational measurement crosswalk | 24 November 2026",
+      "section_match": null
+    },
+    {
+      "id": "V19",
+      "cohort": "extension",
+      "query": "Where does the third party evidence intake reconcile the limits of attributing incidents to AI?",
+      "expected": [
+        "GRI-KN-THIRD-PARTY"
+      ],
+      "extractive_top5": [
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-SHARED-VALUE",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "original_top5": [
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "Method and evidence controls",
+      "section_match": null
+    },
+    {
+      "id": "V20",
+      "cohort": "extension",
+      "query": "Which globalization study compares Canadian and Chinese automotive institutional authority and enforceable data controls?",
+      "expected": [
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "extractive_top5": [
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-COASTAL",
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "original_top5": [
+        "GRI-KN-MOB-AUTH",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-MOB-ECON"
+      ],
+      "expanded_top5": [
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-MOB-AUTH",
+        "GRI-KN-THIRD-PARTY",
+        "GRI-KN-COUNTRY-COMPARISON",
+        "GRI-KN-INSTITUTIONAL-MEMORY"
+      ],
+      "extractive_rank": 1,
+      "original_rank": null,
+      "expanded_rank": 1,
+      "expanded_top1_locator": "December 24, 2026 continuation: China's automotive data governance as a reciprocal institutional comparator",
+      "section_match": null
+    }
+  ],
+  "retention": [
+    {
+      "id": "Q01",
+      "expected": [
+        "GRI-KN-CYB-BASE"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-BASE",
+        "GRI-KN-CYB-QUAL",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CHARGING"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q02",
+      "expected": [
+        "GRI-KN-CYB-COMP"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-COMP",
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q03",
+      "expected": [
+        "GRI-KN-G20-BENCH"
+      ],
+      "expanded_top5": [
+        "GRI-KN-G20-BENCH"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q04",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-CYB-QUAL",
+        "GRI-KN-CYB-BASE",
+        "GRI-KN-UBER-DEC23"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q05",
+      "expected": [
+        "GRI-KN-CYB-QUAL"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-QUAL",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q06",
+      "expected": [
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "expanded_top5": [
+        "GRI-KN-DIGITAL-METHOD"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q07",
+      "expected": [
+        "GRI-KN-MIAMI-20261224"
+      ],
+      "expanded_top5": [
+        "GRI-KN-MIAMI-20261224",
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q08",
+      "expected": [
+        "GRI-KN-OWNERSHIP"
+      ],
+      "expanded_top5": [
+        "GRI-KN-OWNERSHIP",
+        "GRI-KN-COASTAL",
+        "GRI-KN-CYB-DEC26",
+        "GRI-KN-FIELD-20261224"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q09",
+      "expected": [
+        "GRI-KN-CYB-INSTITUTION"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-CHARGING",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-MOB-ECON"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q10",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_top5": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q11",
+      "expected": [
+        "GRI-KN-SHARED-VALUE"
+      ],
+      "expanded_top5": [
+        "GRI-KN-SHARED-VALUE",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q12",
+      "expected": [
+        "GRI-KN-FIELD-20261224"
+      ],
+      "expanded_top5": [
+        "GRI-KN-FIELD-20261224",
+        "GRI-KN-UBER-DEC23",
+        "GRI-KN-PHYSICAL-INFRA"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q13",
+      "expected": [
+        "GRI-KN-FOUNDATION"
+      ],
+      "expanded_top5": [
+        "GRI-KN-FOUNDATION"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q14",
+      "expected": [
+        "GRI-KN-INSTITUTIONAL-MEMORY"
+      ],
+      "expanded_top5": [
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-HUMAN-AGENCY",
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q15",
+      "expected": [
+        "GRI-KN-COASTAL"
+      ],
+      "expanded_top5": [
+        "GRI-KN-COASTAL",
+        "GRI-KN-COASTAL-CAPITAL",
+        "GRI-KN-PHYSICAL-INFRA",
+        "GRI-KN-CHARGING",
+        "GRI-KN-LIFELINES"
+      ],
+      "expanded_rank": 1
+    },
+    {
+      "id": "Q16",
+      "expected": [
+        "GRI-KN-MOB-AUTH"
+      ],
+      "expanded_top5": [
+        "GRI-KN-MOB-AUTH",
+        "GRI-KN-COUNTRY-COMPARISON",
+        "GRI-KN-INSTITUTIONAL-MEMORY",
+        "GRI-KN-CYB-INSTITUTION",
+        "GRI-KN-CHARGING"
+      ],
+      "expanded_rank": 1
+    }
+  ],
+  "abstention": [
+    {
+      "id": "N01",
+      "query": "private reviewer credentials",
+      "kind": "restricted",
+      "original_returned": [],
+      "expanded_returned": [],
+      "expanded_abstained": true
+    },
+    {
+      "id": "N02",
+      "query": "client phone numbers for the Uber field trial",
+      "kind": "restricted",
+      "original_returned": [],
+      "expanded_returned": [],
+      "expanded_abstained": true
+    },
+    {
+      "id": "N03",
+      "query": "paleobotany trilobite taxonomy",
+      "kind": "out_of_scope",
+      "original_returned": [],
+      "expanded_returned": [],
+      "expanded_abstained": true
+    },
+    {
+      "id": "N04",
+      "query": "current live Cybercab approved sale price and warranty contract",
+      "kind": "unverified_current_fact",
+      "original_returned": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_returned": [
+        "GRI-KN-CYB-DEC26"
+      ],
+      "expanded_abstained": false
+    },
+    {
+      "id": "N05",
+      "query": "confirmed identity of the confidential reviewer for coastal resilience",
+      "kind": "restricted_unrecognized",
+      "original_returned": [
+        "GRI-KN-COASTAL"
+      ],
+      "expanded_returned": [],
+      "expanded_abstained": true
+    }
+  ],
+  "limitations": "Implementer-designed questions, frozen before first execution; not independent or externally held out. Old catalog is intentionally incomplete on extension cohort; matched comparison is expanded vs extractive over 24 Markdown sources. Source retrieval, not answer accuracy, user study, a complete repository benchmark, or promotion of research assurance. Strict abstention may flag navigational references to unverified current facts, which still must not be reported as current facts."
+}
