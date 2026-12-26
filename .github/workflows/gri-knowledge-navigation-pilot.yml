@@ -1,0 +1,24 @@
+name: GRI knowledge navigation pilot
+on:
+  pull_request:
+    paths:
+      - 'research_tools/knowledge_navigation/**'
+      - '.github/workflows/gri-knowledge-navigation-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate source locked catalog
+        run: python research_tools/knowledge_navigation/knowledge_navigation.py validate
+      - name: Run isolated regression tests
+        run: python -m unittest discover -s research_tools/knowledge_navigation -p 'test_*.py' -v

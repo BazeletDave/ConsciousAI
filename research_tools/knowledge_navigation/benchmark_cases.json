@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "scope": "same 17 Markdown sources; descriptive author-designed routing cases; not held out",
+  "cases": [
+    {
+      "id": "Q01",
+      "query": "Where is the original December 25 Cybercab 16500 views baseline?",
+      "expected": [
+        "GRI-KN-CYB-BASE"
+      ]
+    },
+    {
+      "id": "Q02",
+      "query": "Where are the six minute comparative growth 20700 views and 883 followers observation?",
+      "expected": [
+        "GRI-KN-CYB-COMP"
+      ]
+    },
+    {
+      "id": "Q03",
+      "query": "Where are the G20 historical benchmark and unresolved post IDs?",
+      "expected": [
+        "GRI-KN-G20-BENCH"
+      ]
+    },
+    {
+      "id": "Q04",
+      "query": "Where is the December 26 Cybercab 34400 views and 107 comments reconciliation?",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ]
+    },
+    {
+      "id": "Q05",
+      "query": "Where is the December 25 initial qualitative comment coding?",
+      "expected": [
+        "GRI-KN-CYB-QUAL"
+      ]
+    },
+    {
+      "id": "Q06",
+      "query": "What is the original digital visibility protocol for creator referral intervention and consent?",
+      "expected": [
+        "GRI-KN-DIGITAL-METHOD"
+      ]
+    },
+    {
+      "id": "Q07",
+      "query": "Where is the original Miami Cybercab passenger experience and seven visual records?",
+      "expected": [
+        "GRI-KN-MIAMI-20261224"
+      ]
+    },
+    {
+      "id": "Q08",
+      "query": "Where is the documentary review of title transfer and independent remedy?",
+      "expected": [
+        "GRI-KN-OWNERSHIP"
+      ]
+    },
+    {
+      "id": "Q09",
+      "query": "Where is the institutional adoption analysis of manufacturing capacity versus authorized commercial fleet?",
+      "expected": [
+        "GRI-KN-CYB-INSTITUTION"
+      ]
+    },
+    {
+      "id": "Q10",
+      "query": "Where is the older adult independence and repossession discussion?",
+      "expected": [
+        "GRI-KN-CYB-DEC26"
+      ]
+    },
+    {
+      "id": "Q11",
+      "query": "Where are the non compensatory shared value decision framework and evidence gates?",
+      "expected": [
+        "GRI-KN-SHARED-VALUE"
+      ]
+    },
+    {
+      "id": "Q12",
+      "query": "Where is the Keys AI Connect direct service field closeout and channel choice check?",
+      "expected": [
+        "GRI-KN-FIELD-20261224"
+      ]
+    },
+    {
+      "id": "Q13",
+      "query": "Where is the One Stage Before civilizational inheritance philosophical foundation?",
+      "expected": [
+        "GRI-KN-FOUNDATION"
+      ]
+    },
+    {
+      "id": "Q14",
+      "query": "Where are the institutional knowledge codification and agentic management milestone?",
+      "expected": [
+        "GRI-KN-INSTITUTIONAL-MEMORY"
+      ]
+    },
+    {
+      "id": "Q15",
+      "query": "Where is the place based coastal resilience Cove scenario?",
+      "expected": [
+        "GRI-KN-COASTAL"
+      ]
+    },
+    {
+      "id": "Q16",
+      "query": "Where are H1 H2 H3 H4 H5 institutional authority questions?",
+      "expected": [
+        "GRI-KN-MOB-AUTH"
+      ]
+    }
+  ],
+  "companion_cases": [
+    {
+      "query": "JSON machine readable calculation register 122400 470",
+      "expected": [
+        "GRI-KN-CYB-DEC26-DATA"
+      ]
+    }
+  ],
+  "negative_cases": [
+    "quantumfrobnitz xyzzzz",
+    "private participant credentials"
+  ],
+  "section_cases": [
+    {
+      "query": "Cybercab senior older adult caregiver medical independence",
+      "expected_id": "GRI-KN-CYB-DEC26",
+      "expected_heading": "3. Restoring human capabilities rather than selling hardware"
+    },
+    {
+      "query": "Cybercab repossession tow truck Ford patent",
+      "expected_id": "GRI-KN-CYB-DEC26",
+      "expected_heading": "5. Autonomous asset recovery and the financial intermediation chain"
+    },
+    {
+      "query": "Cybercab 299 monthly subscription household affordability",
+      "expected_id": "GRI-KN-CYB-DEC26",
+      "expected_heading": "4. Affordability, subscriptions and the distinction between title and use"
+    },
+    {
+      "query": "Cybercab self delivery fees transportation logistics",
+      "expected_id": "GRI-KN-CYB-DEC26",
+      "expected_heading": "6. Delivery, lifecycle economics and the price charged to customers"
+    }
+  ]
+}
