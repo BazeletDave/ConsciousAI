@@ -69,9 +69,9 @@ Relates directly to the existing [land use and public service obligations](2026-
 - E06 Monroe County ROGO/NROGO system, county posted status: https://www.monroecounty-fl.gov/rogo
 - E07 Monroe County proposed comprehensive plan and code amendments, Files 2025-017/018, dated by stated April 22, 2026 hearing: https://www.monroecounty-fl.gov/DocumentCenter/View/37649/2025-017-018-ROGO-Amendments---Summary-of-Proposals#page=1
 - E08 FloridaCommerce, 2023 Florida Keys Hurricane Evacuation Modeling Report including presentation appendix, "Clearance Times Including Key West" (printed page 24): https://www.floridajobs.org/docs/default-source/community-planning-development-and-services/evacuation-modeling-report-final-with-appendices79bb3ca4cbbb61cbb02aff01004f56df.pdf
-- E09 "Analyzing transportation network performance during emergency evacuations: Evidence from Hurricane Irma," Transportation Research Part D (2021): https://www.sciencedirect.com/science/article/abs/pii/S1361920921001449
+- E09 "Analyzing transportation network performance during emergency evacuations: Evidence from Hurricane Irma," Transportation Research Part D (2021): https://doi.org/10.1016/j.trd.2021.102841
 - E10 Feng and Lin (2021), "Reconstructing and analyzing the traffic flow during evacuation in Hurricane Irma (2017)," Transportation Research Part D: https://doi.org/10.1016/j.trd.2021.102788
-- E11 "How effective are evacuation orders? An analysis of decision making among vulnerable populations in Florida during hurricane Irma," International Journal of Disaster Risk Reduction (2021): https://www.sciencedirect.com/science/article/pii/S2214367X21000685
+- E11 "How effective are evacuation orders? An analysis of decision making among vulnerable populations in Florida during hurricane Irma," Travel Behaviour and Society (2021): https://doi.org/10.1016/j.tbs.2021.07.006
 - E12 Monroe County, Special Needs Registry (public description only): https://www.monroecounty-fl.gov/148/Special-Needs-Registry
 
 **Status:** documentary verification and arithmetic check, independent review pending. No actual evacuation performance, permit award, completed service, fiscal savings, AI system reliability, or new field activity established.
