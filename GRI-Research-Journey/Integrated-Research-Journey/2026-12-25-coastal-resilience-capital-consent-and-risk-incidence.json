@@ -150,9 +150,16 @@
     {
       "id": "C16",
       "url": "https://www.floridajobs.org/community-development/community-planning/areas-of-critical-state-concern-program/city-of-key-west-and-the-florida-keys-areas/florida-keys-hurricane-evacuation",
-      "scope": "FloridaCommerce: 24-hour permanent resident evacuation planning objective.",
-      "limit": "A planning objective, not a measured clearance time or approval.",
+      "scope": "FloridaCommerce: historical 24-hour permanent resident evacuation planning objective.",
+      "limit": "Superseded by 2025 legislative amendment; not a measured clearance time or approval.",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "C16A",
+      "url": "https://flsenate.gov/Laws/Statutes/2026/380.0552",
+      "scope": "2026 statute §380.0552(9)(a)2 sets a 24.5-hour permanent resident clearance standard.",
+      "limit": "Statutory requirement, not demonstrated operational clearance or parcel eligibility.",
+      "accessed": "2026-12-26"
     },
     {
       "id": "C17",
@@ -256,5 +263,15 @@
     "No private property images, parcel ID, owner/trust, private customer or valuation details",
     "No site eligibility or rights, title, valuation, allegation, legal determination, procurement or funding recommendation",
     "No assurance upgrade or agency AI deployment claim"
+  ],
+  "correction_log": [
+    {
+      "date": "2026-12-26",
+      "source": "C16",
+      "replacement": "C16A",
+      "reason": "Historical FloridaCommerce overview superseded by chapter 2025-190; 2026 codified standard 24.5 hours.",
+      "companion": "2026-12-26-evacuation-governance-and-development.md",
+      "unchanged": "December 25 observation, source locks and calculations."
+    }
   ]
 }
