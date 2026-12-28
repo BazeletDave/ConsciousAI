@@ -52,3 +52,46 @@ Use only public institutional notices and established oversight sources. Monitor
 Reassess when an institution releases a restoration milestone, confirmed impact, forensic attribution, a Board report, or a documented connected incident. Do not combine unrelated Arizona incidents solely because of timing or geography. Do not add to a verified incident ledger or to active alert logic until the existing evidence review gate is satisfied.
 
 **Independent assurance:** Pending. This is GRI public source analysis, not an ASU, Thunderbird, UA, NAU, Regents or government endorsed assessment. No claim of access to their restricted systems, validated control performance or current risk ranking. No source code, monitoring schedule, production system or institutional outreach changed.
+
+## December 28 supplement: academic calendar, historical comparators and functional continuity
+
+**Scope:** Followup to merged PR #383. Same UA incident, no duplicate incident intake, no new project. Public source checkpoint on December 28: the [official UA notice](https://it.arizona.edu/incident) still showed its December 27 evening update in the retrieved version. No new restoration milestone, ASU or Thunderbird spillover, forensic result, or confirmed data loss was located. Source retrieval can lag publication and does not establish current system health. The comparison below is not an incident forecast or attribution.
+
+### Academic calendar as a governance constraint
+
+| Published calendar event | Date | Analytical interpretation |
+| --- | --- | --- |
+| UA winter session | December 21, 2026 through January 12, 2027 | 23 inclusive calendar dates in the original session; the reported incident occurred after the published session began. Calendar interval is not a count of scheduled teaching days or missed hours. |
+| ASU spring sessions A and C begin | January 11, 2027 | 14 calendar days after the December 28 observation date. No disruption to ASU established. |
+| UA regular spring session begins | January 13, 2027 | 16 calendar days after the observation date, immediately after the original winter session end. No revised duration or resumption date inferred. |
+
+Primary schedules, reviewed December 28: [UA Registrar session dates](https://registrar.arizona.edu/faculty-staff-resources/room-class-scheduling/schedule-classes/session-codes-dates) and [ASU Registrar academic calendar](https://registrar.asu.edu/academic-calendar). Date differences are calendar date subtraction, not estimates of remaining operational recovery time or class days. A substantive educational impact assessment requires the affected courses' scheduled and completed instructional activities, accessibility of alternatives, assessment deadlines and completion records; these are unavailable. No student count, missed credit hours, economic loss or individual academic outcome can be estimated responsibly from these calendars.
+
+### Two historical institutional comparators
+
+| Comparator and source | Documented milestones | Evidence boundary |
+| --- | --- | --- |
+| University of Michigan, 2023: [Michigan Publishing service alert](https://press.umich.edu/Blog/2023/08/Service-Alert-August-2023-Interruption-to-Fulcrum-hosted-collections), August 29 with restoration update; [Michigan Attorney General notice](https://www.michigan.gov/ag/news/press-releases/2023/10/24/ag-nessel-reissues-data-breach-alert-following-university-of-michigan-network-infiltration), October 24 | Protective internet disconnection on August 27 at 13:45 Eastern; Michigan Publishing reports Fulcrum collection access restored August 30 at 08:30 Eastern. The Attorney General subsequently reported the University's October 23 data breach statement. | First interval: 66 hours 45 minutes, specific publishing service from reported disconnection to reported restoration (2 days 18 hours 45 minutes). The October disclosure date is 57 calendar days after August 27. Neither interval measures all university workflows, independent assurance, investigation closure or the time at which unauthorized access began. |
+| British Library, October 2023: [March 8, 2024 institutional incident review and introduction](https://www.bl.uk/stories/blogs/posts/learning-lessons-from-the-cyber-attack?trk=article-ssr-frontend-pulse_little-text-block); [recovery information](https://www.bl.uk/about/cyber-attack) | Physical premises and certain activities continued; a searchable catalogue returned January 15, 2024, while research functionality remained incomplete as of its March 8 review. | Institutional retrospective, not independently audited recovery performance; institution has a national library mission rather than a university semester. Catalogue visibility is not full access to collections or research completion. The recovery page is subject to revision. |
+
+Michigan Publishing documents downstream interruption to academic publishing outside the originating unit. This establishes a historical example of indirect disruption through service reliance, not spread of malware to partners. The British Library illustrates continuity of some functions alongside prolonged restrictions on others. Neither comparator establishes a common attacker, technical mechanism, severity ranking or recovery trajectory for Arizona.
+
+### Research method: distinguish resilience from restoration announcements
+
+Woods, D. D. (2015), *Four concepts for resilience and the implications for the future of resilience engineering*, Reliability Engineering & System Safety, 141, 5–9, [doi:10.1016/j.ress.2015.03.018](https://doi.org/10.1016/j.ress.2015.03.018), distinguishes recovery, resistance to disruption, adaptive extension under unexpected demands, and sustained capacity to adapt. Apply those concepts to educational delivery and governance without assuming that a particular control architecture is resilient.
+
+NIST's [contingency planning guidance](https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning), [Recovery Time Objective](https://csrc.nist.gov/glossary/term/recovery_time_objective) and [Recovery Point Objective](https://csrc.nist.gov/glossary/term/Recovery_Point_Objective) provide distinct planning concepts. RTO is an approved tolerated recovery duration, not an observed outage time; RPO is the target point for data restoration, not the actual data loss or extent of unauthorized disclosure. Neither university's incident specific objectives or attainment have been measured by GRI.
+
+Extend the preceding evaluation protocol with separate status fields, not a combined score:
+
+| Outcome | Evidence required | UA at this checkpoint |
+| --- | --- | --- |
+| Protective containment | Institutional decision and scope of protective measures | Precautionary service restrictions reported; forensic containment effectiveness unknown |
+| Authorized functional restoration | Dated institutional service level restoration and evidence of completed authorized workflows | No new milestone located |
+| Continuity of education | Documented resumed teaching and assessment, accommodation and accessibility, compared with original course schedules | Winter session disruption disclosed; recovery and instructional loss not quantified |
+| Data confidentiality and integrity | Authorized investigation findings, affected data categories and integrity verification | Unknown; no basis to infer a breach or no breach |
+| Independent assurance and closure | Scoped independent review of recovery claims and documented closure | Unknown / pending |
+
+The first three can diverge from the final two; a service may be functional before a full incident investigation is completed. Conversely, a security team may prudently postpone service access until appropriate checks are complete. This is directly relevant to GRI's existing distinction between nominal availability and verified service delivery, as well as the One Stage Before emphasis on institutional foundations and the AI Paradox question of how capability becomes dependable human benefit. No AI involvement in UA is inferred.
+
+**Next observation gates:** December 28 student instructions if publicly released; subsequent verified service and education milestones; public notices before published January 11 and January 13 academic start dates; and any substantiated cross institution impact. These are prospective review points, not deadlines imposed on the institutions or scheduled automated checks. Review only authorized public records, not private university systems or individual student information. No current risk ranking, system scans, operational changes, ledger promotion or claim of independent assurance.
