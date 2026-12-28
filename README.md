@@ -18,6 +18,20 @@ Grand Research Institute advances responsible technological development and publ
 | **Complete research portfolio** | [Master Research Portfolio](GRI-Research-Journey/Grand-Research-Institute-Research-Portfolio/README.md) — Publications, working papers and research collections. |
 | **Ongoing research** | [Integrated Research Journey](GRI-Research-Journey/Integrated-Research-Journey/README.md) — Dated research developments, evidence, methods and review status. |
 
+## Research platforms
+
+### [AI Paradox Lab](https://the-back-door.onrender.com)
+
+[![AI Paradox Lab: AI governance and human oversight](IMG_6526.jpeg)](https://the-back-door.onrender.com)
+
+Research on algorithmic authority, human oversight and accountability.
+
+### [GRI Global Governance Intelligence Dashboard](https://gri-global-intelligence.onrender.com/dashboard)
+
+[![Grand Research Institute institutional identity, linking to the Governance Intelligence Dashboard](assets/gri-institutional-identity.svg)](https://gri-global-intelligence.onrender.com/dashboard)
+
+Institutional intelligence, source evidence and governance analysis. [Service health](https://gri-global-intelligence.onrender.com/health).
+
 ## Research areas
 
 | Area | Selected research |
@@ -43,6 +57,12 @@ GRI welcomes constructive scholarly and institutional review. Restricted evidenc
 ## Applied research systems
 
 GRI develops research tools and prototypes to support source review, institutional analysis and reproducibility. Consult the [research systems architecture](GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/README.md) and [deployment and research status](GRI-Research-Journey/Research-Governance/ConsciousAI-Research-Systems/DEPLOYMENT_AND_RESEARCH_STATUS.md) for documentation and validation boundaries.
+
+## The Back Door | Creative IP
+
+*The Back Door* is a fictional thriller by David Grand, author of *From Code to Consciousness*, exploring artificial intelligence, infrastructure and power. The creative IP website is distinct from GRI's empirical research and the AI Paradox Lab.
+
+**[Explore The Back Door creative IP website](https://back-door-october-4-original.vercel.app/)**
 
 ## About GRI
 
