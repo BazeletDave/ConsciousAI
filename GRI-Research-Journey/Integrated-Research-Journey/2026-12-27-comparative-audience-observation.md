@@ -189,3 +189,52 @@ Initial and intervening observations are carried forward from the prior canonica
 The account dashboard now provides an example of platform visibility, engagement, follow counts and estimated platform compensation as distinct institutional outputs. A creator can contribute original observations and attract visible activity without the dashboard showing monetization receipts. Enrollment and readiness gates are separately observed from the activity they may monetize. The platform's visible goals and comment queue also illustrate the possibility of directing creator attention and labor, not demonstrated causal behavioral effects. The economic question is how value, labor, access and decision rights are distributed across creator, intermediary and audience, consistent with the existing algorithmic management and independent assurance framework. No platform profit, creator income from other sources, unfair treatment, entitlement to payment, quantified uncompensated labor, or specific algorithm is established.
 
 The [attention allocation analytical supplement](#december-28-2026--attention-allocation-algorithmic-feedback-and-epistemic-authority) remains the interpretive framework. The new evidence provides native account aggregates, not the requested individual post distribution analysis. Next obtain authorized per post Insights for the traffic, G20, Cybercab and comparable ordinary personal posts, including follower/nonfollower reach, available exposure source breakdown, publication time, organic/paid exposure and unique reach as separately defined. Retain the 30 day account dashboard as a dated baseline and avoid summing rolling windows. Maintain December 30 comparative creator checkpoint as planned. Preserve raw evidence privately, no individual identifiers, no new intervention or enrollment, no independent assurance promotion. The original One Stage Before publication is unchanged.
+
+
+## December 28, 2026 | LinkedIn professional visibility checkpoint
+
+**Grand Research Institute | Digital Platform Visibility Study 001 | Descriptive supplement for independent review**
+
+Two founder supplied LinkedIn Content analytics screenshots were rechecked directly from the original PNG files. The submitted bytes were compared by SHA-256 and are distinct within this batch; fingerprints, original filenames, images and incidental identifying information remain in private evidence custody. Both screenshots display a device clock of 12:19; the session date is December 28, 2026, with midday Eastern time presumed, not independently authenticated capture metadata. LinkedIn explicitly labels its daily data as UTC. The screenshots document two different analytics scopes, not independent audience samples. No authenticated platform access, original post IDs or native export is established.
+
+### LinkedIn | Account period and individual content observations
+
+| Evidence label | Unit | Displayed reporting period or publication date | Impressions | In network impression share | Out of network impression share | Members reached |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| DEC28-L1 | Account content performance, cumulative within selected window | Dec 21 to Dec 27, 2026 (UTC daily data) | 26 | NA | NA | NA |
+| DEC28-L2a | G20 ONE STAGE BEFORE Doral Reflection, image | Published Dec 15, 2026 | 84 | 67% | 33% | 39 |
+| DEC28-L2b | Are We Managing Algorithms, or Are Algorithms Managing Us?, image | Published Dec 10, 2026 | 54 | 74% | 26% | 26 |
+
+DEC28-L1 displays a decline of 83% versus the prior seven days (Dec 14 to Dec 20). Dividing 26 by 0.17 estimates approximately 153 prior period impressions; the exact earlier total is unavailable because the percentage is displayed rounded. The cumulative chart appears near 24 by Dec 23, flat through Dec 25, then ends at 26 on Dec 27; do not digitize intervening points as exact daily counts. Partial discovery fields below the visible area are excluded. The post card reporting window is not displayed; no lifetime or matched seven day assumption is imposed. Account impressions and post impressions may overlap. Do not add 26 to 84 or 54, infer weekly post attribution, or treat the two post reach counts as distinct people across posts.
+
+### Reproducible descriptive relationships
+
+* G20 card impressions exceed the algorithmic management card by 30; 30 / 54 = 55.56%.
+* G20 card members reached exceed the comparator by 13; 13 / 26 = 50.00%. Reached members may overlap between posts.
+* The G20 out of network impression share is 7 percentage points higher (33% versus 26%); this is the share of impressions, not share of unique members. Applying the rounded percentages to the displayed totals yields approximately 28 versus 14 out of network impressions, not exact native counts.
+* Impressions divided by members reached are 84 / 39 = 2.15 and 54 / 26 = 2.08 respectively. These are descriptive display quotients, not independently authenticated individual exposure frequency or retention.
+* Both are labeled image posts, but the G20 card depicts an event setting and the comparator a speaker portrait. Subject, image, caption, publication time, exposure interval, initial network, referrals, external events and possible promotion remain confounded. Neither post's engagement or conversion counters are provided.
+
+### Platform comparative crosswalk
+
+| Environment | Most recent documented observation | Unit and comparison limit |
+| --- | --- | --- |
+| Facebook founder account | 140,062 views and 16,884 engagement in displayed 30 day window; 14 follows; approximate earnings USD 0.00 | Native account aggregates, not unique reach or post attribution; same day earlier checkpoint |
+| Facebook individual post counters | 70,400 traffic, 17,600 G20 and 35,500 Cybercab displayed views | Rounded cumulative post counters at unequal ages; no verified identical LinkedIn counterpart |
+| LinkedIn founder content analytics | 26 impressions Dec 21 to Dec 27; G20 84 and management 54 impressions on separately displayed cards | Different reporting scopes, audience and metric definition |
+| Instagram comparative creator | 968 followers on Dec 28, versus 818 initial Dec 23 baseline (+18.34%) | Anonymized net account stock; prior referral intervention disclosed |
+| YouTube founder channel | Existing Dec 6 baseline: 2 subscribers, 39 videos, 5,540 lifetime views | Historical channel snapshot only; no fresh comparable observation from this intake |
+
+The earlier reported 20,000 and 54,000 Facebook G20 milestones remain historical observations with unresolved post identity; do not map them to the LinkedIn Doral Reflection based on topic similarity. No cross platform pooled totals, impression-to-view multipliers, comparative engagement rates or relative algorithmic weights are valid from these units. The four environments are complementary observation settings, not verified platform characteristics or rankings.
+
+### Strategic and governance interpretation
+
+The existing [attention allocation and epistemic authority analysis](#december-28-2026--attention-allocation-algorithmic-feedback-and-epistemic-authority) supplies the scholarly and primary source foundation for this extension. LinkedIn's displayed network composition adds an explicit exposure variable not present in the supplied Facebook public counters. Both individual LinkedIn cards received a majority of their displayed impressions inside the network, but the G20 card reached a different balance. This is evidence of differing recorded distribution across two posts, not proof of preferential ranking, censorship, deliberate suppression, lower professional relevance or a specific recommendation mechanism. Network membership is not an exposure source; outside network impressions can arise through multiple routes. The 83% weekly decline warrants monitoring, not attribution to holidays, content quality or platform behavior.
+
+For the existing [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md) philosophical foundation and AI Paradox analytical framework, the distinction is between intellectual contribution, eligibility for distribution, allocated exposure, observed response, and independently established institutional or economic value. A highly relevant contribution may receive limited recorded exposure; a highly visible contribution is not thereby validated. Distribution decisions can affect the evidence available for subsequent managerial judgment, a conceptual connection to the broader algorithmic management crosswalk. Do not claim measured effects on public judgment, scholarly impact or a common mechanism across platforms.
+
+### Existing study continuation
+
+At the next regular checkpoint, retain each platform's native labels and reporting period; use post IDs or secure provenance references, UTC window boundaries where available, exact publication timestamps, content format, account characteristics, documented paid or referral status, impression/reach composition, source breakdown, engagement and attributable outcomes. Request authorized native exports where feasible, not credentials or private viewer identifiers. For LinkedIn, capture the two same posts at the next snapshot and the Dec 28 to Jan 3 UTC account window when complete, preserving the prior window separately. Compare platform pairs only when the content identity and matched elapsed exposure windows are documented and retain metric definitions; even then, cross platform denominators may not be interchangeable. Include ordinary personal and lower visibility posts using a predefined selection rule, preserve negative results and distinguish missing values from zero. Existing Dec 30 creator checkpoint and Jan 5 founder cohort assessment remain unchanged.
+
+No new research project, content publication, referral intervention, independent assurance, public raw screenshots, university endorsement, platform access or tested hypothesis is asserted. Independent review pending.
