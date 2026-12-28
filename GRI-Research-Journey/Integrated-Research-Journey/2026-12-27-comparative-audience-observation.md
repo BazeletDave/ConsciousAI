@@ -141,3 +141,51 @@ Consider the relative predictive usefulness of public utility, visual novelty, o
 The strategic research question is not simply how creators obtain attention, but how institutions allocate the possibility of being seen. As distribution systems mediate access to observers and evidence, they can affect the next observations from which they infer social demand. The resulting exposure statistics are not a neutral census of public interest. This connects to the [Little Havana experiment and delegated intelligence synthesis](2026-12-15-ai-paradox-capability-authority.md#december-28-2026--little-havana-delegated-intelligence-and-institutional-transformation): a persuasive image does not authenticate a live event, and extensive distribution does not authenticate public judgment. Original observation, source verification, editorial authority, correction, allocation of attention and compensation of evidence producers remain distinct institutional functions. A consumer AI assistant may likewise mediate source discovery, but this is an analytical analogy, not proof that the two systems use the same mechanisms.
 
 **GRI synthesis (conceptual): We are no longer simply studying how information reaches society. We are studying how artificial intelligence participates in determining what society pays attention to.** Leadership must distinguish measured behavior under a particular distribution regime from independent human judgment. The existing [One Stage Before](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md) foundation remains unchanged. No claim is made about the actual distribution of Cuban events, political preferences, governance outcomes or any particular recommender's intent. Founder authorization to integrate the analysis is recorded; independent assurance remains pending.
+
+
+## December 28, 2026 | Native dashboard checkpoint and Instagram reconciliation
+
+**Existing Digital Platform Visibility Study 001 | Post merge #381 continuation | No new project**
+
+Three founder supplied screenshots were directly inspected following the attention allocation supplement. Two show different portions of a Facebook Creator Dashboard at displayed device time 8:49; the third shows the previously registered Instagram creator profile at 8:50. December 28 morning Eastern time is session context rather than authenticated capture metadata. The two Facebook screenshots describe the same account checkpoint, not two samples. This record transcribes the founder's voluntarily supplied aggregate platform metrics within the ongoing authorized audience study and the previously authorized anonymized comparative creator counters. No original screenshot, profile handle, individual commenter name, comment text, account identifiers, image or private financial record is reproduced. Original bytes were not hashed in this pass; no direct authenticated platform access or confirmation of metric definitions.
+
+### Facebook | Account level native display
+
+| Field | Display at Dec 28 8:49 | Scope and meaning boundary |
+| --- | ---: | --- |
+| Analytics selector | 30 days | Rolling window; exact endpoints and comparison basis not displayed |
+| Views | 140,062 | Account aggregate; displayed increase 989%; unique reach unknown |
+| Engagement | 16,884 | Platform defined aggregate; displayed increase 3K% (rounded); unit breakdown unavailable |
+| Follows | 14 | Displayed increase 100%; not independently established net followers or post attributed conversions |
+| Approximate earnings | USD 0.00 | Platform estimate only within the selected display window; not a bank receipt, full income statement, or evidence of platform revenue |
+| Stars | Ready to set up | Status prompt, not active setup or receipt |
+| Content monetization | Invite only | Observed account interface, not evidence of invitation, rejection or applicable eligibility criteria |
+
+No account total from an overlapping earlier window is added to these figures. In particular, the three individual posts' approximately 123,500 displayed views are cumulative post counters with unequal ages, not a separately additive account total, and their scope and overlap with the selected account window are not independently reconciled. Do not subtract them from the dashboard total to infer other traffic.
+
+Descriptive quotients: 16884 / 140062 = approximately 12.05%; this is the ratio of two displayed account aggregates, not a unique audience engagement rate, and it is not directly comparable with the public post visible interaction ratios. 14 / 140062 = approximately one displayed follow per 10,000 displayed views; this is not an attributed conversion probability or rate of unique acquisition. Native field names and percentage displays are preserved without back calculating an exact prior baseline.
+
+The community screen reports 40 unanswered comments; this is a dashboard workflow count, not 40 additional comments attributable to any one post. An already observed Cybercab response recurs and is not counted again. A further visible response is not coded or quoted because its post association, uniqueness and sampling frame are not verified. Weekly activity progress displays 0/7 posts, 0/30 stories and 1/10 comments, indicating presented activity goals and progress; these indicators alone do not establish ranking consequences, compulsory work, or actual weekly production. A partially visible subscription tile is excluded.
+
+### Little Havana image | New displayed post observation
+
+The dashboard displays the latest post using imagery visually consistent with the previously discussed synthetic Versailles/Little Havana crowd illustration. Its displayed view count is 12 and approximate earnings USD 0.00 at the snapshot. Publication time, original post identity, full caption, provenance label, promotion status and exposure source are unavailable. Do not identify this count as verified live reporting, add it to the existing three post total, or compare it to older posts at unequal ages. This is a new post display observation, not new evidence of events in Cuba or Miami. Preserve the image's synthetic status, and ensure any publication explicitly distinguishes illustration from documentary or contemporaneous photography; this screenshot does not establish whether that disclosure is already present. No image or caption is published or modified by this research update.
+
+### Instagram | Anonymized creator longitudinal checkpoint
+
+| Observation | Followers | Following | Posts |
+| --- | ---: | ---: | ---: |
+| Dec 23 initial B1 | 818 | 919 | 96 |
+| Dec 23 pre referral B5 | 820 | 921 | 96 |
+| Dec 25 5:20 PM | 883 | 974 | 102 |
+| Dec 26 6:22 AM | 905 | 998 | 104 |
+| Dec 27 12:21 PM | 939 | 1033 | 109 |
+| Dec 28 8:50 AM | 968 | 1048 | 109 |
+
+Initial and intervening observations are carried forward from the prior canonical records, not additional measurements. Latest net follower change from B1 = +150 / 818 = +18.34%; from B5 = +148 / 820 = +18.05%; from Dec 27 = +29 / 939 = +3.09%. Following stock rose by 15 since Dec 27 and 129 since B1. Displayed post stock unchanged from Dec 27; no claim that there were no publications, deletions, stories, other activity or other exposures during the interval. Follower stock is net of unknown inflows and outflows, not gross acquisitions or a measured referral outcome. Posting, networking and referral intervention history remain possible explanatory factors; no causal attribution to the founder referral, recommendation system, content or AI. The earlier December 28 section accurately described the lack of a fresh Instagram snapshot at that earlier intake; this later checkpoint adds one without modifying historical records.
+
+### Management interpretation | Allocation of attention and allocation of value
+
+The account dashboard now provides an example of platform visibility, engagement, follow counts and estimated platform compensation as distinct institutional outputs. A creator can contribute original observations and attract visible activity without the dashboard showing monetization receipts. Enrollment and readiness gates are separately observed from the activity they may monetize. The platform's visible goals and comment queue also illustrate the possibility of directing creator attention and labor, not demonstrated causal behavioral effects. The economic question is how value, labor, access and decision rights are distributed across creator, intermediary and audience, consistent with the existing algorithmic management and independent assurance framework. No platform profit, creator income from other sources, unfair treatment, entitlement to payment, quantified uncompensated labor, or specific algorithm is established.
+
+The [attention allocation analytical supplement](#december-28-2026--attention-allocation-algorithmic-feedback-and-epistemic-authority) remains the interpretive framework. The new evidence provides native account aggregates, not the requested individual post distribution analysis. Next obtain authorized per post Insights for the traffic, G20, Cybercab and comparable ordinary personal posts, including follower/nonfollower reach, available exposure source breakdown, publication time, organic/paid exposure and unique reach as separately defined. Retain the 30 day account dashboard as a dated baseline and avoid summing rolling windows. Maintain December 30 comparative creator checkpoint as planned. Preserve raw evidence privately, no individual identifiers, no new intervention or enrollment, no independent assurance promotion. The original One Stage Before publication is unchanged.
