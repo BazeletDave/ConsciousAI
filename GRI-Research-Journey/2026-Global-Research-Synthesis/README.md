@@ -29,6 +29,10 @@ The existing Kiongozi and Landry Signé research records provide complementary c
 
 **We are not the final generation of civilization. We are the foundation of someone else's beginning.**
 
+### 2027 milestone continuation | When intelligence becomes infrastructure
+
+[Milestone register and measurement protocol](../Integrated-Research-Journey/2026-12-29-one-stage-before-2027-milestone-register.md) establishes the proposed December 31, 2026 baseline and quarterly 2027 checkpoints across technology, physical infrastructure, governance and human adaptation. It preserves the original publication and links existing GRI research, distinguishing commitments, implementation, independent verification and resilience. The December 29 intake is preliminary; realization of milestones and independent review remain pending. No new project or new case is initiated.
+
 ### Publication context and related research
 
 [From Code to Consciousness](../Grand-Research-Institute-Research-Portfolio/source-papers/From_Code_to_Consciousness_GRI_Research_Working_Paper.md) · [Algorithmic management and institutional leadership](../Algorithmic-Management-Institutional-Leadership/Research-Monograph-Full-Text.md) · [Apple and China](../Global-Leadership/Apple-China-Institutional-Leadership/README.md) · [Kiongozi source audit](../Research-Governance/Institutional-Source-Registry/KIONGOZI_WORLD_BANK_AFRICA_EMPIRICAL_PROTOCOL.md) · [Landry Signé scholarship crosswalk](../Research-Governance/Institutional-Source-Registry/LANDRY_SIGNE_PUBLIC_RESEARCH.md)
