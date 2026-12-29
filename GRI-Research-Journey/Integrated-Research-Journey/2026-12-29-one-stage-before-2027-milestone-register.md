@@ -8,6 +8,9 @@
 
 [Original One Stage Before publication](../2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md) · [AI Paradox synthesis](../2026-Global-Research-Synthesis/README.md) · [December 28 political economy of intelligent infrastructure](2026-12-28-intelligent-infrastructure-political-economy-milestone.md) · [Integrated Research Journey](README.md)
 
+**December 29 ecosystem control supplement:** [The AI Paradox as a living ecosystem of institutional authority](2026-12-29-ai-paradox-living-ecosystem-control.md) maps seven observation lenses onto the existing four clocks and applies claim specific evidence stages to the documented Claude device inspection test, public procurement and related capital and infrastructure relationships. It distinguishes software capabilities from actual collection, public sector procurement from surveillance, and issuer remediation from independent assurance. No new project, case, ledger promotion or review disposition.
+
+
 ## 1. Longitudinal purpose
 
 The original work examines what civilization inherits and what it is responsible for preserving. The 2027 continuation examines the conditions under which intelligence becomes indispensable to institutional operations. Dario Amodei's interpretability argument is a scientific and intellectual point of departure, not the boundary of the GRI inquiry.
