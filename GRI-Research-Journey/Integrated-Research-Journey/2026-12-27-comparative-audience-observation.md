@@ -567,3 +567,40 @@ This consolidation preserves One Stage Before as the philosophical foundation an
 ## 2026-12-28 | Integrated milestone navigation
 
 The [political economy of intelligent infrastructure milestone crosswalk](2026-12-28-intelligent-infrastructure-political-economy-milestone.md) consolidates the verified merge sequence PR 385–391, links the existing philosophical, analytical and field research foundations, and preserves the outstanding verification and independent assurance questions. It is an index and bounded synthesis, not a new project or a promotion of review status.
+
+
+## December 29, 2026 | Comparative audience counter checkpoint
+
+**Digital Platform Visibility Study 001 | Bounded continuation | Independent review pending.** Four founder supplied screenshots directly inspected. The device displays 6:56 for the three Facebook observations and 6:57 for the Instagram account; December 29 morning Eastern time is the session context rather than independently authenticated capture metadata. SHA-256 checks of the four supplied local files confirmed distinct file contents within this intake and matched the materialization receipts. This does not authenticate platform counters, original capture dates or media provenance. Raw screenshots, names, handles, filenames, fingerprints and incidental identifying material remain private. The standing anonymous aggregate creator reporting boundary is retained. No new project, paid campaign, collection intervention, field ride or assurance promotion.
+
+| Local evidence label | Existing observation unit | Displayed views (rounded) | Reactions | Comments | Shares | Visible interactions |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| DEC29-F1 | FB-2026-12-10-traffic | 70,400 | 88 | 38 | 23 | 149 |
+| DEC29-F2 | FB-2026-12-12-G20 | 17,600 | 13 | NA | 1 | At least 14 |
+| DEC29-F3 | Cybercab, previously registered December 25 post | 35,600 | 197 | 113 | 7 | 317 |
+
+The previously registered post identities remain provisional pending original post IDs. December 12 comments are not numerically displayed; NA is not zero. The repeated visible Cybercab comment is not a new qualitative response. Exclude incidental neighboring posts and do not count repeated images as new field observations.
+
+### Counter reconciliation and distinct measurement endpoints
+
+* Cybercab versus December 28 8:39: approximately +100 displayed views (+0.28%), +2 reactions, unchanged displayed comments (113) and shares (7), and +2 net visible interactions. Elapsed displayed time is approximately 22h17m (presumed Eastern); the rounded net difference is approximately 4.49 displayed views per elapsed clock hour, not independently measured exposure velocity.
+* Traffic comments decreased from 39 to 38; its other displayed values are unchanged. Preserve the earlier 39 and current 38 as distinct dated observations. No explanation for the reduction is established.
+* The sum of the three current rounded view displays is approximately 123,600 (+100 versus December 28); 298 reactions, at least 151 comments, 31 shares, and at least 480 total visible interactions (+1 net minimum versus December 28). Do not sum repeated dated snapshots or equate these counts with unique people.
+* Cybercab visible interactions per displayed view = 317 / 35,600 = 0.89045%, or 8.90 per 1,000 displayed views. Traffic = 149 / 70,400 = 0.21165%, or 2.12 per 1,000. Their descriptive ratio is 4.21 times. G20 minimum = 14 / 17,600 = 0.07955%, or 0.80 per 1,000. Cybercab displayed comments divided by traffic displayed comments = 113 / 38 = 2.97. The higher ratio reflects both observed counter changes and different denominators, not a verified change in ranking, sentiment or individual behavior.
+
+### Instagram account stock
+
+| Observation | Followers | Following | Posts |
+| --- | ---: | ---: | ---: |
+| December 23 original baseline B1 | 818 | 919 | 96 |
+| December 23 pre-referral baseline B5 | 820 | 921 | 96 |
+| December 25 | 883 | 974 | 102 |
+| December 26 | 905 | 998 | 104 |
+| December 27 | 939 | 1033 | 109 |
+| December 29 6:57 (DEC29-I1) | 972 | 1056 | 112 |
+
+Net follower stock increased 154 from B1 (+18.83%), 152 from B5 (+18.54%), and 33 since December 27 (+3.51%). Following stock increased 137 since B1 and 23 since December 27; posts increased 16 and 3 respectively. The follower to following stock ratio is 972 / 1056 = 0.9205; the account is 28 net followers below 1,000. This is a descriptive milestone, not a forecast or evidence of revenue. There was no December 28 Instagram snapshot. Concurrent changes to following and post stocks and the previously disclosed referral intervention prevent attribution to unassisted organic distribution. The visible concert content is consistent with the existing account classification; no new intervention or qualitative coding is introduced.
+
+### Management interpretation and next measurement
+
+The December 28 attention allocation and epistemic authority analysis remains the framework: the traffic post has four times the displayed reach of the G20 general post and approximately 1.98 times that of Cybercab, while Cybercab has over four times the visible interaction ratio of the traffic comparator. Event relevance, visual interest, topic novelty, sharing, exposure allocation, prior audience and publication age remain competing or interacting possibilities. Account follower accumulation on Instagram is a separate outcome and must not be compared as though it were Facebook post views. The observations illustrate the existing AI Paradox distinction between system reported performance and independently established stakeholder outcomes. No platform recommendation mechanism, suppression, causal effect, unique reach, organic share, conversion, sentiment, economic value or adoption is established. Retain periodic Facebook counters and weekly or monthly account reporting; if authorized native analytics become available, collect comparable post age windows, unique and nonfollower reach, exposure/referral sources, paid status and verified outcomes separately. The earlier G20 milestones remain provisionally unmatched. No change to prior review dispositions or source collection boundaries.
