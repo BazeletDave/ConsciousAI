@@ -46,7 +46,7 @@ The 100% acceptance rate is a driver statement; offer counts, cancellations, the
 * Active plus empty miles equals 357 precisely. Empty mileage share = 173 / 357 = 48.46%; active mileage share = 51.54%. Gross receipts per total mile = $0.8584; allocated residual per total mile = $0.5584.
 * Listed time categories sum to 807 minutes, 60 minutes greater than the stated elapsed interval. Categories may overlap or contain error. Do not add them as mutually exclusive time or derive online time. Active-to-elapsed ratio = 421 / 747 = 56.36% if those source categories are accurate.
 * Allocated cost = 357 × $0.30 = $107.10; empty-mile allocation = 173 × $0.30 = $51.90. The charging expenditure is reported separately but electricity is already part of the per-mile cost assumption; do not deduct charging twice. Insurance, financing, taxes and other overhead are not established. No actual all-in profit or legal wage determination is made.
-* Gross per away-from-home hour = $306.46 / 12.45 = $24.61 (rounded); modeled residual = ($306.46 − $107.10) / 12.45 = $16.01. Tips and promotions together = $104.91, approximately 34.23% of headline receipts.
+* Gross per away-from-home hour = $306.46 / 12.45 = $24.62 (rounded); modeled residual = ($306.46 − $107.10) / 12.45 = $16.01. Tips and promotions together = $104.91, approximately 34.23% of headline receipts.
 
 | Scenario holding miles, elapsed time and allocation constant | Hourly residual |
 |---|---:|
@@ -54,8 +54,8 @@ The 100% acceptance rate is a driver statement; offer counts, cancellations, the
 | Headline gross excluding promotions | $14.03 |
 | Headline gross excluding tips | $9.57 |
 | Listed fares alone less allocated cost | $7.58 |
-| Headline gross at $0.40 per mile | $13.14 |
-| Headline gross at $0.50 per mile | $10.27 |
+| Headline gross at $0.40 per mile | $13.15 |
+| Headline gross at $0.50 per mile | $10.28 |
 | Headline gross at $0.70 per mile | $4.54 |
 
 The fare-only row uses the listed fare directly, rather than assigning the unexplained $0.14 to fares. All remaining rows are mechanical scenarios, not predictions about behavior or observed net compensation. Charging time is not equivalent to lost work time without knowing its overlap with breaks or waiting.
