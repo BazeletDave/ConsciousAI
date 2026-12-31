@@ -39,7 +39,7 @@ All amounts in the table are USD, recorded receipts or allocated amounts rather 
 
 The subtotal is the sum of selected published reported and allocated receipt records, not the operator's independently verified December income. The December 19 initial payment's earning interval and the December 21 receipt's timing are not confirmed. The December 20 USD 350 remains unclassified rather than being assigned to direct service from the filename. Recorded platform receipts may contain reimbursements and tips. The gross sum is not total customer fares.
 
-## 2. Independent arithmetic controls
+## 2. Reconciliation arithmetic controls
 
 | Selected coverage block | Gross receipts (USD) | Reported/reference miles | Fuel outlay (USD) |
 | --- | ---: | ---: | ---: |
@@ -49,7 +49,7 @@ The subtotal is the sum of selected published reported and allocated receipt rec
 | **Sum** | **6698.35** | **7330** | **491.44** |
 
 - The channel subtotal reconciles: 5635.00 + 713.35 + 350.00 = 6698.35. Source-allocated direct receipts represent 84.13% of the selected reported/allocated receipt subtotal; the unclassified USD 350 remains separate. This is not a comparative productivity ratio.
-- The reported/refence interval distances sum to 7,330 miles. The opening and closing suffixes across the reviewed span are 1,230 and 9,693 (8,463 miles apart). The 1,133-mile difference is a gap/boundary diagnostic across recorded intervals, not missing revenue, occupied travel, empty travel or necessarily operating mileage. The gap calculation uses provisional reference points on Dec 7, 9, 11 and 17, and partial Dec 19 measurements. No whole-month distance or pooled gross-per-mile rate is certified.
+- The reported/reference interval distances sum to 7,330 miles. The opening and closing suffixes across the reviewed span are 1,230 and 9,693 (8,463 miles apart). The 1,133-mile difference is a gap/boundary diagnostic across recorded intervals, not missing revenue, occupied travel, empty travel or necessarily operating mileage. The gap calculation uses provisional reference points on Dec 7, 9, 11 and 17, and partial Dec 19 measurements. No whole-month distance or pooled gross-per-mile rate is certified.
 - The reported fuel-outlay sum includes the conditional USD 10 overnight amount and the unsettled USD 20 prepayment on Dec 20. If both are excluded pending verification, the other recorded outlays sum to USD 461.44. This is not measured fuel consumption or an assertion that all other purchases are independently verified.
 - Subtracting the reported outlay gives USD 6206.91; separately subtracting the reported Dec 9 oil expenditure of USD 100.49 yields a conditional recorded-purchase residual of USD 6106.42. The oil receipt was not independently authenticated, tolls and other operating costs are incomplete and the residual is not profit, wages, business income or an actual expense allocation.
 
