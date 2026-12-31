@@ -38,6 +38,8 @@ Coverage is the five operating dates in the private ledger, comprising eight dis
 
 December 30 and 31 together: USD 777.20 recorded receipts (USD 750 direct, USD 27.20 Lyft), 907 miles, USD 47.29 fuel purchases and USD 729.91 receipts less fuel purchases. Direct revenue share 96.50%, a channel mix statistic, not a matched-platform profitability finding. Earlier December field observations, revised summaries and distinct overnight records remain preserved in the dossier; a full-month aggregate requires reconciling those separate source boundaries and missing data, not adding the summary tables to this subtotal.
 
+See the [December source coverage reconciliation](2026-12-31-prototype-source-coverage-reconciliation.md) for the separate 23-row crosswalk of earlier published observations and these five private-ledger operating dates. It excludes duplicated cumulative summaries, external operators and contextual observations without financial closeouts; its recorded-receipt subtotal is not a complete monthly financial statement.
+
 ## 3. Research transition
 
 January 1, 2027 opens the official operating period at the confirmed 9,693-mile suffix, before any intervening travel. Recorded new-period receipts and fuel purchase balances are zero at opening, not a completed day.
