@@ -12,7 +12,8 @@ Grand Research Institute advances responsible technological development and publ
 
 | Research gateway | Explore |
 | --- | --- |
-| **Latest research milestone** | [The Political Economy of Intelligent Infrastructure](GRI-Research-Journey/Integrated-Research-Journey/2026-12-28-intelligent-infrastructure-political-economy-milestone.md) — Platformism, capital formation, governance incentives, education, human provenance and accountability. |
+| **Latest research milestone** | [From automated decisions to accountable institutions](GRI-Research-Journey/Integrated-Research-Journey/2027-01-01-comparative-admt-platform-accountability.md) — Comparative regulatory and empirical analysis of automated decisions, platform compensation, human authority and recourse; January 1, 2027. |
+| **Political economy milestone** | [The Political Economy of Intelligent Infrastructure](GRI-Research-Journey/Integrated-Research-Journey/2026-12-28-intelligent-infrastructure-political-economy-milestone.md) — Platformism, capital formation, governance incentives, education, human provenance and accountability. |
 | **2027 milestone register** | [One Stage Before: When Intelligence Becomes Infrastructure](GRI-Research-Journey/Integrated-Research-Journey/2026-12-29-one-stage-before-2027-milestone-register.md) — Evidence checkpoints across technology, infrastructure, governance and human adaptation. |
 | **Philosophical foundation** | [One Stage Before](GRI-Research-Journey/2026-Global-Research-Synthesis/ONE_STAGE_BEFORE.md) — Artificial intelligence, civilizational inheritance and the responsibility of global leadership. |
 | **Analytical framework** | [The AI Paradox: Global Leadership, Algorithmic Authority and the Future of Institutional Governance](GRI-Research-Journey/2026-Global-Research-Synthesis/README.md) — The relationship between intelligent systems, institutional decisions and independently measured human outcomes. |
